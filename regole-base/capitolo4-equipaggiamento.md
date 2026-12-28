@@ -79,7 +79,7 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 | Arma                              | **Danno** | **Peso** | **Costo (po)** |
 | --------------------------------- | --------- | -------- | -------------- |
 | Accetta‡                          | 1d6       | 5        | 3              |
-| Ascia, da battaglia\*             | 1d6+1     | 15       | 7              |
+| Ascia, da battaglia‡              | 1d6+1     | 15       | 7              |
 | Asta (berdiche, alabarde, ecc.)\* | 1d6+1     | 15       | 7              |
 | Bastone\*                         | 1d6       | 10       | 1              |
 | Clava                             | 1d6       | 10       | -              |
@@ -107,7 +107,7 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 | Arco, corto          | 1d6-1     | 2                      | 50'         | 5        | 25             |
 | Arco, lungo          | 1d6       | 2                      | 70'         | 5        | 40             |
 | Balestra, leggera    | 1d6-1     | 1                      | 60'         | 5        | 15             |
-| Balestra, pesante    | 1d6+1     | 1/2                    | 80'         | 5        | 25             |
+| Balestra, pesante    | 1d6+1     | ½                      | 80'         | 5        | 25             |
 | Borsa (20 pietre)    | -         | -                      | -           | 1        | 1              |
 | Custodia (30 dardi)  | -         | -                      | -           | 1        | 5              |
 | Dardo, balestra (30) | -         | -                      | -           | 5        | 5              |
@@ -141,17 +141,17 @@ I numeri per il sistema di Classe Armatura "Ascendente" appaiono sempre tra pare
 
 Per calcolare la Classe Armatura di un personaggio, dovete decidere quale sistema utilizzare. I due sistemi hanno la stessa protezione dell'armatura, ma in uno di essi è meglio una Classe Armatura alta e nell'altro una Classe Armatura bassa. Decidete quale preferite:
 
-### Sistema AC Discendente
+### Sistema CA Discendente
 
-In questo sistema, un umano senza armatura ha una CA di 9. Le armature che comprate abbassano la vostra CA e più bassa è la CA, più è difficile colpirvi. Per calcolare la vostra Classe Armatura, guardate la tabella delle armature qui sopra, nella colonna "Effetto sulla...". Qualsiasi sia il tipo di armatura che voi abbiate acquistato, sottraete il numero indicato dalla vostra CA base di 9. Questa è la vostra nuova Classe Armatura.
+In questo sistema, un umano non corazzato ha una CA di 9. Le armature che comprate abbassano la vostra CA e più bassa è la CA, più è difficile colpirvi. Per calcolare la vostra Classe Armatura, guardate la tabella delle armature di seguito, nella colonna "Effetto sulla...". Qualsiasi sia il tipo di armatura che voi abbiate acquistato, sottraete il numero indicato dalla vostra CA base di 9. Questa è la vostra nuova Classe Armatura.
 
 ### Sistema di CA Ascendente
 
-Per il sistema ascendente, una persona senza armatura ha una CA di \[10]. CAA significa "Classe Armatura Ascendente" ed è usato tra parentesi per ricordare quale sistema è in uso. La vostra armatura si aggiunge alla vostra CAA, quindi più alta è la vostra CAA, più difficile è per i vostri nemici colpirvi. Per calcolare la vostra Classe Armatura Ascendente, guardate la tabella delle Armature, nella colonna "Effetto sulla...". Qualsiasi sia il tipo di armatura che voi abbiate acquistato, aggiungete il numero indicato tra parentesi alla vostra CAA di base di 10\. Questa è la vostra nuova Classe Armatura.
+Per il sistema ascendente, una persona non corazzata ha una CA di \[10]. CAA significa "Classe Armatura Ascendente" ed è usata tra parentesi per ricordare quale sistema è in uso. La vostra armatura si aggiunge alla vostra CAA, quindi più alta è la vostra CAA, più difficile è per i vostri nemici colpirvi. Per calcolare la vostra Classe Armatura Ascendente, guardate la tabella delle Armature, nella colonna "Effetto sulla...". Qualsiasi sia il tipo di armatura che voi abbiate acquistato, aggiungete il numero indicato tra parentesi alla vostra CAA di base di 10\. Questa è la vostra nuova Classe Armatura.
 
 ### Conversione tra sistemi di classi d'armatura
 
-Per tradurre tra i sistemi di CA ascendente e discendente, i valori di classe d'armatura ascendente (CAA) e discendente (CA) devono sommarsi a 19. Quindi, CA 7 è uguale a CAA \[12\] (12+7=19).
+Per convertire tra i sistemi di CA ascendente e discendente (e viceversa), i valori di classe d'armatura ascendente (CAA) e discendente (CA) devono sommarsi a 19. Quindi, CA 7 è uguale a CAA \[12\] (12+7=19).
 
 ### Assumere Gregari
 
@@ -175,4 +175,4 @@ Molti personaggi, soprattutto all'inizio della loro carriera avventurosa, hanno 
 | Soldato                                            | 5              |
 | Spia                                               | 125            |
 
-Queste tariffe si applicano solo agli umani. È più costoso assumere i semi-umani e con essi la promessa di pezzi d'oro potrebbe non essere sufficiente.
+Queste tariffe si applicano solo agli umani. È più costoso assumere i semiumani e con essi la promessa di pezzi d'oro potrebbe non essere sufficiente.

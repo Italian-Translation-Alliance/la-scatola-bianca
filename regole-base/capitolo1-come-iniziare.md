@@ -5,7 +5,7 @@ parent: Regole Base
 
 # Capitolo 1: Come iniziare
 
-*La Scatola Bianca* richiede due tipi di partecipanti: (1) L'Arbitro e (2) il Giocatore. Per i Giocatori, il primo passo per giocare è quello di creare un Personaggio Giocante (PG). Dovete semplicemente tirare alcuni dadi per determinare gli attributi del vostro personaggio, scegliendo una classe, una razza (se non umana) e acquistando l'equipaggiamento di gioco. Chi di voi è l'Arbitro, tuttavia, ha un po' più preparazione da fare - come trattato nel Capitolo 7.
+*La Scatola Bianca* richiede due tipi di partecipanti: (1) L'Arbitro e (2) il Giocatore. Per i Giocatori, il primo passo per giocare è quello di creare un Personaggio Giocante (PG). Dovete semplicemente tirare alcuni dadi per determinare gli attributi del vostro personaggio, scegliendo una classe, una razza (se non umana) e acquistando l'equipaggiamento di gioco. Chi di voi è l'Arbitro, tuttavia, ha un po' più di preparazione da fare - come è trattato nel Capitolo 7.
 
 ### Regola numero uno
 
@@ -22,7 +22,7 @@ Il tiro di due zeri equivale al risultato di "100", quindi non si può tirare un
 ### Riguardo alle regole opzionali
 
 *La Scatola Bianca* è molto facile da imparare a giocare, le regole sono semplici e chiare.
-Mentre create il vostro personaggio e leggete le regole, vedrete che ci sono diverse "regole opzionali" descritte. Queste servono a personalizzare il gioco per adattarlo al modo in cui volete giocarlo, ma se siete l'Arbitro e questa è la prima volta che gestite un gioco come questo, attenetevi alle regole di base e personalizzatele solo in seguito. Le regole opzionali, più qualsiasi ulteriore nuova regola che voi e il vostro gruppo inventerete, sono spesso chiamate "regole della casa", perché ogni gruppo di gioco userà un mix diverso di regole alternative inventate. Questo è bene, in quanto alla fine si suppone che personalizziate il vostro gioco per adattarlo a ciò che desiderate, non che seguiate le regole "ufficiali" per sempre.
+Mentre create il vostro personaggio e leggete le regole, vedrete che ci sono diverse "regole opzionali" descritte. Queste servono a personalizzare il gioco per adattarlo al modo in cui volete giocarlo, ma se siete l'Arbitro e questa è la prima volta che gestite un gioco come questo, attenetevi alle regole di base e personalizzatele solo in seguito. Le regole opzionali, più qualsiasi ulteriore nuova regola che voi e il vostro gruppo inventerete, sono spesso chiamate "regole della casa", perché ogni gruppo di gioco userà un mix diverso di regole alternative inventate. Questo è un bene, in quanto alla fine si suppone che personalizziate il vostro gioco per adattarlo a ciò che desiderate, non che seguiate le regole "ufficiali" per sempre.
 
 ### Schede Personaggio
 
@@ -63,7 +63,7 @@ L'Intelligenza rappresenta la conoscenza, il ragionamento e la capacità di riso
 
 ### Saggezza
 
-La Saggezza determina l'intuito, la percezione e il buon senso di un personaggio. La Saggezza è l'Attributo Primario dei Chierici. Qualsiasi personaggio con un punteggio di Saggezza pari a 15+ ottiene un bonus del 5% ai PE, e un personaggio Chierico con Saggezza pari a 15+ ottiene un altro 5% (totale del 10%) perché è l'Attributo Primario della classe Chierico; i Chierici possono usare il loro bonus di Saggezza per migliorare l'efficacia degli incantesimi (per esempio, il bersaglio subisce una perdita sul tiro salvezza).
+La Saggezza determina l'intuito, la percezione e il buon senso di un personaggio. La Saggezza è l'Attributo Primario dei Chierici. Qualsiasi personaggio con un punteggio di Saggezza pari a 15+ ottiene un bonus del 5% ai PE e un personaggio Chierico con Saggezza pari a 15+ ottiene un altro 5% (totale del 10%) perché è l'Attributo Primario della classe Chierico; i Chierici possono usare il loro bonus di Saggezza per migliorare l'efficacia degli incantesimi (per esempio, il bersaglio subisce una perdita sul tiro salvezza).
 
 ### Costituzione
 
@@ -99,4 +99,4 @@ Gli allineamenti nel gioco rappresentano le forze cosmiche e sono descritti come
 
 ### Pensionamento del personaggio
 
-Se un personaggio raggiunge il livello più alto indicato nella tabella per quella Classe Personaggio, cosa succede? L'avanzamento si ferma? Il personaggio deve ritirarsi? Ogni gruppo ha il proprio stile di gioco e la sua preferenza per un determinata scala di livelli dei personaggi per le proprie partite. Se l'Arbitro vuole estendere le tabelle per permettere personaggi di livello più alto, allora faccia pure!
+Se un personaggio raggiunge il livello più alto indicato nella tabella per quella Classe Personaggio, cosa succede? L'avanzamento si ferma? Il personaggio deve ritirarsi? Ogni gruppo ha il proprio stile di gioco e la sua preferenza per una determinata scala di livelli dei personaggi per le proprie partite. Se l'Arbitro vuole estendere le tabelle per permettere personaggi di livello più alto, allora faccia pure!

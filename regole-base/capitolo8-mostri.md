@@ -49,7 +49,7 @@ Il "Tiro Salvezza" non è una delle voci, ma tutte le creature hanno un tiro sal
 
 #### Tabella 40: Tiri d'Attacco dei Mostri
 
-| DV  | Classe Armatura Obiettivo or \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
+| DV  | Classe Armatura Bersaglio o \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
 | --- | ----------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 |     | 9 \[10\]                                                    | 8 \[11\] | 7 \[12\] | 6 \[13\] | 5 \[14\] | 4 \[15\] | 3 \[16\] | 2 \[17\] | 1 \[18\] | 0 \[19\] |
 | < 1 | 10                                                          | 11       | 12       | 13       | 14       | 15       | 16       | 17       | 18       | 19       |
@@ -309,9 +309,9 @@ Un doppelganger può cambiare forma per assomigliare all'aspetto fisico (compres
 
 Tutti i draghi hanno come arma un soffio di qualche tipo, che può essere usato fino a tre volte in un giorno. L'Arbitro sceglie quando un drago userà un soffio come arma o può tirare per esso (50% di possibilità) in qualsiasi turno.
 
-L'Arbitro non dovrebbe tirare per i punti ferita del drago, come si farebbe per altri mostri. Invece, determina la categoria di età del drago - questo darà sia i punti ferita del drago per dado vita che quanti punti di danno dell'arma del respiro per dado vita il drago infligge.
+L'Arbitro non dovrebbe tirare per i punti ferita del drago, come si farebbe per altri mostri. Invece, determina la categoria di età del drago - questo darà sia i punti ferita del drago per dado vita che quanti punti di danno dell'arma del soffio per dado vita il drago infligge.
 
-Per esempio, un drago "Adulto" ha sia 4 punti ferita che 4 punti di danno dell'arma del respiro per dado vita. Quindi un drago nero "Adulto" con 6 DV avrebbe 24 PF e infliggerebbe 24 punti di danno da acido quando usa il suo respiro come arma.
+Per esempio, un drago "Adulto" ha sia 4 punti ferita che 4 punti di danno dell'arma del soffio per dado vita. Quindi un drago nero "Adulto" con 6 DV avrebbe 24 PF e infliggerebbe 24 punti di danno da acido quando usa il suo soffio come arma.
 
 #### Tabella 41: Categorie di Età dei Draghi
 
@@ -484,7 +484,7 @@ Gli elementali di terra sono forme umane e massicce di roccia e terra. Colpiscon
 *Movimento*: 12  
 *DVE/PE*: 1/15  
 
-L'esempio di cui sopra è per un elfo tipico; i guerrieri addestrati avrebbero probabilmente il massimo di 7 DV. Ovviamente, gli Elfi incontrati nel corso delle avventure di un gruppo di avventurieri avranno una varietà di poteri e attributi diversi. L'Arbitro assegnerà tali poteri come meglio crede, in accordo con il modo in cui immagina gli Elfi. Potrebbero essere gli abitanti dei boschi de Lo Hobbit di Tolkien, o gli alti Elfi del Signore degli Anelli, o potrebbero essere i folletti della leggenda irlandese. In ogni caso, come per i Nani, non preoccupatevi di cercare di far rientrare i vostri elfi "avanzati" nei vincoli delle classi personaggio - inventate semplicemente i loro attributi per adattarli a ciò che vi serve. I PNG non sono soggetti alle regole che governano la costruzione di un personaggio giocatore; sono i vostri strumenti per un buon fantasy, non un esercizio di applicazione di formule.
+L'esempio di cui sopra è per un elfo tipico; i guerrieri addestrati avrebbero probabilmente il massimo di 7 DV. Ovviamente, gli Elfi incontrati nel corso delle avventure di un gruppo di avventurieri avranno una varietà di poteri e attributi diversi. L'Arbitro assegnerà tali poteri come meglio crede, in accordo con il modo in cui immagina gli Elfi. Potrebbero essere gli abitanti dei boschi de Lo Hobbit di Tolkien, o gli alti Elfi del Signore degli Anelli, o potrebbero essere i folletti della leggenda irlandese. In ogni caso, come per i Nani, non preoccupatevi di cercare di far rientrare i vostri elfi "avanzati" nei vincoli delle classi personaggio - inventate semplicemente i loro attributi per adattarli a ciò che vi serve. I PNG non sono soggetti alle regole che governano la costruzione di un personaggio giocante; sono i vostri strumenti per un buon fantasy, non un esercizio di applicazione di formule.
 
 ### Elfo, Scuro
 
@@ -517,7 +517,7 @@ Questi piccoli draghi con le ali di farfalla non sono più grandi di un gatto do
 *Movimento*: 9/15 (quando vola)  
 *DVE/PE*: 6/400
 
-I gargoyle sono creature alate che assomigliano alle mostruosità scolpite che adornano le pareti delle cattedrali e molti dungeon sotterranei. Possono essere feroci predatori.
+I gargoyle sono creature alate che assomigliano alle mostruosità scolpite che adornano le pareti delle cattedrali e molti sotterranei. Possono essere feroci predatori.
 
 ### Gelatina Ocra
 
@@ -539,7 +539,7 @@ Le gelatine ocra sono delle melme amorfe che danneggiano gli avversari con la lo
 *Movimento*: 9  
 *DVE/PE*: 3/60
 
-I ghoul sono non-morti che cacciano in branco, mangiatori di cadaveri. Sono immuni, come la maggior parte dei non morti, agli incantesimi Sonno e Ammaliare. La caratteristica più pericolosa di queste orride e astute creature è il loro tocco paralizzante: ogni colpo inferto da un ghoul richiede un tiro salvezza o la vittima rimane paralizzata per 3d6 turni.
+I ghoul sono non-morti che cacciano in branco, mangiatori di cadaveri. Sono immuni, come la maggior parte dei non-morti, agli incantesimi Sonno e Ammaliare. La caratteristica più pericolosa di queste orride e astute creature è il loro tocco paralizzante: ogni colpo inferto da un ghoul richiede un tiro salvezza o la vittima rimane paralizzata per 3d6 turni.
 
 ## Giganti
 
@@ -554,7 +554,7 @@ I giganti sono un punto di riferimento del gioco fantasy, creature enormi e peri
 *Movimento*: 12  
 *DVE/PE*: 9/1,100
 
-I giganti di collina sono l'ultima delle razze giganti; la maggior parte sono brutali abitanti delle caverne che si vestono con pelli e pelli non curate. Lanciano massi per 2d8 punti di danno.
+I giganti di collina sono l'ultima delle razze giganti; la maggior parte sono brutali abitanti delle caverne che si vestono con pelli e cuoio grezzo. Lanciano massi per 2d8 punti di danno.
 
 ### Gigante, Firbolg
 
@@ -565,7 +565,7 @@ I giganti di collina sono l'ultima delle razze giganti; la maggior parte sono br
 *Movimento*: 12  
 *DVE/PE*: 10/1,400
 
-Con l'aspetto di uomini giganti (alti 10') con barbe rosse fiammeggianti, i firbolg abitano le regioni rocciose e vulcaniche dove vivono in clan di minatori e coltivatori di funghi sotterranei. A differenza degli altri giganti, non sono bellicosi per natura e preferiscono invece fare un uso prodigioso della loro capacità di lanciare massi e combattere a distanza, che infliggono 2d6 punti di danno. Sono intelligenti come gli umani e hanno la capacità naturale di lanciare la magia a volontà. 
+Con l'aspetto di uomini giganti (alti 10') con barbe rosse fiammeggianti, i firbolg abitano le regioni rocciose e vulcaniche dove vivono in clan di minatori e coltivatori di funghi sotterranei. A differenza degli altri giganti, non sono bellicosi per natura e preferiscono invece fare un uso prodigioso della loro capacità di combattere a distanza e lanciare massi, che infliggono 2d6 punti di danno. Sono intelligenti come gli umani e hanno la capacità naturale di lanciare la magia a volontà. 
 
 ### Gigante, Fuoco
 
@@ -669,7 +669,7 @@ I golem sono creature a forma di uomo costruite per servire i loro padroni, di s
 *Movimento*: 8  
 *DVE/PE*: 12/2,000
 
-Una creazione cucita insieme da membra umane e altre parti, come il mostro di Frankenstein. I danni inflitti dai fulmini guariscono il golem, ed è rallentato dal fuoco e dal freddo. Nessun altro tipo di incantesimo che non sia il fulmine, il fuoco o il freddo colpisce un golem di carne. Solo le armi magiche +1 o migliori possono danneggiare un golem di carne.
+Una creazione cucita insieme da membra umane e altre parti, come il mostro di Frankenstein. I danni inflitti dai fulmini guariscono il golem, e questi è rallentato dal fuoco e dal freddo. Nessun altro tipo di incantesimo che non sia il fulmine, il fuoco o il freddo colpisce un golem di carne. Solo le armi magiche +1 o migliori possono danneggiare un golem di carne.
 
 ### Golem, Ferro
 
@@ -746,7 +746,7 @@ I grifoni hanno il corpo di un leone, con le ali, la testa e le zampe anteriori 
 *Movimento*: 9  
 *DVE/PE*: 1/15
 
-Gli hobgoblin sono semplicemente dei grandi goblin, probabilmente una razza separata che vive separata dai loro cugini più piccoli. Per una questione di varietà della campagna, l'Arbitro potrebbe scegliere di rendere gli hobgoblin i goblin "Fey" della leggenda irlandese, mentre i goblin normali sono gli abitanti del sottosuolo più in stile Tolkien.
+Gli hobgoblin sono semplicemente dei grandi goblin, probabilmente una razza distinta che vive separata dai loro cugini più piccoli. Per una questione di varietà della campagna, l'Arbitro potrebbe scegliere di rendere gli hobgoblin i goblin "Fey" della leggenda irlandese, mentre i goblin normali sono gli abitanti del sottosuolo più in stile Tolkien.
 
 ### Idra
 
@@ -768,7 +768,7 @@ Le Idre sono grandi creature simili a lucertole o serpenti con 5-12 teste. Ogni 
 *Movimento*: 12  
 *DVE/PE*: 9/1,100
 
-Gli inseguitori invisibili si trovano generalmente solo come risultato dell'incantesimo Inseguitore Invisibile. Sono esseri volanti invisibili creati per seguire un singolo comando fatto dall'incantatore.
+Gli inseguitori invisibili si trovano generalmente solo come risultato dell'incantesimo Inseguitore Invisibile. Sono esseri volanti invisibili creati per eseguire un singolo comando impartito dall'incantatore.
 
 ### Ippogrifo
 
@@ -793,9 +793,9 @@ L'ippogrifo è simile a un grifone, avendo la testa, gli artigli anteriori e le 
 
 Questi enormi mostri marini assomigliano a calamari di dimensioni inimmaginabili con otto (o più) appendici contorte. Attaccano intere navi, facendole a pezzi e ingoiandone l'intero equipaggio con la loro enorme bocca dentata. Quando un kraken attacca, afferra un bersaglio con uno dei suoi tentacoli nel primo round, tenta di morderlo nel secondo round e poi lo ingoia per intero nel terzo round. Un bersaglio che è stato inghiottito intero viene ucciso. I Kraken hanno tipicamente otto tentacoli e possono effettuare un attacco con ognuno di essi a ogni round di combattimento.
 
-## Licantropi.
+## Licantropi
 
-I licantropi sono creature mannare, in particolare quelli in cui la malattia permette l'assunzione di una forma ibrida dell'umano e dell'animale. Non possono essere colpiti da armi normali; solo le armi d'argento o magiche gli infliggono danni. Se un personaggio viene portato sotto il 50% di punti ferita da un licantropo, il personaggio stesso diventerà un licantropo.
+I licantropi sono creature mannare, in particolare quelli in cui la malattia permette l'assunzione di una forma ibrida dell'umano e dell'animale. Non possono essere colpiti da armi normali; solo le armi d'argento o magiche infliggono loro danni. Se un personaggio viene portato sotto il 50% di punti ferita da un licantropo, il personaggio stesso diventerà un licantropo.
 
 ### Licantropo, Lupo Mannaro
 
@@ -850,7 +850,7 @@ I lich sono i resti non-morti degli stregoni, resi tali dalle loro azioni delibe
 *Movimento*: 6  
 *DVE/PE*: 13/2,300
 
-Queste enormi masse di carne viscida e gommosa sono completamente immuni alle armi contundenti. Oltre al loro potente morso, le lumache giganti possono sputare la loro saliva acida (un bersaglio alla volta). La gittata di base per lo sputo è di 60', ed entro questa gittata lo sputo della lumaca avrà il 50% di probabilità di "colpire" (non è richiesto il tiro "per colpire"). Per ogni 10' di distanza in più, la probabilità di "colpire" diminuisce del 10%. Al suo primo attacco di sputo, la lumaca ha solo il 10% di possibilità di "colpire" entro 60', e nessuna possibilità di colpire oltre tale distanza. Alcune lumache giganti potrebbero avere un'acidità più o meno virulenta (cambiando così il danno inflitto).
+Queste enormi masse di carne viscida e gommosa sono completamente immuni alle armi contundenti. Oltre al loro potente morso, le lumache giganti possono sputare la loro saliva acida (un bersaglio alla volta). La gittata di base per lo sputo è di 60', ed entro questa gittata lo sputo della lumaca avrà il 50% di probabilità di colpire (non è richiesto il tiro "per colpire"). Per ogni 10' di distanza in più, la probabilità di colpire diminuisce del 10%. Al suo primo attacco di sputo, la lumaca ha solo il 10% di possibilità di colpire entro 60', e nessuna possibilità di colpire oltre tale distanza. Alcune lumache giganti potrebbero avere un'acidità più o meno virulenta (cambiando così il danno inflitto).
 
 ### Manticora
 
@@ -884,7 +884,7 @@ Le meduse sono orribili creature della mitologia greca con un volto femminile ma
 *Movimento*: 12  
 *DVE/PE*: 6/400
 
-Il minotauro è un predatore mangia-uomini della mitologia greca, con la testa di un toro e il corpo di un umano massiccio, coperto di peli arruffati. A volte brande grandi asce e la maggior parte di essi non è particolarmente intelligente.
+Il minotauro è un predatore mangiauomini della mitologia greca, con la testa di un toro e il corpo di un umano massiccio, coperto di peli arruffati. A volte brandisce grandi asce e la maggior parte di essi non è particolarmente intelligente.
 
 ### Mummia
 
@@ -965,7 +965,7 @@ La muffa gialla è un fungo sotterraneo; non si muove né attacca. Tuttavia, se 
 *Movimento*: 6  
 *DVE/PE*: 1/15
 
-Le statistiche di cui sopra sono per il nano comune, senza particolari caratteristiche insolite. Un Nano d'armi di solito ha 7 DV, che riflettono l'abilità e la tenacità complessiva. Nani più forti (sergenti d'armi, per esempio) potrebbero avere più dadi vita o insoliti bonus "per colpire", anche abilità magiche se i nani sono magici nel vostro universo fantasy. Non preoccupatevi di trattare i PNG nani più potenti come Guerrieri o tipi di personaggi; assegnate semplicemente il giusto numero di DV e di abilità (se ce ne sono) e procedete con la fantasia.
+Le statistiche di cui sopra sono per il nano comune, senza particolari caratteristiche insolite. Un Nano d'armi di solito ha 7 DV, che riflettono l'abilità e la tenacia complessiva. Nani più forti (sergenti d'armi, per esempio) potrebbero avere più dadi vita o insoliti bonus "per colpire", anche abilità magiche se i nani sono magici nel vostro universo fantasy. Non preoccupatevi di trattare i PNG nani più potenti come Guerrieri o tipi di personaggi; assegnate semplicemente il giusto numero di DV e di abilità (se ce ne sono) e procedete con la fantasia.
 
 ### Ninfa
 
@@ -998,7 +998,7 @@ Le ombre possono essere o meno creature non-morte: sono immuni a Sonno e ad Amma
 *Movimento*: 12  
 *DVE/PE*: 1/15
 
-Gli orchetti sono umanoidi stupidi e brutali che si riuniscono in tribù di centinaia di persone. La maggior parte di essi vive nei sotterranei e combatte con una penalità di -1 ai colpi quando sono alla luce del sole. Occasionalmente, bande da guerra o addirittura intere tribù di orchetti escono dalle loro caverne per razziare e saccheggiare di notte. I capi orcheschi sono grandi bruti con DV addizionali, e nelle tribù più grandi si possono trovare anche sciamani che usano la magia. Le tribù orchesche si odiano a vicenda e combatteranno selvaggiamente a meno che non siano tenute a freno da un comandante potente e temuto, come un sacerdote malvagio o uno stregone mistico.
+Gli orchetti sono umanoidi stupidi e brutali che si riuniscono in tribù di centinaia di persone. La maggior parte di essi vive nei sotterranei e combatte con una penalità di -1 ai colpi quando sono alla luce del sole. Occasionalmente, bande da guerra o addirittura intere tribù di orchetti escono dalle loro caverne per razziare e saccheggiare di notte. I capi orchetti sono grandi bruti con DV addizionali, e nelle tribù più grandi si possono trovare anche sciamani che usano la magia. Le tribù orchesche si odiano a vicenda e combatteranno selvaggiamente a meno che non siano tenute a freno da un comandante potente e temuto, come un sacerdote malvagio o uno stregone mistico.
 
 ### Orco
 
@@ -1086,7 +1086,7 @@ Le salamandre sono creature intelligenti dei piani elementali del fuoco. Hanno l
 *Movimento*: 6  
 *DVE/PE*: 11/1,700
 
-I sanguinacci neri sono globi amorfi con una superficie acida. Sono predatori e spazzini sotterranei. Qualsiasi arma o armatura che entra in contatto con un sanguinaccio nero verrà divorata dall'acido nel seguente modo: arma (1 colpo dell'arma sul sanguinaccio), cotta di maglia o armatura minore (1 colpo del sanguinaccio), cotta di maglia (2 colpi del sanguinaccio). Se un'arma o un'armatura è magica, può subire un colpo in più per +1 prima di essere dissolta. Sono immuni al freddo e si dividono se attaccati da un fulmine.
+I sanguinacci neri sono globi amorfi con una superficie acida. Sono predatori e spazzini sotterranei. Qualsiasi arma o armatura che entra in contatto con un sanguinaccio nero verrà divorata dall'acido nel seguente modo: arma (1 colpo dell'arma sul sanguinaccio), cotta di maglia o armatura minore (1 colpo del sanguinaccio), armatura a piastre (2 colpi del sanguinaccio). Se un'arma o un'armatura è magica, può subire un colpo in più per +1 prima di essere dissolta. Sono immuni al freddo e si dividono se attaccati da un fulmine.
 
 ### Scarabeo, di Fuoco Gigante
 
@@ -1317,7 +1317,7 @@ I worg sono grandi lupi del caos, intelligenti e malvagi. A volte sono cavalcati
 *Movimento*: 6  
 *DVE/PE*: 2/30
 
-Gli zombie sono creature senza cervello, morti che camminano. Sono semplicemente cadaveri animati, non portatori di alcun tipo di contagio non-morto come i ghoul. Se il loro essere non-morti è contagioso, dovrebbero valere qualche punto esperienza in più di quanto descritto qui e, se un singolo colpo di uno zombie causa il contagio o qualsiasi altro tipo di malattia, dovrebbero valere molto più esperienza. Tuttavia, lo zombie standard è semplicemente un cadavere animato per eseguire gli ordini del suo creatore.
+Gli zombie sono creature senza cervello, morti che camminano. Sono semplicemente cadaveri animati, non portatori di alcun tipo di contagio non-morto come i ghoul. Se il loro essere non-morti è contagioso, dovrebbero valere qualche punto di esperienza in più di quanto descritto qui e, se un singolo colpo di uno zombie causa il contagio o qualsiasi altro tipo di malattia, dovrebbero valere molta più esperienza. Tuttavia, lo zombie standard è semplicemente un cadavere animato per eseguire gli ordini del suo creatore.
 
 ### Mostri più tenaci
 
@@ -1340,19 +1340,19 @@ I mostri sono Personaggi Non Giocanti e le loro abilità non sono affatto determ
 
 | Dado Vita | **Bonus "Per Colpire" di base** | **Tiro Salvezza** | **PE Guadagnati** |
 |:---------:|:-------------------------------:|:-----------------:|:-----------------:|
-| < 1       | +0                              | 19                | 10                |
-| 1         | +1                              | 18                | 15                |
-| 2         | +2                              | 17                | 30                |
-| 3         | +3                              | 16                | 60                |
-| 4         | +4                              | 15                | 120               |
-| 5         | +5                              | 14                | 240               |
-| 6         | +6                              | 13                | 400               |
-| 7         | +7                              | 12                | 600               |
-| 8         | +8                              | 11                | 800               |
-| 9         | +9                              | 10                | 1,100             |
-| 10        | +10                             | 9                 | 1,400             |
-| 11        | +11                             | 8                 | 1,700             |
-| 12        | +12                             | 7                 | 2,000             |
-| 13        | +13                             | 6                 | 2,300             |
-| 14        | +14                             | 5                 | 2,600             |
-| 15        | +15                             | 4                 | 2,900             |
+| < 1       | 0                              | 19                | 10                |
+| 1         | 1                              | 18                | 15                |
+| 2         | 2                              | 17                | 30                |
+| 3         | 3                              | 16                | 60                |
+| 4         | 4                              | 15                | 120               |
+| 5         | 5                              | 14                | 240               |
+| 6         | 6                              | 13                | 400               |
+| 7         | 7                              | 12                | 600               |
+| 8         | 8                              | 11                | 800               |
+| 9         | 9                              | 10                | 1,100             |
+| 10        | 10                             | 9                 | 1,400             |
+| 11        | 11                             | 8                 | 1,700             |
+| 12        | 12                             | 7                 | 2,000             |
+| 13        | 13                             | 6                 | 2,300             |
+| 14        | 14                             | 5                 | 2,600             |
+| 15        | 15                             | 4                 | 2,900             |

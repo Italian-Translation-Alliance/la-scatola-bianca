@@ -14,7 +14,7 @@ I Chierici e i Maghi sono le uniche classi che possono lanciare incantesimi. Gli
 |               Livello 1               |        Livello 2        |
 |:-------------------------------------:|:-----------------------:|
 | Curare (Causare) le Ferite Leggere    | Benedire (Maledire)     |
-| Individuare Caos (Legge)              | Bloccare le Persone     |
+| Individuare il Caos (la Legge)              | Bloccare le Persone     |
 | Individuare la Magia                  | Trovare le Trappole     |
 | Luce (Oscurità)                       | Parlare con gli Animali |
 | Protezione dal Caos (dalla Legge)     |                         |
@@ -24,7 +24,7 @@ I Chierici e i Maghi sono le uniche classi che possono lanciare incantesimi. Gli
 |         Livello 3             |                  Livello 4                    |
 |:-----------------------------:|:---------------------------------------------:|
 | Curare (Causare) le Malattie  | Curare (Causare) le Ferite Gravi              |
-| Localizzare un Oggetto        | Neutralizzare Veleno                          |
+| Localizzare un Oggetto        | Neutralizzare il Veleno                          |
 | Luce (Oscurità), Continua     | Protezione dal Caos (dalla Legge), raggio 10' |
 | Rimuovere una Maledizione     | Parlare con le Piante                         |
 |                               | Trasformare i Bastoni in Serpenti             |
@@ -32,14 +32,14 @@ I Chierici e i Maghi sono le uniche classi che possono lanciare incantesimi. Gli
 
 |           Livello 5           |             Livello 6             |
 |:-----------------------------:|:---------------------------------:|
-| Comunione                     | Incantesimi di 6 per il Chierico? |
+| Comunione                     | Incantesimi di 6° livello per il Chierico? |
 | Creare Cibo e Bevande         | Solo se gli Dei lo vogliono       |
 | Dissolvere il Caos (la Legge) |                                   |
 | Piaga di Insetti              |                                   |
 | Missione                      |                                   |
 | Resurrezione dei Morti        |                                   |
 
-Il nome dell'incantesimo fra parentesi indica la versione caotica dell'incantesimo — le conseguenze per i Chierici legali che impiegano incantesimi caotici sono determinate dall'Arbitro di Gioco. 
+\* Il nome dell'incantesimo fra parentesi indica la versione caotica dell'incantesimo — le conseguenze per i Chierici legali che impiegano incantesimi caotici sono determinate dall'Arbitro. 
 
 ## Lista degli Incantesimi del Mago
 
@@ -53,8 +53,8 @@ Il nome dell'incantesimo fra parentesi indica la versione caotica dell'incantesi
 | Leggere le Lingue            | Invisibilità               |
 | Leggere la Magia             | Leggere il Pensiero        |
 | Luce                         | Levitare                   |
-| Sonno                        | Localizzare un Oggetto     |
-| Protezione dal Caos          | Luce, Continua             |
+| Protezione dal Caos          | Localizzare un Oggetto     |
+| Sonno                        | Luce, Continua             |
 |                              | Ragnatela                  |
 |                              | Scassinare                 |
 |                              | Serratura del Mago         |
@@ -76,6 +76,8 @@ Il nome dell'incantesimo fra parentesi indica la versione caotica dell'incantesi
 | Volare                              |                           |
 
 
+### Tabella 28: Incantesimi del mago (continua)
+
 |        Livello 5          |         Livello 6              |
 |:-------------------------:|:------------------------------:|
 | Animare i Cadaveri        | Controllo Atmosferico          |
@@ -89,19 +91,19 @@ Il nome dell'incantesimo fra parentesi indica la versione caotica dell'incantesi
 | Regressione Mentale       | Reincarnazione                 |
 | Telecinesi                | Scudo Anti-Magico              |
 | Teletrasporto             | Trasformare la Pietra in Carne |
-| Trasforma Roccia in Fango |                                |
+| Trasformare la Roccia in Fango |                                |
 | Vaso Magico               |                                |
 
 
 ## Descrizione degli Incantesimi
-Di seguito sono elencati tutti gli incantesimi per Chierici e Maghi, in ordine alfabetico. La versione in parentesi è disponibile solo per i Chierici caotici. 
+Di seguito sono elencati tutti gli incantesimi per Chierici e Maghi, in ordine alfabetico. La versione tra parentesi è disponibile solo per i Chierici caotici. 
 
 ### Alterare il Tempo
 *Livello:* M3  
 *Raggio d'azione:* 240'  
 *Durata:* 30 minuti
 
-L'incantatore deve annunciare quale delle due opzioni sarà lanciata. Entrambe le opzioni hanno 60' di raggio ad area di effetto:
+L'incantatore deve annunciare quale delle due opzioni sarà lanciata. Entrambe le opzioni hanno 60' di raggio di area di effetto:
 - Come incantesimo di accelerazione, fino a 24 creature possono muoversi e attaccare al doppio della normale velocità. 
 - Come incantesimo di rallentamento, fino a 24 creature che falliscono il tiro salvezza si muovono e attaccano a metà della velocità.
 
@@ -132,7 +134,7 @@ Questo incantesimo anima scheletri o zombie da corpi morti. 1d6 non-morti sono a
 *Durata:* 1 ora
 
 L'incantatore deve annunciare quale delle due opzioni deve essere lanciata. Chi subisce l'incantesimo non può essere in combattimento nel momento in cui viene lanciato. 
-- Come incantesimo di Benedire, al ricevente viene garantito un bonus di +1 a tutti i ti d'attacco e, se il bersaglio non è un personaggio giocante, migliora il morale. 
+- Come incantesimo di Benedire, al ricevente viene garantito un bonus di +1 a tutti i tiri d'attacco e, se il bersaglio non è un personaggio giocante, il morale migliora. 
 - Come incantesimo di Maledire, il ricevente è maledetto con una penalità di -1 a tutti gli attacchi, e se il bersaglio non è un personaggio giocante, soffre una diminuzione del morale.
 
 ### Bloccare i Mostri
@@ -198,9 +200,9 @@ L'incantatore crea un contatto mentale con i piani, le forze, i poteri e le geom
 |     5     |    1-10    |  11-18 |     19-20     |
 |     6     |    1-12    |  13-19 |       20      |
 
-* \* I Piani sono la "profondità' a cui l'incantatore decide di cercare la verità; numero di domande Sì/No a cui ci sarà risposta. 
-* † La Follia temporanea dura per un numero di settimane pari alla profondità del piano dove la sanità mentale dell'incantatore è ceduta.
-* ‡ Questo rappresenta la possibilità di sbagliarsi o fraintendere la risposta. 
+\* I Piani sono la "profondità" a cui l'incantatore decide di cercare la verità; il numero di domande Sì/No a cui ci sarà una risposta. 
+† La Follia temporanea dura per un numero di settimane pari alla profondità del piano dove la sanità mentale dell'incantatore ha ceduto.
+‡ Questo rappresenta la possibilità di sbagliarsi o fraintendere la risposta. 
 
 ### Controllo Atmosferico
 *Livello:* M6  
@@ -251,8 +253,8 @@ L'incantesimo può influenzare fino a 300' quadrati di terreno; il manto erboso 
 *Raggio d'azione:* Tocco  
 *Durata:* Istantaneo
 
-- Come Curare Ferite Gravi, l'incantatore cura 3d6+3 PF.
-- Come Causare Ferite Gravi, l'incantatore infligge 3d6+3 PF.
+- Come Curare Ferite Gravi, l'incantatore cura 3d6+1 PF.
+- Come Causare Ferite Gravi, l'incantatore infligge 3d6+1 PF.
 
 ### Dardo Elettrico
 *Livello:* M3  
@@ -344,7 +346,7 @@ Questo incantesimo evoca uno Inseguitore Invisibile con 8 DV. L'inseguitore comp
 
 Il bersaglio dell'incantesimo, che sia un oggetto o una persona, diventa invisibile sia per la visione normale che per la scurovisione. Se l'Arbitro sta usando le regole dell'invisibilità non modificate, la creatura non può essere attaccata a meno che la posizione approssimativa non sia conosciuta, tutti gli attacchi subiscono -4 al tiro.
 
-### Invisibilità, raggio 10'.
+### Invisibilità, raggio 10'
 *Livello:* M3  
 *Raggio d'azione:* 240'  
 *Durata:* Finché non viene dissolta o avviene un attacco.
@@ -385,7 +387,7 @@ Levitare permette un movimento verso l'alto o verso il basso alla velocità di 6
 
 ### Localizzare un Oggetto
 *Livello:* C3, M2  
-*Raggio d'azione:* 90' (C), 60' + 10' per livello  
+*Raggio d'azione:* 90' (C), 60' + 10' per livello (M)  
 *Durata:* 1 minuto per livello
 
 Questo incantesimo indica all'incantatore la direzione corretta (in linea d'aria) di un oggetto specificato tramite descrizione. L'oggetto deve essere qualcosa visto in precedenza, anche se l'incantesimo può individuare un oggetto di tipo generico già noto: scale, oro, ecc.
@@ -393,7 +395,7 @@ Questo incantesimo indica all'incantatore la direzione corretta (in linea d'aria
 ### Luce (Oscurità)
 *Livello:* C1, M1  
 *Raggio d'azione:* 120'  
-*Durata:* 2 ore (C), 1 ora + 10 minuti per livello
+*Durata:* 2 ore (C), 1 ora + 10 minuti per livello (M)
 
 - Come incantesimo di Luce, l'incantatore bersaglia una persona o un oggetto il quale comincia a produrre luce brillante quanto una torcia con un raggio di 20'.
 - Come incantesimo di Oscurità, l'incantatore causa un'oscurità come la notte entro l'area di un raggio di 20'.
@@ -463,7 +465,7 @@ Questo incantesimo neutralizza il veleno, ma non riporta i morti in vita.
 
 ### Nube Mortale
 *Livello:* M5  
-*Raggio d'azione:* Ravvicinata  
+*Raggio d'azione:* Ravvicinato  
 *Durata:* 1 ora
 
 Vapori fetidi e velenosi bollono dall'aria sottile, formando una nube del raggio di 15'. La nube si allontana dall'incantatore alla velocità di 6' al minuto a meno che la direzione o la velocità non siano influenzate dai venti. Difficilmente delle ventate forti possono distruggerla o dissiparla. Carica di veleno, l'orrida nebbia è più pesante dell'aria e dunque precipita in qualunque buco o scala nel suo cammino. Questo incantesimo può affliggere solo creature con 5 DV o meno.
@@ -514,7 +516,7 @@ Questo incantesimo funziona solo negli spazi all'aperto. Uno sciame di insetti s
 *Durata:* Vedi sotto
 
 L'incantatore deve annunciare quale delle due opzioni sarà lanciata:
-- L'incantatore assume la forma di un qualunque oggetto o creatura, ottenendo gli attributi della nuova forma (l'uso delle ali, per esempio), ma non i suoi punti ferita o abilità combattive. L'Arbitro potrebbe permettere come beneficio la Classe Armatura della nuova forma, se questa ha una pelle pesantemente corazzata. Buona parte degli effetti dell'incantesimo è lasciata a discrezione dell'Arbitro. Questa forma dell'incantesimo dura almeno un'ora più una addizionale per ogni livello dell'incantatore
+- L’incantatore assume la forma di un qualunque oggetto o creatura, ottenendo gli attributi della nuova forma (l’uso delle ali, per esempio), ma non i suoi punti ferita o abilità marziali. L’Arbitro potrebbe permettere come beneficio la Classe Armatura della nuova forma, se questa ha una pelle pesantemente corazzata. Buona parte degli effetti dell’incantesimo è lasciata a discrezione dell’Arbitro. Questa forma dell’incantesimo dura almeno un’ora, più un’ora addizionale per ogni livello dell’incantatore.
 - In alternativa, questo incantesimo permette all'incantatore di trasformare un altro essere in un tipo differente di creatura (come un drago, una lumaca da giardino, e certamente, un rospo o una salamandra). La creatura trasformata guadagna tutte le abilita della forma, ma mantiene la sua coscienza e i suoi punti ferita. Usato in tal modo, il raggio dell'incantesimo è di 60'. Questa versione dell'incantesimo dura finché non viene dissolta.
 
 ### Portale Dimensionale 
@@ -572,7 +574,7 @@ Ragnatele appiccicose e fibrose riempiono un'area fino a 10' per 10' per 20'. È
 ### Regressione Mentale
 *Livello:* M5  
 *Raggio d'azione:* 240'  
-*Durata:* Permanente finché non viene dissolto.
+*Durata:* Permanente finché non viene dissolto
 
 Regressione Mentale è un incantesimo che affligge solo i Maghi. Il tiro salvezza contro l'incantesimo è fatto con una penalità di -4 e, se il tiro salvezza fallisce, il Mago regredirà mentalmente finché la magia non viene dissolta.
 
@@ -676,10 +678,10 @@ Questo incantesimo cambia l'aspetto di un terreno nelle sembianze di ciò che l'
 
 ### Telecinesi
 *Livello:* M5  
-*Raggio d'azione:* 120'  
+*Raggio d'azione:* 30'  
 *Durata:* 1 ora
 
-L'incantatore può muovere oggetti usando solamente il potere della mente. La quantità di peso che può alzare e muovere è 20 libbre (9 kg) per livello. 
+L'incantatore può muovere oggetti usando solamente il potere della mente. La quantità di peso che può alzare e muovere è 20 libbre per livello. 
 
 ### Teletrasporto
 *Livello:* M5  
@@ -726,7 +728,7 @@ Trovare Trappole permette all'incantatore di percepire trappole sia magiche sia 
 
 L'incantesimo sposta l'essenza vitale dell'incantatore, la sua intelligenza e la sua anima in un oggetto (virtualmente può essere di qualunque tipo). Il "vaso" deve essere entro 30' dal corpo dell'incantatore affinché l'incantesimo abbia successo.
 
-Una volta all'interno del vaso magico, l'incantatore può possedere i corpi di altre creature e persone, ammesso che siano entro 120' dal vaso e falliscano un tiro salvezza. L'incantatore può ritornare la sua anima al vaso magico in ogni momento, e se il corpo che controlla viene ucciso, la sua essenza vitale torna immediatamente al vaso. Se il corpo dell'incantatore viene ucciso mentre la sua anima è nel vaso magico, l'anima non ha più una dimora oltre al vaso magico (anche se il mago senza corpo può ancora possedere corpi come prima). Se il vaso magico stesso viene distrutto mentre l'anima del mago è al suo interno, l'anima è persa. Il mago può tornare dal vaso magico al proprio corpo in qualunque momento, ponendo fine così all'incantesimo.
+Una volta all'interno del vaso magico, l'incantatore può possedere i corpi di altre creature e persone, ammesso che siano entro 120' dal vaso e falliscano un tiro salvezza. L'incantatore può far ritornare la sua anima al vaso magico in ogni momento, e se il corpo che controlla viene ucciso, la sua essenza vitale torna immediatamente al vaso. Se il corpo dell'incantatore viene ucciso mentre la sua anima è nel vaso magico, l'anima non ha più una dimora oltre al vaso magico (anche se il mago senza corpo può ancora possedere corpi come prima). Se il vaso magico stesso viene distrutto mentre l'anima del mago è al suo interno, l'anima è persa. Il mago può tornare dal vaso magico al proprio corpo in qualunque momento, ponendo fine così all'incantesimo.
 
 ### Volare
 *Livello:* M3  

@@ -5,7 +5,7 @@ parent: Regole Base
 
 # Capitolo 3: Razze
 
-In un mondo fantasy, gli umani spesso non sono soli. Gli elfi possono popolare le grandi foreste, i nani possono scavare le loro sale e miniere nel cuore della terra, e gli halfling possono risiedere nelle comode case di collina delle loro bucoliche contee. Al contrario, alcuni mondi fantasy descrivono una razza umana isolata contrapposta ad antichi mali preter-umani e alla cupa e selvaggia natura di mondi all'alba (o al crepuscolo) della civiltà umana stessa. Altri mondi fantasy, come terzo esempio, accentuano il bizzarro, con un'ampia varietà di razze fantasy a disposizione dei giocatori - tali mondi sono pieni di conflitti e contraddizioni, sempre con una nuova meraviglia da scoprire dietro il prossimo angolo. L'Arbitro determina quali razze non umane, se presenti, potete scegliere per i vostri personaggi.
+In un mondo fantasy, gli umani spesso non sono soli. Gli elfi possono popolare le grandi foreste, i nani possono scavare le loro sale e miniere nel cuore della terra e gli halfling possono risiedere nelle comode case di collina delle loro bucoliche contee. Al contrario, alcuni mondi fantasy descrivono una razza umana isolata contrapposta ad antichi mali preterumani e alla cupa e selvaggia natura di mondi all'alba (o al crepuscolo) della civiltà umana stessa. Altri mondi fantasy, come terzo esempio, accentuano il bizzarro, con un'ampia varietà di razze fantasy a disposizione dei giocatori - tali mondi sono pieni di conflitti e contraddizioni, sempre con una nuova meraviglia da scoprire dietro il prossimo angolo. L'Arbitro determina quali razze non umane, se presenti, potete scegliere per i vostri personaggi.
 
 ## Il Nano
 
@@ -89,7 +89,7 @@ Gli elfi avrebbero il vantaggio della magia e dell'armatura allo stesso tempo, q
 
 ## L'Halfling
 
-Gli halfling sono bassi, spesso corpulenti, e vivono nelle contee, comunità rustiche che di solito sono lontane da quelle dei popoli più grandi. Alcuni di loro hanno uno spirito leggermente avventuroso, abbastanza da avventurarsi almeno per un po', esplorando il mondo oltre le fattorie e i campi della contea locale.
+Gli halfling sono bassi, spesso corpulenti e vivono nelle contee, comunità rustiche che di solito sono lontane da quelle dei popoli più grandi. Alcuni di loro hanno uno spirito leggermente avventuroso, abbastanza da avventurarsi almeno per un po’ esplorando il mondo oltre le fattorie e i campi della contea locale.
 
 ### Abilità degli Halfling
 

@@ -61,7 +61,7 @@ Solamente i Chierici Legali hanno la capacità di scacciare i non-morti, facendo
 
 Se il risultato dei dadi è uguale o superiore al numero indicato sulla tabella, tutte le creature non-morte del tipo bersaglio vengono scacciate e fuggono per 3d6 round (o si accucciano impotenti, se non sono in grado di fuggire). Opzionalmente, l'Arbitro può decidere che solo 2d6 DV siano scacciati, iniziando dal più basso al più alto.
 
-Per i Chierici allineati legalmente, se la tabella indica una "D" allora la creatura non-morta viene distrutta automaticamente e si sgretola in polvere.
+Per i Chierici di allineamento legale, se la tabella indica una "D", la creatura non-morta viene distrutta automaticamente e si sgretola in polvere.
 
 #### Tabella 4: Scacciare i non-morti
 
@@ -78,7 +78,7 @@ Per i Chierici allineati legalmente, se la tabella indica una "D" allora la crea
 | 7   | Vampiro     | –                  | –   | –   | –   | 17  | 15  | 13  | 10  | 7   | 4   |
 | 8   | Vampiro     | –                  | –   | –   | –   | –   | 17  | 15  | 13  | 10  | 7   |
 | 9   | Vampiro     | –                  | –   | –   | –   | –   | –   | 17  | 15  | 13  | 10  |
-| 10  | Lich        | –                  | –   | –   | –   | –   | –   | –   | 17  | 15  | 13  |
+| 10+ | Lich        | –                  | –   | –   | –   | –   | –   | –   | 17  | 15  | 13  |
 
 #### Scacciare i non-morti (variante)
 
@@ -177,7 +177,7 @@ Al decimo livello, un Mago ottiene il titolo di "strega" o "stregone" e può cos
 
 ## Il Ladro (Opzionale)
 
-Mentre ci sono molti che brandiscono spade e incantesimi mentre esplorano tombe e sotterranei, il Ladro spera di recuperare le ricchezze perdute attraverso l'uso di astuzia e furtività. Anche se addestrato alle armi, non è un combattente di professione. Colpisce invece dall'ombra e i suoi occhi acuti vedono i pericoli che i suoi compagni non vedono. I ladri raramente sono nobili, ma sono più spesso professionisti pragmatici che cercano opportunità per accumulare rapidamente grandi ricchezze. Tuttavia, le loro abilità uniche li rendono molto utili per gli avventurieri e gli esploratori e ci sono alcuni tra loro che si attengono a un codice di "onore tra i ladri".
+Mentre ci sono molti che brandiscono spade e incantesimi quando esplorano tombe e sotterranei, il Ladro spera di recuperare le ricchezze perdute attraverso l'uso di astuzia e furtività. Anche se addestrato alle armi, non è un combattente di professione. Colpisce invece dall'ombra e i suoi occhi acuti vedono i pericoli che i suoi compagni non vedono. I ladri raramente sono nobili, ma sono più spesso professionisti pragmatici che cercano opportunità per accumulare rapidamente grandi ricchezze. Tuttavia, le loro abilità uniche li rendono molto utili per gli avventurieri e gli esploratori e ci sono alcuni tra loro che si attengono a un codice di "onore tra i ladri".
 
 I Ladri spesso vanno equipaggiati con poche armi e armature leggere, e si affidano a grimaldelli e strumenti per la sopravvivenza. Quando il combattimento è inevitabile, svaniscono nell'oscurità, pronti ad affondare un pugnale nella schiena dei nemici ignari. I pochi ladri che riescono ad accumulare fortuna e gloria è probabile che si ritirino e fondino una gilda di altre persone con abilità simili.
 

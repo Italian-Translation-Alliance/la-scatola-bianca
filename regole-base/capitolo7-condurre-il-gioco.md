@@ -31,7 +31,7 @@ Qualche Arbitro calcola i Punti Esperienza in quanto totale guadagnato collettiv
 Se scopriste che un qualunque sistema che state usando conduce i giocatori verso decisioni affrettate — come cercare combattimenti superflui o cercare di innescare trappole — dovreste calibrare il vostro sistema. Questo vale anche per il sistema "ufficiale" per conferire punti esperienza. Ricordate, l'Arbitro è il giudice ultimo di ciò che funziona meglio per una partita e qualunque regola può essere cambiata per adattarsi al gruppo.
 
 ### Scala di Avanzamento
-Ogni Arbitro ha il proprio stile di campagna e sarebbe sciocco per un autore imporre restrizioni inutili a chiunque giochi. Ciononostante, è prezioso ricordare che questo regolamento è stato pensato con la nozione che dei personaggi al 4° livello siano "eroici" e quindi le tabelle siano limitate al livello 10. Un Arbitro che desideri estendere le tabelle a livelli superiori e incoraggiato a farlo per adattarle allo stile della propria campagna.
+Ogni Arbitro ha il proprio stile di campagna e sarebbe sciocco per un autore imporre restrizioni inutili a chiunque giochi. Ciononostante, è prezioso ricordare che questo regolamento è stato pensato con la nozione che dei personaggi al 4° livello siano "eroici" e quindi le tabelle siano limitate al livello 10. Un Arbitro che desideri estendere le tabelle a livelli superiori è incoraggiato a farlo per adattarle allo stile della propria campagna.
 
 ### Sottomondo e Terre Selvagge
 Molti Arbitri creeranno mappe del Sottomondo o delle Terre Selvagge prima di giocare. I personaggi giocanti esploreranno la mappa non sapendo cosa aspettarsi.
@@ -115,11 +115,11 @@ Tirate 1d6 due volte per esagono per vedere se i personaggi si sono persi oppure
 
 *Il fattore di movimento è a bassa altitudine. Altitudini più elevate lo raddoppiano. 
 
-### Tabella degli Incontri nei Dungeon per Livello
+### Tabella degli Incontri nel sottomondo per Livello
 
 #### Tabella 38: Incontri nel Sottomondo
 
-| Livello del Dungeon                                          |  Livello Incontro (Tirare 1d6)  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  10 |
+| Livello del Dungeon                                          |  Livello Incontro (Tirare 1d6)  |     |     |     |     |     |     |     |     |     |
 |:------------------------------------------------------------:|:-------------------------------:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 |                                                              |  1                              |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  10 |
 |                               1                              | 1-3                             | 4-5 |  6  |     |     |     |     |     |     |     |
@@ -131,10 +131,10 @@ Tirate 1d6 due volte per esagono per vedere se i personaggi si sono persi oppure
 |                               7                              |                                 |     |     |     |     |  1  | 2-4 |  5  |  6  |     |
 |                               8                              |                                 |     |     |     |     |     | 1-2 | 3-5 |  6  |     |
 |                               9                              |                                 |     |     |     |     |     |     | 1-2 | 3-5 |  6  |
-|                              10+                             |                                 |     |     |     |     |     |     |  1  | 2-3 | 4-6 |
+|                              10                              |                                 |     |     |     |     |     |     |  1  | 2-3 | 4-6 |
 
 
-Per la classe dei personaggi incontrati, tirare un d6 per il loro allineamento: 1-3 = Caotico, 4-5 = Neutrale, 6 = Legale. La classe del personaggio può essere una qualunque delle razze o delle opzioni aggiuntive; l'Arbitro può scegliere un umanoide. Per esempio, invece di essere un Umano Guerriero di livello 5, potrebbe essere un Orco Guerriero di livello 5. 
+Per gli incontri con classi di personaggio, tirare un d6 per il loro allineamento: 1-3 = Caotico, 4-5 = Neutrale, 6 = Legale. La classe del personaggio può essere una qualunque delle razze o, come opzione aggiuntiva, l'Arbitro può scegliere un umanoide. Per esempio, invece di essere un Umano Guerriero di livello 5, potrebbe essere un Orco Guerriero di livello 5. 
 
 ### Livello degli Incontri
 
@@ -157,7 +157,7 @@ Per la classe dei personaggi incontrati, tirare un d6 per il loro allineamento: 
 | Tiro |       Livello 4      |      Livello 5       |      Livello 6     |
 |:----:|:--------------------:|:--------------------:|:------------------:|
 |   1  |   Segugio Infernale  |  Segugio Infernale   |  Segugio Infernale |
-|   2  |  Millepiede, Gigante |         Idra         |    Drago, Bianco   |
+|   2  |  Millepiedi, Gigante |         Idra         |    Drago, Bianco   |
 |   3  |     Doppelganger     |    Drago, Bianco     |     Drago, Nero    |
 |   4  |       Gargoyle       |      Coccatrice      |        Idra        |
 |   5  |    Cubo Gelatinoso   |     Muffa Gialla     |      Basilisco     |
@@ -268,7 +268,7 @@ Per la classe dei personaggi incontrati, tirare un d6 per il loro allineamento: 
 
 #### Altro
 
-| Tirare |     Drago     |       Non-Morto       |      Gigante      |
+| Tiro   |     Drago     |       Non-Morto       |      Gigante      |
 |:------:|:-------------:|:---------------------:|:-----------------:|
 |    1   |   Drago, Oro  |        Banshee        |      Efreeti      |
 |    2   |   Drago, Blu  |      Apparizione      |      Djinni       |

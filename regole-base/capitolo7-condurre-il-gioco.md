@@ -5,7 +5,7 @@ parent: Regole Base
 
 # Capitolo 7: Condurre il Gioco
 
-Condurre una partita di *La Scatola Bianca* è molto più semplice che gestire la maggior parte degli altri giochi di ruolo. Il motivo è che non contiene così tante regole e il vostro giudizio le oltrepasserà in ogni caso. La maggior parte delle situazioni sono gestite prendendo decisioni di buon senso riguardo a ciò che può accadere.
+Condurre una partita di *La Scatola Bianca* è molto più semplice che gestire la maggior parte degli altri giochi di ruolo. Il motivo è che non contiene così tante regole e il vostro giudizio le oltrepasserà in ogni caso. La maggior parte delle situazioni è gestita prendendo decisioni di buon senso riguardo a ciò che può accadere.
 
 Per esempio: i giocatori stanno combattendo con un gruppo di orchi e il guerriero vuole farne inciampare uno. Sta all'Arbitro decidere cosa debba fare il guerriero o quanto debba tirare per avere successo. Se il Giocatore decide che il suo personaggio sta per saltare attraverso un muro di fiamme, con svariate fiasche di olio infiammabile nel suo zaino, sta all'Arbitro determinare se esploderanno o meno.
 
@@ -14,17 +14,17 @@ Questo significa inventarsi un sacco di cose sul momento. Se non siete dei bravi
 *La Scatola Bianca* libererà la vostra creatività anche in termini di personalizzazione del gioco. A differenza di regolamenti più complessi, potete aggiungere regole della casa ovunque vogliate senza sbilanciare accidentalmente qualcosa sepolto da qualche altra parte nelle regole. Se volete usare i colpi o i fallimenti critici, aggiungeteli. Non romperete nulla — perché non c'è molto da rompere!
 
 ### Preparare Un'Avventura
-L'"avventura" è solo l'ambientazione per il gioco — solitamente una mappa e delle note riguardo certe località sulla mappa. Mano a mano che i giocatori vi diranno dove andranno i loro personaggi e che cosa faranno, farete riferimento alla mappa e alle vostre note per descrivere cosa succederà come conseguenza. Non provate a pianificare tutte le circostanze — è garantito che i giocatori faranno qualcosa di inaspettato durante l'avventura e dovrete improvvisare, pensando su due piedi e inventando nuove cose al volo. Come voi sfidate i giocatori con l'avventura, essi sfidano voi a stare al passo con la loro creatività collettiva.
+L'"avventura" è solo l'ambientazione per il gioco — solitamente una mappa e delle note riguardo a certe località sulla mappa. Mano a mano che i giocatori vi diranno dove andranno i loro personaggi e che cosa faranno, farete riferimento alla mappa e alle vostre note per descrivere cosa succederà come conseguenza. Non provate a pianificare tutte le circostanze — è garantito che i giocatori faranno qualcosa di inaspettato durante l'avventura e dovrete improvvisare, pensando su due piedi e inventando nuove cose al volo. Come voi sfidate i giocatori con l'avventura, essi sfidano voi a stare al passo con la loro creatività collettiva.
 
 ### Creare una Campagna
-Una campagna è il mondo al di là dell'avventura — le città, le foreste, le coste e i regni di tale mondo fantastico. I giocatori quasi sicuramente vorranno che i loro personaggi esplorino le Terre Selvagge, visitino le città e poter fare ogni cosa in questo mondo fantastico. All'inizio del gioco, vorrete forse definire una mappa di un singolo villaggio (come punto di partenza) e qualche area circostante (la località della prima avventura — forse una foresta). Quando i giocatori muoveranno i loro personaggi da un'avventura all'altra, potrete espandere passo dopo passo la mappa in un intero mondo fantastico con continenti, regni e maestosi imperi a vostra disposizione.
+Una campagna è il mondo al di là dell'avventura — le città, le foreste, le coste e i regni di tale mondo fantastico. I giocatori quasi sicuramente vorranno che i loro personaggi esplorino le Terre Selvagge, visitino le città e facciano ogni cosa in questo mondo fantastico. All'inizio del gioco, vorrete forse definire una mappa di un singolo villaggio (come punto di partenza) e qualche area circostante (la località della prima avventura — forse una foresta). Quando i giocatori muoveranno i loro personaggi da un'avventura all'altra, potrete espandere passo dopo passo la mappa in un intero mondo fantastico con continenti, regni e maestosi imperi a vostra disposizione.
 
-Se volete prendere una scorciatoia, potete ambientare la vostra intera campagna in un mondo fittizio creato da uno degli autori delle vostre storie preferite. Molti di questi hanno mappe e l'autore ha già creato i dettagli e l'atmosfera del mondo per voi. Per esempio: i mondi di Conan di Hyboria (Robert E. Howard), di Elric e del Campione Eterno (Michael Moorcock) e quello della Terra Morente (Jack Vance) sono ambientazioni fittizie pronte per essere giocate. Infatti, alcuni editori hanno già creato campagne per-confezionate per tutti questi esempi. 
+Se volete prendere una scorciatoia, potete ambientare la vostra intera campagna in un mondo fittizio creato da uno degli autori delle vostre storie preferite. Molti di questi hanno mappe e gli autori hanno già creato i dettagli e l'atmosfera del mondo per voi. Per esempio: i mondi di Conan di Hyboria (Robert E. Howard), di Elric e del Campione Eterno (Michael Moorcock) e quello della Terra Morente (Jack Vance) sono ambientazioni fittizie pronte per essere giocate. Infatti, alcuni editori hanno già creato campagne preconfezionate per tutti questi esempi. 
 
 ### Punti Esperienza
-I Punti Esperienza sono conferiti ai giocatori per avere ottenuto tesoro o ucciso mostri, come descritto nella sezione "Guadagnare Esperienza" nel Capitolo 5. Potrebbe sembrare contro intuitivo che il tesoro in qualche modo renda i personaggi più esperti, ma dare esperienza per il tesoro non ha a che fare solo con le monete d'oro. Le monete d'oro sono una misura al termine dell'avventura per valutare quanto i personaggi (i giocatori) sono stati astuti nel recuperarle. Le monete d'oro non sono l'unica fonte di esperienza — sono il prodotto misurabile di essa.
+I Punti Esperienza sono conferiti ai giocatori per avere ottenuto tesoro o ucciso mostri, come descritto nella sezione "Guadagnare Esperienza" nel Capitolo 5. Potrebbe sembrare controintuitivo che il tesoro in qualche modo renda i personaggi più esperti, ma dare esperienza per il tesoro non ha a che fare solo con le monete d'oro. Le monete d'oro sono una misura al termine dell'avventura per valutare quanto i personaggi (i giocatori) sono stati astuti nel recuperarle. Le monete d'oro non sono l'unica fonte di esperienza — sono il prodotto misurabile di essa.
 
-Detto ciò, ci sono molti modi alternativi per l'Arbitro per conferire Punti Esperienza. Per esempio, partecipazione attiva nella campagna potrebbe garantire esperienza per ogni ora di gioco reale, come anche risolvere enigmi e aiutare gli alleati. Una soluzione intelligente o una vittoria epica potrebbero conferire il doppio del normale ammontare di Punti Esperienza, mentre un fallimento clamoroso solo la metà.
+Detto ciò, ci sono molti modi alternativi per l'Arbitro di conferire Punti Esperienza. Per esempio, la partecipazione attiva nella campagna potrebbe garantire esperienza per ogni ora di gioco reale, come anche risolvere enigmi e aiutare gli alleati. Una soluzione intelligente o una vittoria epica potrebbero conferire il doppio del normale ammontare di Punti Esperienza, mentre un fallimento clamoroso solo la metà.
 
 Qualche Arbitro calcola i Punti Esperienza in quanto totale guadagnato collettivamente diviso equamente, dato che non tutti i personaggi hanno le stesse opportunità in una determinata avventura. Altri preferiscono un gioco più competitivo, dove ogni giocatore guadagna Punti Esperienza secondo i successi individuali. 
 
@@ -46,7 +46,7 @@ Nel Sottomondo, controllate ogni ora (sei turni) per i mostri erranti, mentre ne
 L'incontro specifico è tirato sulla tabella. La distanza iniziale dell'incontro dipende dalle circostanze.
 
 ### Tiro di Reazione
-La reazione dei mostri ai personaggi giocanti dovrebbe essere determinata dall'Arbitro in base all'intelligenza del mostro o al buon senso e alla situazione in cui l'incontro avviene. Mostri non intelligenti attaccheranno senza pensarci. Se ci fosse una qualunque incertezza riguardo alla reazione dei mostri, può essere effettuato un tiro sulla seguente tabella. Al valore ottenuto grazie al tiro possono essere applicati modificatori in base alla situazione o alle caratteristiche dei mostri o personaggi giocanti.
+La reazione dei mostri ai personaggi giocanti dovrebbe essere determinata dall’Arbitro in base all’intelligenza del mostro o al buon senso e alla situazione in cui l’incontro avviene. Mostri non intelligenti attaccheranno senza pensarci. Se c’è una qualunque incertezza riguardo alla reazione dei mostri, può essere effettuato un tiro sulla seguente tabella. Al valore ottenuto grazie al tiro possono essere applicati modificatori in base alla situazione o alle caratteristiche dei mostri o personaggi giocanti.
 
 #### Tabella 33: Tiro di Reazione
 
@@ -60,9 +60,9 @@ La reazione dei mostri ai personaggi giocanti dovrebbe essere determinata dall'A
 
 
 ### Perdersi e Incontri
-Nelle Terre Selvagge, se i personaggi stanno seguendo una strada o un sentiero, non c'è la possibilità di perdersi. Se tuttavia, stanno esplorando territori ignoti, c'è la possibilità di perdere la via in base al terreno che caratterizza l'esagono.
+Nelle Terre Selvagge, se i personaggi stanno seguendo una strada o un sentiero, non c'è la possibilità di perdersi. Se tuttavia stanno esplorando territori ignoti, c'è la possibilità di perdere la via in base al terreno che caratterizza l'esagono.
 
-Se su strade segnate o in mezzo all'ignoto, c'è sempre la possibilità di un incontro. 
+Sia su strade segnate sia in mezzo all'ignoto, c'è sempre la possibilità di un incontro. 
 
 Tirate 1d6 due volte per esagono per vedere se i personaggi si sono persi oppure avviene un incontro.
 
@@ -106,7 +106,7 @@ Tirate 1d6 due volte per esagono per vedere se i personaggi si sono persi oppure
 |:------------------:|:---------------------:|:-----------------:|
 |  Drago, Giovane  |          18             |         3         |
 |   Drago, Adulto  |          24             |         4         |
-| Drago, Fortunato |          96             |         12        |
+| Drago, Fortunato |          96             |         16        |
 |   Tappeto Volante  |          24           |         4         |
 |       Grifone      |          30           |         5         |
 |      Ippogrifo     |          36           |         6         |

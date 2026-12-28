@@ -39,9 +39,9 @@ Per le campagne che danno a ogni razza il proprio dialetto, i nani dovrebbero es
 
 ## L'Elfo
 
-L'Arbitro può interpretare gli Elfi in modi molti diversi. Sono i folletti della leggenda irlandese, i Vanir della mitologia norrena, o forse qualcosa di più simile agli Elfi dell'immaginario di Tolkien?
+L'Arbitro può interpretare gli Elfi in molti modi diversi. Sono i folletti della leggenda irlandese, i Vanir della mitologia norrena, o forse qualcosa di più simile agli Elfi dell'immaginario di Tolkien?
 
-Per iniziare, la maggior parte degli Elfi è associata alla magia, oltre a essere abili con la spada e l'arco. L'avventuriero elfico può scegliere ogni giorno - magari quando sorge la luna - se usare le capacità del guerriero o del mago. Di conseguenza, l'elfo ha due percorsi di avanzamento alternativi (punti esperienza, dadi vita, tiri salvezza, bonus "per colpire", ecc.) a seconda che quel giorno abbia indossato l'acciaio o abbia evocato il potere della magia. Gli elfi devono usare un libro di incantesimi per preparare gli incantesimi, proprio come un mago. Gli incantesimi scompaiono dalla sua memoria una volta lanciati, finché non vengono preparati di nuovo. 
+Per iniziare, la maggior parte degli Elfi è associata alla magia ed è abile con la spada e l'arco. L'avventuriero elfico può scegliere ogni giorno - magari quando sorge la luna - se usare le capacità del guerriero o del mago. Di conseguenza, l'elfo ha due percorsi di avanzamento alternativi (punti esperienza, dadi vita, tiri salvezza, bonus "per colpire", ecc.) a seconda che quel giorno abbia indossato l'acciaio o abbia evocato il potere della magia. Gli elfi devono usare un libro di incantesimi per preparare gli incantesimi, proprio come un mago. Gli incantesimi scompaiono dalla sua memoria una volta lanciati, finché non vengono preparati di nuovo. 
 
 ### Abilità degli Elfi
 
@@ -67,7 +67,7 @@ Per le campagne che danno a ogni razza il proprio dialetto, gli elfi dovrebbero 
 
 ## L'Elfo (Variante)
 
-Alcuni arbitri potrebbero voler permettere all'elfo di avanzare come una fusione di guerriero e un mago invece che farlo passare da uno all'altro di continuo. In questo modello, potrebbe essere usata piuttosto la seguente tabella di avanzamento. A parte l'avanzamento del personaggio e alle restrizioni su armi e armature, le abilità della razza elfica rimangono le stesse.
+Alcuni Arbitri potrebbero voler permettere all'elfo di avanzare come una fusione di guerriero e mago invece che farlo passare da uno all'altro di continuo. In questo modello, potrebbe essere usata piuttosto la seguente tabella di avanzamento. A parte l'avanzamento del personaggio e le restrizioni su armi e armature, le abilità della razza elfica rimangono le stesse.
 
 #### Tabella 8: Avanzamento dell'Elfo
 
@@ -95,7 +95,7 @@ Gli halfling sono bassi, spesso corpulenti, e vivono nelle contee, comunità rus
 
 #### Avanzamento del Personaggio
 
-Gli halfling possono scegliere tra due classi, il Guerriero o il Ladro (se disponibile) e in genere è permesso loro di avanzare fino al 4° come guerriero e al 6° come ladro.
+Gli halfling possono scegliere tra due classi, il Guerriero o il Ladro (se disponibile), e in genere è permesso loro di avanzare fino al 4° come guerriero e al 6° come ladro.
 
 #### Restrizioni su Armi e Armature
 

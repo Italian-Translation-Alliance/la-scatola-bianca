@@ -8,7 +8,7 @@ Ogni personaggio inizia il gioco con 3d6x10 pezzi d'oro, che vengono usati per c
 
 ## Peso dell'equipaggiamento
 
-Si presume che un equipaggiamento vario di livello "normale" pesi 10 libbre. Se il tesoro è aggiunto a quest'ultimo, ogni moneta e gemma si presume pesi 0,1 libbre.
+Si presume che un equipaggiamento vario di livello "normale" pesi 10 libbre. Se il tesoro è aggiunto a quest'ultimo, si presume che ogni moneta e gemma pesi 0,1 libbre.
 
 ## Danno dell'arma (opzionale)
 
@@ -120,7 +120,7 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 
 \* La cadenza di fuoco è il numero di proiettili che possono essere tirati per round di combattimento
 
-† È previsto un bonus "per colpire" di +2 per le armi a distanza utilizzate a breve corto raggio (x1), un bonus di +1 "per colpire" a medio raggio (x2) e nessun bonus o penalità per gli attacchi a lunga distanza (x3)
+† È previsto un bonus "per colpire" di +2 per le armi a distanza utilizzate a corto raggio (x1), un bonus di +1 "per colpire" a medio raggio (x2) e nessun bonus o penalità per gli attacchi a lunga distanza (x3)
 
 #### Tabella 13: Armature
 

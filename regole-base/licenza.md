@@ -15,7 +15,7 @@ a condizione che:
 1. sia mantenuto e riportato integralmente la Licenza OGL qui sotto, comprensiva della COPYRIGHT NOTICE, anche nei prodotti derivati. Il testo della OGL deve essere riportato in versione originale, non tradotto o alterato ed è proprietà della Wizard of the Coast;
 2. se il prodotto dichiara la compatibilità con *La Scatola Bianca* deve essere dichiarato: *Questo prodotto è una pubblicazione indipendente di [nome autore/editore] e non è affiliato con l'Italian Translation Alliance*.
 
-Nel caso siano rispettate le condizioni sopra riportate è possibile utilizzare il **logo di compatibilità** disponibile [QUI](/assets/img/lsb_logo_compatibilità.png). Il logo utilizza un'[icona](https://game-icons.net/1x1/lorc/wyvern.html) di [Lorc](https://lorcblog.blogspot.com/) rilasciata sotto licenza CC-BY 3..0
+Nel caso siano rispettate le condizioni sopra riportate è possibile utilizzare il **logo di compatibilità** disponibile [QUI](/assets/img/lsb_logo_compatibilità.png). Il logo utilizza un'[icona](https://game-icons.net/1x1/lorc/wyvern.html) di [Lorc](https://lorcblog.blogspot.com/) rilasciata sotto licenza CC-BY 3.0
 
 ## Licenza del sito Web SRD
 Ad esclusione del testo del regolamento, soggetto a OGL, i file sorgenti del sito del Web SRD contenuti nel branch gh-pages sono sotto licenza MIT.

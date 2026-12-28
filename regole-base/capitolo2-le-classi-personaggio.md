@@ -11,7 +11,7 @@ Il gioco prevede quattro possibili Classi Personaggio: il Chierico, il Guerriero
 
 I Chierici sono sacerdoti in armatura che servono un particolare allineamento, religione o divinità patrona. I giocatori possono inventare i dettagli se l'Arbitro non usa una particolare mitologia per la campagna. Se l'Arbitro è agli inizi, la mitologia e gli altri dettagli del mondo per la campagna spesso si svilupperanno in un secondo momento.
 
-Il Chierico è un campione della sua fede e del suo allineamento morale. Il personaggio potrebbe essere un sinistro cacciatore di streghe, un esorcista di demoni, uno splendente cavaliere della fede, o un agente segreto della gerarchia del tempio. Poiché molte delle abilità del Chierico sono orientate alla guarigione e alla protezione, tendono a svolgere un ruolo di supporto durante il combattimento. Tuttavia, sono in grado di stare spalla a spalla con i guerrieri del gruppo, se necessario, almeno per un po'. I Chierici devono essere o Legali (buoni) o Caotici (malvagi); non esistono Chierici Neutrali, a meno che l'Arbitro non decida altrimenti.
+Il Chierico è un campione della sua fede e del suo allineamento morale. Il personaggio potrebbe essere un sinistro cacciatore di streghe, un esorcista di demoni, uno splendente cavaliere della fede, o un agente segreto della gerarchia del tempio. Poiché molte delle abilità del Chierico sono orientate alla guarigione e alla protezione, i Chierici tendono a svolgere un ruolo di supporto durante il combattimento. Tuttavia, sono in grado di stare spalla a spalla con i guerrieri del gruppo, se necessario, almeno per un po'. I Chierici devono essere o Legali (buoni) o Caotici (malvagi); non esistono Chierici Neutrali, a meno che l'Arbitro non decida altrimenti.
 
 #### Tabella 3: Avanzamento del Chierico
 
@@ -49,7 +49,7 @@ I Chierici possono usare il loro potere divino per bandire i non-morti, facendol
 
 #### Fondare un tempio
 
-Al decimo livello si ottiene il grado di "Patriarca". Un chierico che sceglie di costruire e dedicare un tempio a una divinità, può attirare un seguito di fedeli che gli giurano fedeltà. Se il chierico cambia allineamento dopo aver costruito un tempio, il personaggio perderà tutti i seguaci (e probabilmente dovrà affrontare una rivolta).
+Al decimo livello si ottiene il grado di "Patriarca". Un chierico che sceglie di costruire e dedicare un tempio a una divinità può attirare un seguito di fedeli che gli giurano fedeltà. Se il chierico cambia allineamento dopo aver costruito un tempio, il personaggio perderà tutti i seguaci (e probabilmente dovrà affrontare una rivolta).
 
 #### Bonus di Esperienza per la Saggezza
 
@@ -59,7 +59,7 @@ La Saggezza è l'Attributo Primario dei Chierici. I Chierici con Saggezza pari o
 
 Solamente i Chierici Legali hanno la capacità di scacciare i non-morti, facendoli fuggire o distruggendoli del tutto. Quando tentano di scacciare, tirano 3d6 e consultano la tabella Scacciare i non-morti per il risultato. Si può fare un solo tentativo per scacciare a ogni incontro.
 
-Se il risultato dei dadi è uguale o superiore al numero indicato sulla tabella, tutte le creature non-morte del tipo bersaglio vengono scacciate e fuggono per 3d6 round (o si accucciano impotenti, se non sono in grado di fuggire). Opzionalmente, l'Arbitro può decidere che solo 2d6 DV siano scacciati, iniziando dal più basso al più alto.
+Se il risultato dei dadi è uguale o superiore al numero indicato sulla tabella, tutte le creature non-morte del tipo bersaglio vengono scacciate e fuggono per 3d6 round (o si accucciano impotenti, se non sono in grado di fuggire). Opzionalmente, l'Arbitro può decidere che solo 2d6 DV siano scacciati, partendo dal più basso e proseguendo verso il più alto.
 
 Per i Chierici allineati legalmente, se la tabella indica una "D" allora la creatura non-morta viene distrutta automaticamente e si sgretola in polvere.
 
@@ -82,15 +82,15 @@ Per i Chierici allineati legalmente, se la tabella indica una "D" allora la crea
 
 #### Scacciare i non-morti (variante)
 
-Gli Arbitri che desiderano limitare l'uso dell'abilità Scacciare i non-morti potrebbero provare a considerarlo come un semplice incantesimo da chierico di 1° livello.
+Gli Arbitri che desiderano limitare l'uso dell'abilità Scacciare i non-morti potrebbero provare a considerarla come un semplice incantesimo da chierico di 1° livello.
 
 #### Chierici caotici e non-morti (opzionale)
 
-Molti Arbitri permettono ai Chierici Caotici, così come ai Chierici Legali, di scacciare i non-morti. Se i Chierici Caotici possono scacciare i non-morti, trattate un risultato di "D" sulla tabella in modo leggermente diverso; invece di distruggere la creatura non-morta, il Chierico Caotico la costringe al suo servizio. Seguirà i comandi del personaggio, sebbene l'Arbitro stabilirà le limitazioni di questo potere. Il Chierico potrebbe tenere sotto controllo solo un certo numero di non-morti alla volta (o un certo numero di Dadi Vita) - il livello del Chierico è un buon riferimento da usare per questo limite, sia che si tratti di un numero massimo di creature non morte o di un numero massimo di Dadi Vita totali.
+Molti Arbitri permettono ai Chierici Caotici, così come ai Chierici Legali, di scacciare i non-morti. Se i Chierici Caotici possono scacciare i non-morti, trattate un risultato di "D" sulla tabella in modo leggermente diverso; invece di distruggere la creatura non-morta, il Chierico Caotico la costringe al suo servizio. Seguirà i comandi del personaggio, sebbene l'Arbitro stabilisca le limitazioni di questo potere. Il Chierico potrebbe tenere sotto controllo solo un certo numero di non-morti alla volta (o un certo numero di Dadi Vita) - il livello del Chierico è un buon riferimento da usare per questo limite, sia che si tratti di un numero massimo di creature non-morte o di un numero massimo di Dadi Vita totali.
 
 ## Il Guerriero
 
-Il Guerriero è un soldato, addestrato alla battaglia e all'uso di armature e armi. Il vostro personaggio potrebbe essere un feroce predone vichingo, un samurai vagabondo o un cavaliere medievale. Poiché è la meglio equipaggiata tra tutte le classi personaggio a infliggere e assorbire danni, i Guerrieri finiscono spesso in prima linea, affrontando draghi, goblin e cultisti malvagi. Se siete il Guerriero del gruppo, il lavoro sporco spetta a voi.
+Il Guerriero è un soldato, addestrato alla battaglia e all’uso di armature e armi. Il vostro personaggio potrebbe essere un feroce predone vichingo, un samurai vagabondo o un cavaliere medievale. Poiché è la classe meglio equipaggiata tra tutte le classi personaggio nell’infliggere e assorbire danni, i Guerrieri finiscono spesso in prima linea, affrontando draghi, goblin e cultisti malvagi. Se siete il Guerriero del gruppo, il lavoro sporco spetta a voi.
 
 #### Tabella 5: Avanzamento del Guerriero
 
@@ -123,7 +123,7 @@ I Guerrieri ricevono un bonus di +2 ai Tiri Salvezza contro Morte e Veleno (a me
 
 #### Costruire un Castello
 
-Al nono livello, un Guerriero che sceglie di costruire un castello si considera aver raggiunto il grado di "barone" o "baronessa", conferitogli dal sovrano o dal monarca locale.
+Al nono livello, un Guerriero che sceglie di costruire un castello ottiene il rango di "barone" o "baronessa", conferitogli dal sovrano o dal monarca locale.
 Il personaggio può scegliere di attirare un seguito di soldati, che giureranno la loro lealtà come fedeli seguaci.
 
 ### Bonus di Esperienza per la Forza
@@ -132,7 +132,7 @@ La Forza è l'Attributo Primario dei Guerrieri, il che significa che un punteggi
 
 ## Il Mago
 
-Il Mago è una figura misteriosa, uno studente di poteri arcani e di magia nera. Possono essere avversari devastanti. Tuttavia, ai livelli più bassi, sono piuttosto vulnerabili e devono essere protetti dagli altri membri del gruppo. Man mano che progrediscono, i maghi diventano generalmente la più potente delle Classi Personaggio, in grado di influenzare i destini politici di grandi regni e di creare potenti artefatti magici.
+Il Mago è una figura misteriosa, uno studioso di poteri arcani e di magia nera. Può essere un avversario devastante. Tuttavia, ai livelli più bassi, è piuttosto vulnerabile e deve essere protetto dagli altri membri del gruppo. Man mano che progredisce, il Mago diventa generalmente il più potente delle Classi Personaggio, in grado di influenzare i destini politici di grandi regni e di creare potenti artefatti magici.
 
 #### Tabella 6: Avanzamento del Mago
 
@@ -179,7 +179,7 @@ Al decimo livello, un Mago ottiene il titolo di "strega" o "stregone" e può cos
 
 Mentre ci sono molti che brandiscono spade e incantesimi mentre esplorano tombe e sotterranei, il Ladro spera di recuperare le ricchezze perdute attraverso l'uso di astuzia e furtività. Anche se addestrato alle armi, non è un combattente di professione. Colpisce invece dall'ombra e i suoi occhi acuti vedono i pericoli che i suoi compagni non vedono. I ladri raramente sono nobili, ma sono più spesso professionisti pragmatici che cercano opportunità per accumulare rapidamente grandi ricchezze. Tuttavia, le loro abilità uniche li rendono molto utili per gli avventurieri e gli esploratori e ci sono alcuni tra loro che si attengono a un codice di "onore tra i ladri".
 
-I Ladri spesso vanno equipaggiati con poche armi e armature leggere, e si affidano a grimaldelli e strumenti per la sopravvivenza. Quando il combattimento è inevitabile, svaniscono nell'oscurità, pronti ad affondare un pugnale nella schiena dei nemici ignari. I pochi ladri che riescono ad accumulare fortuna e gloria è probabile che si ritirino e fondino una gilda di altre persone con abilità simili.
+I Ladri spesso vanno equipaggiati con poche armi e armature leggere e si affidano a grimaldelli e strumenti per la sopravvivenza. Quando il combattimento è inevitabile, svaniscono nell'oscurità, pronti ad affondare un pugnale nella schiena dei nemici ignari. È probabile che i pochi ladri che riescono ad accumulare fortuna e gloria si ritirino e fondino una gilda di altre persone con abilità simili.
 
 #### Tabella 7: Avanzamento del Ladro
 
@@ -208,11 +208,11 @@ Ogni volta che un Ladro attacca un avversario che non è consapevole della sua p
 
 #### Tiro salvezza
 
-I Ladri ricevono un bonus di +2 a qualsiasi tiro salvezza effettuato per ridurre o evitare gli effetti di qualsiasi trappola, magica o terrena.
+I Ladri ricevono un bonus di +2 a qualsiasi tiro salvezza effettuato per ridurre o evitare gli effetti di qualsiasi trappola, magica o non magica.
 
 #### Furto
 
-I ladri sono furtivi e dai piedi leggeri e l'abilità di furto può essere utilizzata per qualsiasi azione clandestina o basata sulla furtività: borseggiare o scassinare serrature, scoprire e disarmare trappole, rimanere silenziosi e nascosti mentre ci si muove o persino scalare muri a mani nude. Se il risultato del tiro è uguale o inferiore al suo punteggio nell'abilità di Ladro, il Ladro ha successo nel suo tentativo. I ladri non sono spesso consapevoli di quando i loro tentativi di rimanere furtivi falliscono, il ladro crede sempre di aver avuto successo.
+I ladri sono furtivi e dai piedi leggeri e l'abilità di furto può essere utilizzata per qualsiasi azione clandestina o basata sulla furtività: borseggiare o scassinare serrature, scoprire e disarmare trappole, rimanere silenziosi e nascosti mentre ci si muove o persino scalare muri a mani nude. Se il risultato del tiro è uguale o inferiore al suo punteggio nell'abilità di Ladro, il Ladro ha successo nel suo tentativo. I ladri non sono spesso consapevoli di quando i loro tentativi di rimanere furtivi falliscono; il ladro crede sempre di aver avuto successo.
 
 #### Fondare una Gilda
 

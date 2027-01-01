@@ -59,7 +59,7 @@ La Saggezza è l'Attributo Primario dei Chierici. I Chierici con Saggezza pari o
 
 Solamente i Chierici Legali hanno la capacità di scacciare i non-morti, facendoli fuggire o distruggendoli del tutto. Quando tentano di scacciare, tirano 3d6 e consultano la tabella Scacciare i non-morti per il risultato. Si può fare un solo tentativo per scacciare a ogni incontro.
 
-Se il risultato dei dadi è uguale o superiore al numero indicato sulla tabella, tutte le creature non-morte del tipo bersaglio vengono scacciate e fuggono per 3d6 round (o si accucciano impotenti, se non sono in grado di fuggire). Opzionalmente, l'Arbitro può decidere che solo 2d6 DV siano scacciati, partendo dal più basso e proseguendo verso il più alto.
+Se il risultato dei dadi è uguale o superiore al numero indicato sulla tabella, tutte le creature non-morte del tipo bersaglio vengono scacciate e fuggono per 3d6 round (o si accucciano impotenti, se non sono in grado di fuggire). Opzionalmente, l'Arbitro può decidere che solo 2d6 DV siano scacciati, in ordine crescente.
 
 Per i Chierici allineati legalmente, se la tabella indica una "D" allora la creatura non-morta viene distrutta automaticamente e si sgretola in polvere.
 
@@ -90,7 +90,7 @@ Molti Arbitri permettono ai Chierici Caotici, così come ai Chierici Legali, di 
 
 ## Il Guerriero
 
-Il Guerriero è un soldato, addestrato alla battaglia e all’uso di armature e armi. Il vostro personaggio potrebbe essere un feroce predone vichingo, un samurai vagabondo o un cavaliere medievale. Poiché è la classe meglio equipaggiata tra tutte le classi personaggio nell’infliggere e assorbire danni, i Guerrieri finiscono spesso in prima linea, affrontando draghi, goblin e cultisti malvagi. Se siete il Guerriero del gruppo, il lavoro sporco spetta a voi.
+Il Guerriero è un soldato, addestrato alla battaglia e all’uso di armature e armi. Il vostro personaggio potrebbe essere un feroce predone vichingo, un samurai vagabondo o un cavaliere medievale. Poiché è la classe meglio equipaggiata tra tutte le classi personaggio per infliggere e assorbire danni, i Guerrieri finiscono spesso in prima linea, affrontando draghi, goblin e cultisti malvagi. Se siete il Guerriero del gruppo, il lavoro sporco spetta a voi.
 
 #### Tabella 5: Avanzamento del Guerriero
 
@@ -123,7 +123,7 @@ I Guerrieri ricevono un bonus di +2 ai Tiri Salvezza contro Morte e Veleno (a me
 
 #### Costruire un Castello
 
-Al nono livello, un Guerriero che sceglie di costruire un castello ottiene il rango di "barone" o "baronessa", conferitogli dal sovrano o dal monarca locale.
+Al nono livello, un Guerriero che sceglie di costruire un castello si considera aver raggiunto il grado di "barone" o "baronessa", conferitogli dal sovrano o dal monarca locale.
 Il personaggio può scegliere di attirare un seguito di soldati, che giureranno la loro lealtà come fedeli seguaci.
 
 ### Bonus di Esperienza per la Forza
@@ -208,7 +208,7 @@ Ogni volta che un Ladro attacca un avversario che non è consapevole della sua p
 
 #### Tiro salvezza
 
-I Ladri ricevono un bonus di +2 a qualsiasi tiro salvezza effettuato per ridurre o evitare gli effetti di qualsiasi trappola, magica o non magica.
+I Ladri ricevono un bonus di +2 a qualsiasi tiro salvezza effettuato per ridurre o evitare gli effetti di qualsiasi trappola, magica o mondana.
 
 #### Furto
 

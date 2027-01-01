@@ -26,7 +26,7 @@ Mentre create il vostro personaggio e leggete le regole, vedrete che ci sono div
 
 ### Schede Personaggio
 
-Una scheda Personaggio è un foglio di carta pensato per organizzare e contenere quasi tutte le informazioni necessarie per il PG, a beneficio sia dell'Arbitro che del Giocatore.
+Una scheda Personaggio è un foglio di carta pensato per organizzare e contenere quasi tutte le informazioni necessarie riguardanti un PG, a beneficio sia dell'Arbitro che del Giocatore.
 Per *La Scatola Bianca*, il foglio del personaggio può essere una cosa molto semplice, come un cartoncino formato A7, con equipaggiamento e incantesimi scritti sul retro.
 
 ## Attributi

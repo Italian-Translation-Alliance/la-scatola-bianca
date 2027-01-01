@@ -8,7 +8,7 @@ Ogni personaggio inizia il gioco con 3d6x10 pezzi d'oro, che vengono usati per c
 
 ## Peso dell'equipaggiamento
 
-Si presume che un equipaggiamento vario di livello "normale" pesi 10 libbre. Se il tesoro è aggiunto a quest'ultimo, si presume che ogni moneta e gemma pesi 0,1 libbre.
+Si presume che un equipaggiamento vario di livello "normale" pesi 10 libbre. Se il tesoro è aggiunto a quest'ultimo, si presume che ogni moneta o gemma pesi 0,1 libbre.
 
 ## Danno dell'arma (opzionale)
 

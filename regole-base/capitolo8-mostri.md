@@ -292,7 +292,7 @@ Un destriero notturno è un cavallo nero con occhi rosso fuoco e una criniera di
 *Movimento*: 9/24 (quando vola)  
 *DVE/PE*: 9/1,100
 
-I Djinn sono tra i geni del folklore, creature dell'aria (e forse dei piani elementali). Possono trasportare 700 libbre di peso e hanno una serie di poteri magici. Un djinni può creare cibo e acqua di alta qualità, così come oggetti di legno e stoffa; può anche creare oggetti di metallo (comprese le monete), ma tutti i metalli creati magicamente scompaiono nel tempo. I Djinn possono evocare delle illusioni che, sebbene siano a loro modo eccellenti, scompaiono quando vengono toccate. I djinn possono trasformarsi in forma gassosa (non possono attaccare o essere attaccati, possono entrare in qualsiasi area che non sia ermeticamente chiusa) e possono diventare invisibili a volontà. Infine, un djinni può trasformarsi in un turbine molto simile a un elementale dell'aria, spazzando via qualsiasi creatura con uno o meno dadi vita (il diametro del turbine è di 10'). Tipi più potenti di djinn potrebbero essere in grado di concedere desideri limitati o addirittura veri desideri.
+I Djinn sono uno dei geni del folklore, creature dell'aria (e forse dei piani elementali). Possono trasportare 700 libbre di peso e hanno una serie di poteri magici. Un djinni può creare cibo e acqua di alta qualità, così come oggetti di legno e stoffa; può anche creare oggetti di metallo (comprese le monete), ma tutti i metalli creati magicamente scompaiono nel tempo. I Djinn possono evocare delle illusioni che, sebbene siano a loro modo eccellenti, scompaiono quando vengono toccate. I djinn possono trasformarsi in forma gassosa (non possono attaccare o essere attaccati, possono entrare in qualsiasi area che non sia ermeticamente chiusa) e possono diventare invisibili a volontà. Infine, un djinni può trasformarsi in un turbine molto simile a un elementale dell'aria, spazzando via qualsiasi creatura con uno o meno dadi vita (il diametro del turbine è di 10'). Tipi più potenti di djinn potrebbero essere in grado di concedere desideri limitati o addirittura veri desideri.
 
 ### Doppelganger
 
@@ -425,7 +425,7 @@ Le driadi sono bellissimi spiriti arborei femminili e non si avventurano lontano
 *Movimento*: 9/24 (quando vola)  
 *DVE/PE*: 12/2,000
 
-Gli Efreet sono un tipo di genio, associato al fuoco (a differenza dei djinn, che hanno poteri sull'aria). Gli efreet possono trasportare fino a mille libbre di peso, e nelle giuste circostanze possono essere asserviti (finché non capiscono come liberarsi). Un efreeti può lanciare Muro di Fuoco. Appare come un umano gigante dai tratti crudeli, con la pelle tremolante di fiamme.
+Gli Efreet sono un tipo di genio, associato al fuoco (a differenza dei djinn, che hanno poteri sull'aria). Gli efreet possono trasportare fino a mille libbre di peso, e nelle giuste circostanze possono essere asserviti (finché non capiscono come liberarsi). Un efreeti può lanciare Muro di Fuoco. Appaiono come umani giganti dai tratti crudeli, con la pelle tremolante di fiamme.
 
 ## Elementali
 
@@ -495,7 +495,7 @@ L'esempio di cui sopra è per un elfo tipico; i guerrieri addestrati avrebbero p
 *Movimento*: 12  
 *DVE/PE*: 2/30
 
-Questi cugini degli elfi di superficie hanno la pelle scura e i capelli bianchi. Razziano tutti gli abitanti della superficie, ma soprattutto gli elfi che odiano di più. Solitamente brandiscono spade corte (1d6 danni) e balestre leggere i cui dardi sono rivestiti di un veleno paralizzante (1d6 danni, con tiro salvezza per evitare di rimanere paralizzati per un turno). Sono straordinariamente furtivi, sorprendendo i loro nemici con 1-4 su 1d6. Sono anche molto resistenti alla magia, ricevendo un bonus di +5 a tutti i tiri salvezza effettuati per resistere alla magia.
+Questi cugini degli elfi di superficie hanno la pelle scura e i capelli bianchi. Razziano tutti gli abitanti della superficie, ma soprattutto gli elfi che odiano di più. Solitamente brandiscono spade corte (1d6 danni) e balestre leggere i cui dardi sono rivestiti di un veleno paralizzante (1d6 danni, tiro salvezza per non venir paralizzati per un turno). Sono straordinariamente furtivi, sorprendendo i loro nemici con 1-4 su 1d6. Sono anche molto resistenti alla magia, ricevendo un bonus di +5 a tutti i tiri salvezza effettuati per resistere alla magia.
 
 ### Fata Drago
 
@@ -1119,7 +1119,7 @@ Gli scheletri sono ossa animate dei morti e sono solitamente sotto il controllo 
 *Movimento*: 12  
 *DVE/PE*: 5/240; 6/400; 7/600; 8/800
 
-I segugi infernali sono cani sputafuoco degli inferi o dei piani inferiori. Oltre a mordere, possono sputare fuoco ogni round, infliggendo 2 danni per dado vita (raggio di 10', tiro salvezza per metà del danno).
+I segugi infernali sono cani sputafuoco degli inferi o dei piani inferiori. Oltre a mordere, possono sputare fuoco ogni round, infliggendo 2 danni per dado vita (raggio di 10', tiro salvezza per dimezzare il danno).
 
 ### Serpente Marino
 
@@ -1130,7 +1130,7 @@ I segugi infernali sono cani sputafuoco degli inferi o dei piani inferiori. Oltr
 *Movimento*: 18 (quando nuota)  
 *DVE/PE*: 30/8,400
 
-La dimensione e la natura dei serpenti marini sono una questione che spetta all'Arbitro determinare. Il serpente marino qui raffigurato sarebbe di dimensioni medie, circa 60' di lunghezza, con quelli più piccoli che sono la metà di quella dimensione (con statistiche aggiustate, ovviamente), e quelli grandi che sono circa il 50% più grandi di quello descritto qui. Un serpente marino sarebbe senza dubbio in grado di inghiottire un uomo intero, probabilmente con un tiro di attacco naturale di 14 o superiore. Un personaggio inghiottito intero verrebbe digerito entro, forse, tre ore.
+La dimensione e la natura dei serpenti marini sono questioni che spetta all'Arbitro determinare. Il serpente marino qui raffigurato sarebbe di dimensioni medie, circa 60' di lunghezza, mentre quelli più piccoli sono circa la metà (con statistiche aggiustate, ovviamente), e i più grandi che sono circa il 50% più grossi di quello descritto qui. Un serpente marino sarebbe senza dubbio in grado di inghiottire un uomo intero, probabilmente con un tiro di attacco naturale di 14 o superiore. Un personaggio inghiottito intero verrebbe digerito entro, forse, tre ore.
 
 ### Sidhe
 

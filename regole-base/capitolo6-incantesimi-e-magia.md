@@ -124,7 +124,7 @@ Questo incantesimo affligge le creature viventi bipedi di taglia umana o più pi
 *Raggio d'azione:* A discrezione dell'Arbitro  
 *Durata:* Permanente
 
-Questo incantesimo anima scheletri o zombie da corpi morti. 1d6 non-morti sono animati (per ogni livello dell'incantatore dall'8° in su). I corpi rimangono animati finché non vengono distrutti o l'incantesimo non viene dissolto.
+Questo incantesimo anima scheletri o zombie da corpi morti. 1d6 non-morti sono animati (per livello dell'incantatore dall'8° in su). I corpi rimangono animati finché non vengono distrutti o l'incantesimo dissolto.
 
 ### Benedire (Maledire)
 *Livello:* C2  
@@ -161,7 +161,7 @@ Questo incantesimo chiude una porta o un cancello magicamente per la sua intera 
 *Raggio d'azione:* Incantatore  
 *Durata:* 3 domande
 
-Poteri superiori concedono una risposta a tre quesiti che l'incantatore pone. Ai poteri superiori non piace essere interrogati costantemente da meri mortali, quindi l'incantesimo dovrebbe essere limitato a un lancio a settimana. L'Arbitro potrebbe concedere all'incantatore di lanciare un incantesimo di Comunione rafforzato da sei domande una volta l'anno.
+Poteri superiori concedono risposta a tre quesiti che l'incantatore pone. Ai poteri superiori non piace essere interrogati costantemente da meri mortali, quindi l'incantesimo dovrebbe essere limitato a un lancio a settimana. L'Arbitro potrebbe concedere all'incantatore di lanciare un incantesimo di Comunione rafforzato da sei domande una volta l'anno.
 
 ### Confusione
 *Livello:* M4  
@@ -411,7 +411,7 @@ Questo incantesimo indica all'incantatore la direzione corretta (in linea d'aria
 *Raggio d'azione:* 30'  
 *Durata:* Finché non viene completata
 
-Se la vittima fallisce il tiro salvezza, l'incantatore può affidargli un compito. Se il Mago lancia questo incantesimo la vittima morirà se ignorerà totalmente la missione. Se un Chierico lancia questo incantesimo il fallimento della creatura nell'obbedire si tradurrà in una maledizione che l'Arbitro dovrà determinare. 
+Se la vittima fallisce il tiro salvezza, l'incantatore può affidargli un compito. Se il Mago lancia questo incantesimo la vittima morirà se ignorerà totalmente la missione. Se un Chierico lancia questo incantesimo il fallimento della creatura nell'obbedire risulterà in una maledizione che l'Arbitro dovrà determinare. 
 
 ### Muovere l'Acqua
 *Livello:* M6  
@@ -419,7 +419,7 @@ Se la vittima fallisce il tiro salvezza, l'incantatore può affidargli un compit
 *Durata:* Vedere sotto 
 
 L'incantatore può annunciare quale delle due opzioni lancerà:
-- L'incantesimo abbassa la profondità e il livello d'acqua di laghi, fiumi, pozzi e altri specchi d'acqua a metà (1/2) del loro normale livello. Usato in tal modo, l'incantesimo dura per 10 turni.
+- L'incantesimo abbassa la profondità e il livello d'acqua di laghi, fiumi, pozzi e altri specchi d'acqua a metà del loro normale livello. Usato in tal modo, l'incantesimo dura per 10 turni.
 - Alternativamente, questo incantesimo crea un passaggio attraverso l'acqua, ma solo a una profondità di 10'. Usato in tal modo, l'incantesimo dura per 6 turni.
 
 ### Muovere la Terra
@@ -450,7 +450,7 @@ L'incantatore deve annunciare quale delle due opzioni verrà lanciata:
 ### Mutaforma di Massa
 *Livello:* M4  
 *Raggio d'azione:* 240'  
-*Durata:* Finché non viene negato o dissolto
+*Durata:* Finché negato o dissolto
 
 Un centinaio o meno di creature delle dimensioni di un essere umano mutano per apparire come alberi innocenti. L'illusione è così perfetta che le creature che si muovono attraverso la "foresta" non percepiranno l'inganno.
 
@@ -499,7 +499,7 @@ L'incantatore può parlare alle piante e comprendere le loro risposte. Le piante
 *Raggio d'azione:* 30'  
 *Durata:* 30 minuti
 
-Questo incantesimo crea un buco attraverso la roccia solida. Il foro o tunnel raggiunge fino a 10' di profondità ed è abbastanza largo per permettere il passaggio di un umano di taglia media.
+Questo incantesimo crea un buco attraverso la roccia solida. Il foro o tunnel raggiunge fino a 10' di profondità ed è largo abbastanza da permettere il passaggio di un umano di taglia media.
 
 ### Piaga di Insetti
 *Livello:* C5  
@@ -537,7 +537,7 @@ L'incantatore proietta l'immagine della sua persona fino a un massimo di 240'. N
 *Durata:* 2 ore (C), 1 ora (M)
 
 - Come incantesimo di Protezione dal Caos, l'incantatore crea un campo magico di protezione intorno a sé stesso per bloccare tutti i mostri caotici, i quali soffrono una penalità di -1 per colpire contro l'incantatore; l'incantatore guadagna un +1 su tutti i tiri salvezza contro questi attacchi.
-- Come Incantesimo di Protezione dalla Legge, fa la stessa cosa, tranne che le creature legali soffrono la penalità di -1. 
+- Come Incantesimo di Protezione dalla Legge, fa la stessa cosa, tranne che sono le creature legali a soffrire la penalità di -1. 
 
 ### Protezione dal Caos (dalla Legge), raggio 10'
 *Livello:* C4, M3  
@@ -567,7 +567,7 @@ Il ricevente diventa invulnerabile a proiettili non-magici di piccole dimensioni
 *Raggio d'azione:* 30'  
 *Durata:* 8 ore
 
-Ragnatele appiccicose e fibrose riempiono un'area fino a 10' per 10' per 20'. È estremamente difficile attraversare la massa di fili — richiede un turno se una torcia e una spada (o una spada fiammeggiante) sono impiegate mentre le creature più larghe di un cavallo possono sfondare in 2 turni. Gli umani impiegano più tempo per attraversarla — probabilmente dai 3 ai 4 turni o più, a discrezione dell'Arbitro.
+Ragnatele appiccicose e fibrose riempiono un'area fino a 10' per 10' per 20'. È estremamente difficile attraversare la massa di fili — occorre un turno se una torcia e una spada (o una spada fiammeggiante) sono impiegate mentre le creature più larghe di un cavallo possono sfondare in 2 turni. Gli umani impiegano più tempo per attraversarla — probabilmente dai 3 ai 4 turni, o più, a discrezione dell'Arbitro.
 
 ### Regressione Mentale
 *Livello:* M5  
@@ -639,14 +639,14 @@ Il beneficiario dell'incantesimo può vedere nell'oscurità più totale. Il bene
 *Raggio d'azione:* Ravvicinato  
 *Durata:* Permanente finché non viene dissolto
 
-Come l’incantesimo Blocca Porte, ma è permanente finché non viene dissolto. Le creature con resistenza magica possono frantumare l’incantesimo. Qualunque Mago di almeno tre livelli più alto dell’incantatore può aprire la porta, come anche un incantesimo Scassinare (anche se l’incantesimo non viene dissolto permanentemente in questi casi).  
+Come l’incantesimo Blocca Porte, ma è permanente finché non viene dissolto. Le creature con resistenza magica possono frantumare l’incantesimo. Qualunque Mago di almeno tre livelli più esperto dell’incantatore può aprire la porta, come anche un incantesimo Scassinare (anche se l’incantesimo non viene dissolto permanentemente in questi casi).  
 
 ### Sfera di Cristallo
 *Livello:* M3  
 *Raggio d'azione:* 60'  
 *Durata:* 2 ore
 
-L'incantatore deve annunciare quale delle due opzioni verrà lanciata. Uno strato di almeno 2' di pietra solida o uno strato sottile di piombo può bloccare entrambe le varianti. 
+L'incantatore deve annunciare quale delle due opzioni verrà lanciata. Uno strato di almeno 2' di pietra solida o uno strato sottile di piombo possono bloccare entrambe le varianti. 
 - Come incantesimo di Chiaroudienza, l'incantatore può udire attraverso ostacoli solidi.
 - Come incantesimo di Chiaroveggenza, l'incantatore può vedere attraverso ostacoli solidi. 
 
@@ -688,8 +688,8 @@ L'incantatore può muovere oggetti usando solamente il potere della mente. La qu
 
 L'incantesimo trasporta l'incantatore o un'altra persona alla destinazione che l'incantatore conosce (o perlomeno che conosce tramite un dipinto o una mappa). Il successo dipende da quanto bene l'incantatore conosce la posizione bersaglio:
 - Se l'incantatore ha solo esperienza indiretta della posizione (conosciuta attraverso un'immagine o una mappa) c'è il 25% di probabilità di successo — e il fallimento rappresenta la morte.
-- Se l'incantatore ha visto ma non studiato la destinazione c'è il 20% di possibilità di fallimento. Metà dei fallimenti porterà il viaggiatore 1d10x10' sotto la posizione voluta, causando possibilmente la morte se arriva dentro una sostanza solida. L'altra metà dei fallimenti porterà il viaggiatore 1d10x10' sopra la posizione voluta, il che comporterà possibilmente una caduta mortale. 
-- Se l'incantatore è familiare con la posizione o l'ha studiata attentamente, c'è solo il 5% di errore: in caso di errore, con 1 su 6 di probabilità si arriva 1d4x10' sotto la posizione bersaglio, altrimenti 1d4x10' sopra. 
+- Se l'incantatore ha visto ma non studiato la destinazione c'è il 20% di possibilità di fallimento. Metà dei fallimenti porterà il viaggiatore 1d10x10' sotto la posizione voluta, possibilmente risultando nella morte se arriva dentro una sostanza solida. L'altra metà dei fallimenti porterà il viaggiatore 1d10x10' sopra la posizione voluta, la quale risulterà possibilmente in una caduta mortale. 
+- Se l'incantatore è familiare con la posizione o l'ha studiata attentamente, c'è solo il 5% di possibilità di errore; 1 fallimento su 6 arriva sotto la posizione designata, i restanti sopra. In entrambi i casi, il punto d'arrivo è sfalsato di 1d4x10'.
 
 ### Trasformare la Pietra in Carne
 *Livello:* M6  

@@ -41,7 +41,7 @@ Per le campagne che danno a ogni razza il proprio dialetto, i nani dovrebbero es
 
 L'Arbitro può interpretare gli Elfi in molti modi diversi. Sono i folletti della leggenda irlandese, i Vanir della mitologia norrena, o forse qualcosa di più simile agli Elfi dell'immaginario di Tolkien?
 
-Per iniziare, la maggior parte degli Elfi è associata alla magia ed è abile con la spada e l'arco. L'avventuriero elfico può scegliere ogni giorno - magari quando sorge la luna - se usare le capacità del guerriero o del mago. Di conseguenza, l'elfo ha due percorsi di avanzamento alternativi (punti esperienza, dadi vita, tiri salvezza, bonus "per colpire", ecc.) a seconda che quel giorno abbia indossato l'acciaio o abbia evocato il potere della magia. Gli elfi devono usare un libro di incantesimi per preparare gli incantesimi, proprio come un mago. Gli incantesimi scompaiono dalla sua memoria una volta lanciati, finché non vengono preparati di nuovo. 
+Per iniziare, la maggior parte degli Elfi è associata alla magia oltre ad essere abile con la spada e l'arco. L'avventuriero elfico può scegliere ogni giorno - magari quando sorge la luna - se usare le capacità del guerriero o del mago. Di conseguenza, l'elfo ha due percorsi di avanzamento alternativi (punti esperienza, dadi vita, tiri salvezza, bonus "per colpire", ecc.) a seconda che quel giorno abbia indossato l'acciaio o abbia evocato il potere della magia. Gli elfi devono usare un libro di incantesimi per preparare gli incantesimi, proprio come un mago. Gli incantesimi scompaiono dalla sua memoria una volta lanciati, finché non vengono preparati di nuovo. 
 
 ### Abilità degli Elfi
 

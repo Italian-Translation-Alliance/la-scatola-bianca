@@ -506,7 +506,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Tre desideri**: Concede a chi lo indossa 3 desideri; i desideri oltraggiosi si ritorcono contro.
 
-**Visione a raggi X**: Chi lo indossa ha una visione a raggi X a una distanza di 40'. La distanza massima alla quale il personaggio può vedere attraverso la roccia solida è poco più di 10', anche se nei metalli solidi (diversi dal piombo) è di 1', e attraverso il piombo è di 1 pollice.
+**Visione a raggi X**: Chi lo indossa ha una visione a raggi X a una distanza di 40'. La distanza massima di visione attraverso la roccia solida è di 10’, mentre nei metalli solidi (diversi dal piombo) è di 1’ e attraverso il piombo è di un pollice.
 
 ## Bastoni
 
@@ -543,7 +543,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Potenza del Signore**: Questi bastoni hanno solo 10 cariche, ma una carica può essere usata per lanciare Resuscitare i Morti.
 
-**Serpente**: +1 "per colpire" e +1 danno. Quando viene comandato (usando una carica) il bastone si avvolge intorno al bersaglio con un colpo riuscito e immobilizza la vittima per 1d4 × 10 minuti. La vittima deve essere di taglia umana o inferiore per usare questo potere. Il bastone tornerà poi strisciando al suo proprietario a una velocità di 24. Solo i chierici possono utilizzare il Bastone del Serpente.
+**Serpente**: +1 "per colpire" e +1 danno. Quando viene comandato (usando una carica) il bastone si avvolge intorno al bersaglio con un colpo riuscito e immobilizza la vittima per 1d4 × 10 minuti. La vittima deve avere le dimensioni di un umano o meno per usare questo potere. Il bastone tornerà poi strisciando al suo proprietario a una velocità di 24. Solo i chierici possono utilizzare il Bastone del Serpente.
 
 **Stregoneria**: Il più potente dei bastoni. È un bastone del potere con abilità aggiuntive. Al costo di una carica, permette Invisibilità, Evocare un Elementale (chiamando 1d4 alla volta), Bloccare le Persone, Muro di Fuoco, Passapareti, un incantesimo Ragnatela o Volare.
 
@@ -582,7 +582,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 | Tiro | **Oggetto**                                          |
 |:----:|:----------------------------------------------------:|
-| 1    | Amuleto Contro la Scrittura                          |
+| 1    | Amuleto Contro la Divinazione                        |
 | 2    | Stivali di Levitazione                               |
 | 3    | Bracciali della Difesa, CA 4 \[15\] o 2 \[17\] (50%) |
 | 4    | Tappeto Volante                                      |
@@ -634,7 +634,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Ampolla dell'Acqua Infinita**: Questa brocca versa un gallone di acqua al minuto quando non viene fermata. Utilizzabile da: tutte le classi.
 
-**Amuleto Contro la Scrittura**: Protegge chi lo indossa da tutte le attività di lettura, come Leggere il Pensiero o essere visto attraverso una sfera di cristallo. Utilizzabile da: tutte le classi. 
+**Amuleto Contro la Divinazione**: Protegge chi lo indossa da tutte le attività di lettura, come Leggere il Pensiero o essere visto attraverso una sfera di cristallo. Utilizzabile da: tutte le classi. 
 
 **Amuleto del Controllo dei Demoni**: Funziona come un incantesimo di Protezione dal Caos e permette a chi lo indossa di tentare di lanciare Ammaliare i Mostri su un demone. In caso di successo, il demone viene schiavizzato per 1d6 settimane, dopodiché diventa libero. Utilizzabile da: maghi e chierici.
 
@@ -682,6 +682,8 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Figurina dei Leoni Dorati**: Una piccola statuetta di pietra che si trasforma in un leone quando viene pronunciata la parola di comando, combattendo agli ordini del proprietario. Se viene ucciso, torna a essere una statuetta, ma può essere usata di nuovo. La statuetta può essere usata una volta alla settimana e non di più. Utilizzabile da: tutte le classi.
 
+**Flauti delle Fogne**: Questi flauti evocano 10d6 ratti giganti. Il pifferaio non ha bisogno di concentrarsi una volta che i ratti arrivano (in 1d4 × 10 minuti), ma è saggio farlo. Quando i ratti arrivano, c'è un 5% di possibilità che non gli obbediscano, e se smette di concentrarsi sulla sua melodia c'è un 10% di possibilità che perda il controllo su di loro. Ogni turno successivo in cui non riesce a concentrarsi c'è un'altra possibilità di perdere il controllo, e la possibilità aumenta del 10% ogni turno (primo turno, 10%, secondo turno, 20%, ecc.). Utilizzabile da: tutte le classi.
+
 **Freccia di Direzione**: Punta la direzione di qualsiasi cosa il proprietario richieda. Non può essere usata più di 7 volte in una sola settimana. Utilizzabile da: tutte le classi.
 
 **Gemma del Vedere**: Una Gemma del Vedere è usata come una lente, e mostra la verità di ciò che vede, tagliando le illusioni di tutti i tipi, anche quelle molto potenti. Utilizzabile da: tutte le classi.
@@ -698,7 +700,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Libram, magico (aumento di livello)**: I libram magici concedono un livello di esperienza al lettore, se il lettore è della classe giusta. Determina a caso la classe per la quale il libram è scritto.
 
-**Mantello di Dislocazione**: Chi lo indossa sembra trovarsi in un luogo leggermente diverso da quello in cui si trova realmente. La sua CA migliora di 2 e chi lo indossa ottiene un tiro salvezza di +2 contro qualsiasi attacco mirato su di lui. Utilizzabile da: tutte le classi.
+**Mantello di Dislocazione**: Chi lo indossa sembra trovarsi in un luogo leggermente diverso da quello in cui si trova realmente. La sua CA migliora di 2 e ottiene un tiro salvezza di +2 contro qualsiasi attacco mirato su di lui. Utilizzabile da: tutte le classi.
 
 **Mantello degli Elfi**: Chi lo indossa è quasi, ma non del tutto, invisibile. Utilizzabile da: tutte le classi.
 
@@ -766,11 +768,11 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Pietra della Fortuna**: Questa pietra garantisce +1 ai tiri salvezza e ai tiri per colpire. Utilizzabile da: tutte le classi.
 
-**Polvere di Apparizione o Sparizione (50%)**: La Polvere di Apparizione viene lanciata in un raggio di 10' intorno all'utente, e rende completamente visibile qualsiasi cosa invisibile, astrale, spostata, fuori fase o dimensionale. La polvere viene generalmente fornita in un sacchetto, con abbastanza per 20-30 usi. La Polvere della Scomparsa funziona al contrario: quando viene dispersa nell'aria in un raggio di 10', tutto ciò che vi si trova diventa invisibile per 5d6 turni. I normali mezzi per rilevare l'invisibilità (come l'incantesimo Rileva Invisibilità) non sono abbastanza forti da funzionare contro il potente incantesimo della polvere. Utilizzabile da: tutte le classi.
+**Polvere di Apparizione o Sparizione (50%)**: La Polvere di Apparizione viene lanciata in un raggio di 10' intorno all'utente, e rende completamente visibile qualsiasi cosa invisibile, astrale, spostata, fuori fase o dimensionale. La polvere viene generalmente fornita in un sacchetto, con abbastanza per 20-30 usi. La Polvere della Scomparsa funziona al contrario: quando viene aspersa in un raggio di 10', tutto ciò che vi si trova diventa invisibile per 5d6 turni. I normali mezzi per rilevare l'invisibilità (come l'incantesimo Rileva Invisibilità) non sono abbastanza forti da funzionare contro il potente incantesimo della polvere. Utilizzabile da: tutte le classi.
 
-**Polvere di Starnuti e Soffocamento**: I sacchetti che contengono questa polvere ne contengono normalmente solo per una "dose". Quando viene dispersa nell'aria in un raggio di 3 metri, la polvere fa sì che tutti coloro che si trovano nell'area debbano effettuare un tiro salvezza o morire. Se la natura della polvere viene identificata prima che venga sperimentata, può essere usata come un'arma da lancio devastante. Utilizzabile da: tutte le classi.
+**Polvere di Starnuti e Soffocamento**: I sacchetti che contengono questa polvere ne contengono normalmente solo per una "dose". Quando viene aspersa in un raggio di 3 metri, la polvere fa sì che tutti coloro che si trovano nell'area debbano effettuare un tiro salvezza o morire. Se la natura della polvere viene identificata prima che venga sperimentata, può essere usata come un'arma da lancio devastante. Utilizzabile da: tutte le classi.
 
-**Sfera di Cristallo**: Permette all'utilizzatore di vedere ciò che desidera vedere, a una distanza considerevole. Una sfera di cristallo non può essere usata più di tre volte al giorno, o l'utilizzatore diventerà pazzo. Alcuni incantesimi e altre precauzioni possono essere usati per evitare di essere visti attraverso una sfera di cristallo. Alcune sfere di cristallo comunicano suoni o anche pensieri dall'area che viene scrutata, anche se questi sono rari. Utilizzabile da: maghi.
+**Sfera di Cristallo**: Permette all'utilizzatore di vedere ciò che desidera vedere, a una distanza considerevole. Una sfera di cristallo non può essere usata più di tre volte al giorno, o l'utilizzatore diventerà pazzo. Alcuni incantesimi e altre precauzioni possono essere usati per evitare di essere visti attraverso una sfera di cristallo. Alcune sfere di cristallo comunicano suoni o anche pensieri dall'area che viene osservata, anche se questi sono rari. Utilizzabile da: Maghi.
 
 **Simbolo-Scarabeo della Follia**: Questo è una scultura di uno scarabeo, o forse i resti pietrificati di uno vero. Quando lo scarabeo viene mostrato, tutte le creature con 9 o meno dadi per colpire, entro un raggio di 30', cadono in una temporanea follia che dura 2 ore. Le creature con 10 o più dadi per colpire non ricevono comunque un tiro salvezza, ma hanno una possibilità su 4 di superare l'insidiosa influenza dello scarabeo. Lo scarabeo può essere usato 12 volte, dopodiché si sgretola in polvere. A discrezione dell'Arbitro, può essere ricaricato, ma con una probabilità del 5% per ogni carica che l'oggetto venga distrutto. Utilizzabile da: tutte le classi.
 
@@ -784,15 +786,13 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Tappeto Volante**: Il tappeto può trasportare fino a tre persone, e viaggia a una velocità di 18 quando ha più di un passeggero. Con un solo cavaliere, il tappeto si muove a una velocità di 30. Utilizzabile da: tutte le classi.
 
-**Flauti delle Fogne**: Questi flauti evocano 10d6 ratti giganti. Il pifferaio non ha bisogno di concentrarsi una volta che i ratti arrivano (in 1d4 × 10 minuti), ma è saggio farlo. Quando i ratti arrivano, c'è un 5% di possibilità che non gli obbediscano, e se smette di concentrarsi sulla sua melodia c'è un 10% di possibilità che perda il controllo su di loro. Ogni turno successivo in cui non riesce a concentrarsi c'è un'altra possibilità di perdere il controllo, e la possibilità aumenta del 10% ogni turno (primo turno, 10%, secondo turno, 20%, ecc.). Utilizzabile da: tutte le classi.
-
 **Vanga da Scavo**: Questa vanga dall'aspetto ordinario scava da sola quando viene comandata, spalando fuori 27 piedi cubi (3' x 3' x 3') ogni dieci minuti. Utilizzabile da: guerrieri.
 
 **Veste della Magia**: Questa veste garantisce a chi la indossa la capacità di lanciare Ammaliare, Polimorfismo e Bloccare le Persone con il 95% di probabilità di successo. Le tuniche possono essere legate a specifici allineamenti. Utilizzabile da: solo maghi.
 
 **Veste di Mimetizzazione**: Queste vesti fanno apparire chi le indossa come una parte dell'ambiente circostante, compresa la capacità di apparire come un altro di un gruppo di creature vicine. Apparirà come un piccolo albero nei dintorni della foresta, una formazione di sabbia nel deserto, ecc. Le creature con 10+ dadi per colpire (o livelli di esperienza) hanno una probabilità del 10% per ogni livello (o DV) superiore al 9° di percepire chi lo indossa come una figura vestita piuttosto che una parte dell'ambiente circostante. Utilizzabile da: tutte le classi.
 
-**Veste degli Occhi**: Centinaia di occhi sono intessuti e ricamati nel tessuto di queste vesti magiche, garantendo a chi le indossa enormi poteri di percezione soprannaturale. In un raggio di 240', qualsiasi cosa che guardi viene vista per quello che è: vede le creature invisibili, percepisce le illusioni e la sua vista si estende anche al piano astrale. Non può subire imboscate o essere colto di sorpresa e può seguire le tracce di qualsiasi cosa sia passata nell'ultimo giorno. Utilizzabile da: solo maghi.
+**Veste degli Occhi**: Centinaia di occhi sono intessuti e ricamati nel tessuto di queste vesti magiche, garantendo a chi le indossa enormi poteri di percezione soprannaturale. In un raggio di 240', qualsiasi cosa guardi viene vista per quello che è: vede le creature invisibili, percepisce le illusioni e la sua vista si estende anche al piano astrale. Non può subire imboscate o essere colto di sorpresa e può seguire le tracce di qualsiasi cosa sia passata nell'ultimo giorno. Utilizzabile da: solo maghi.
 
 ## Oggetti Maledetti
 

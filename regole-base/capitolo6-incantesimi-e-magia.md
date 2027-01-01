@@ -124,7 +124,7 @@ Questo incantesimo affligge le creature viventi bipedi di taglia umana o più pi
 *Raggio d'azione:* A discrezione dell'Arbitro  
 *Durata:* Permanente
 
-Questo incantesimo anima scheletri o zombie da corpi morti. 1d6 non-morti sono animati (per livello dell'incantatore dall'8° in su). I corpi rimangono animati finché distrutti o l'incantesimo dissolto.
+Questo incantesimo anima scheletri o zombie da corpi morti. 1d6 non-morti sono animati (per livello dell'incantatore dall'8° in su). I corpi rimangono animati finché non vengono distrutti o l'incantesimo dissolto.
 
 ### Benedire (Maledire)
 *Livello:* C2  
@@ -178,21 +178,21 @@ Quest'incantesimo confonde le persone e i mostri, facendoli agire casualmente. G
 | 6-8  | Rimangono fermi e sconcertati              |
 | 9-12 | Si attaccano l'uno con l'altro             |
 
-L'incantesimo colpisce 2d6 creature, più un numero addizionale di creature per ogni livello dell'incantatore sopra all'8°. Le creature con 3 DV o meno sono automaticamente colpite dall'incantesimo e ha effetto immediato. Le creature con 4 DV o più resistono all'effetto della confusione finché non raggiunge il suo massimo potenziale, cioè un numero di minuti pari a 1d4. Queste creature devono effettuare un tiro salvezza quando l'effetto raggiunge il massimo potenziale e ogni 10 minuti successivi oppure restano confusi per il resto della durata dell'incantesimo. 
+L'incantesimo colpisce 2d6 creature, più un numero addizionale di creature per ogni livello dell'incantatore sopra all'8°. Le creature con 3 DV o meno sono automaticamente colpite dall'incantesimo, che ha effetto immediato. Le creature con 4 DV o più resistono all'effetto della confusione finché non raggiunge il suo massimo potenziale, cioè un numero di minuti pari a 1d4. Queste creature devono effettuare un tiro salvezza quando l'effetto raggiunge il massimo potenziale e ogni 10 minuti successivi oppure restano confuse per il resto della durata dell'incantesimo. 
 
 ### Contattare altri Piani
 *Livello:* M5  
 *Raggio d'azione:* Nessuno  
 *Durata:* Vedi tabella
 
-L'incantatore crea un contatto mentale con i piani, le forze, i poteri e le geometrie dell'aldilà, affinché riceva risposte positive e negative alle domande che lo interessano. L'effetto dell'incantesimo dipende da quanto profondamente l'incantatore desidera inoltrarsi nel piano di esistenza. Tirare 1d20 nella tabella sotto. 
+L'incantatore crea un contatto mentale con i piani, le forze, i poteri e le geometrie dell'aldilà, affinché riceva risposte positive o negative alle domande che lo interessano. L'effetto dell'incantesimo dipende da quanto profondamente l'incantatore desidera inoltrarsi nel piano di esistenza. Tirare 1d20 sulla tabella sotto. 
 
 #### Tabella 30: Contattare altri Piani
 
 | Piano (*)| Follia (†) | Giusto | Sbagliato (‡)  |
 |:---------:|:----------:|:------:|:-------------:|
 |     1     |     1-2    |  3-11  |     12-20     |
-|     2     |     1-4    |  4-13  |     14-20     |
+|     2     |     1-4    |  5-13  |     14-20     |
 |     3     |     1-6    |  7-16  |     17-20     |
 |     4     |     1-8    |  9-17  |     18-20     |
 |     5     |    1-10    |  11-18 |     19-20     |
@@ -207,7 +207,7 @@ L'incantatore crea un contatto mentale con i piani, le forze, i poteri e le geom
 *Raggio d'azione:* A discrezione dell'Arbitro  
 *Durata:* A discrezione dell'Arbitro
 
-L'incantatore evoca o ferma la pioggia, i tornado, crea basse o alte temperature, schiarisce il cielo dalle nuvole o fa apparire delle nuvole.
+L'incantatore evoca o ferma la pioggia e i tornado, crea basse o alte temperature, schiarisce il cielo dalle nuvole o fa apparire delle nuvole.
 
 ### Creare Cibo o Acqua
 *Livello:* C5  
@@ -259,14 +259,14 @@ L'incantesimo può influenzare fino a 300' quadrati di terreno; il manto erboso 
 *Raggio d'azione:* 60'  
 *Durata:* Istantaneo
 
-Un dardo di quasi 10' di larghezza si estende per 60' dalle dita dell'incantatore. Chiunque nel suo cammino soffre di 1d6 punti di danno per livello dell'incantatore, anche se un successo su di un tiro salvezza dimezza il danno. Il dardo si estende sempre per 60', anche se questo significa che può rimbalzare all'indietro su qualcosa che blocca il suo cammino.
+Un dardo di quasi 10' di larghezza si estende per 60' dalle dita dell'incantatore. Chiunque sul suo cammino subisce 1d6 punti di danno per livello dell'incantatore, anche se un successo su di un tiro salvezza dimezza il danno. Il dardo si estende sempre per 60', anche se questo significa che può rimbalzare all'indietro su qualcosa che blocca il suo cammino.
 
 ### Disintegrare 
 *Livello:* M6  
 *Raggio d'azione:* 60'  
 *Durata:* Permanente
 
-L'incantesimo definisce un bersaglio specifico come una porta, un popolano, o una statua e lo disintegra in polvere. I materiali magici non sono disintegrabili, e alle creature viventi (come i già menzionati popolani) è concesso un tiro salvezza. L'incantesimo Disintegrare non può essere dissolto.
+L’incantatore designa un bersaglio specifico come una porta, un popolano, o una statua e lo disintegra in polvere. I materiali magici non sono disintegrabili, e alle creature viventi (come i già menzionati popolani) è concesso un tiro salvezza. L’incantesimo Disintegrare non può essere dissolto.
 
 ### Dissolvere il Caos (la Legge)
 *Livello:* C5  
@@ -274,23 +274,23 @@ L'incantesimo definisce un bersaglio specifico come una porta, un popolano, o un
 *Durata:* 10 minuti
 
 - Come incantesimo di Dissolvere il Caos, l'incantesimo è simile all'incantesimo arcano Dissolvi Magie, ma funziona contro oggetti, incantesimi, o agenti del Caos. Ciononostante, a differenza di Dissolvi Magie, questo incantesimo funziona anche contro inviati caotici, possibilmente includendo sogni o bestie cacciatrici sovrannaturali.
-- Come incantesimo di Dissolvere la Legge, esso funziona esattamente come Dissolvere il Caos, eccezion fatta che dissolve Legge.
+- Come incantesimo di Dissolvere la Legge, esso funziona esattamente come Dissolvere il Caos, tranne che dissolve la Legge.
 
 ### Dissolvere le Magie
 *Livello:* M3  
 *Raggio d'azione:* 120'  
 *Durata:* 10 minuti
 
-Dissolvere le Magie può essere usato per dissolvere completamente gran parte di incantesimi e incanti.
+Dissolvere le Magie può essere usato per dissolvere completamente gran parte degli incantesimi e degli incanti.
 
-Come esempio di come un Arbitro possa gestire questo incantesimo, la probabilità di dissolvere la magia può essere una percentuale basata sul rapporto del livello dell'incantatore che prova a dissolvere e del livello (o DV del mostro) che ha scagliato l'incantesimo
+Come esempio di come un Arbitro possa gestire questo incantesimo, la probabilità di dissolvere la magia può essere una percentuale basata sul rapporto tra il livello dell'incantatore che prova a dissolvere e il livello (o i DV) del mostro che ha scagliato l'incantesimo.
 
 Così, un Mago di 6° livello che tentasse di dissolvere un ammaliamento di un Mago di 12° livello avrebbe il 50% di possibilità di riuscita (6/12=1/2). Se il Mago di 12° livello tentasse di dissolvere l'incantesimo del Mago di 6° livello, la probabilità dell'incantatore di dissolvere sarebbe il 200% (12/6=2).
 
 ### Evocare un Elementale
 *Livello:* M5  
 *Raggio d'azione:* 240'  
-*Durata:* Finché viene dissolto
+*Durata:* Finché non viene dissolto
 
 L'incantatore evoca un elementale di 16 DV (di qualunque tipo) dal piano elementale di esistenza e lo vincola ai suoi comandi. Ogni tipo di elementale può essere evocato solo una volta al giorno. L'elementale obbedisce all'incantatore finché si concentra su di esso; quando l'incantatore cessa di concentrarsi, anche per un solo istante, l'elementale si libera e attacca.
 
@@ -299,7 +299,7 @@ L'incantatore evoca un elementale di 16 DV (di qualunque tipo) dal piano element
 *Raggio d'azione:* 240'  
 *Durata:* Finché non viene negata o dissolta
 
-Questo incantesimo crea un'illusione realistica di fronte a chi lo osserva. L'illusione scompare quando viene toccata, ma se l'osservatore crede che l'illusione sia vera potrà riceverne danno.
+Questo incantesimo crea un'illusione realistica di fronte a chi la osserva. L'illusione scompare quando viene toccata, ma se l'osservatore crede che l'illusione sia vera potrà riceverne danno.
 
 ### Incantesimo di Morte
 *Livello:* M6  
@@ -313,12 +313,12 @@ Entro un raggio di 60', muoiono fino a 2d8 creature con meno di 7 DV.
 *Raggio d'azione:* 120' (C), 60' (M)  
 *Durata:* 1 ora (C), 20 minuti (M)
 
-- Come Individuare Caos, l'incantatore individua creature del Caos, o coloro che hanno incanti, pensieri, o auree caotici entro il raggio dell'incantesimo. Il Veleno non è intrinsecamente malvagio o caotico e non può essere individuato da questo incantesimo.
-- Come Individuare Legge, l'incantesimo funziona esattamente come Individuare Caos eccezion fatta che individua la Legge.
+- Come Individuare Caos, l'incantatore individua creature del Caos, o coloro che hanno incanti, pensieri, o aure caotiche entro il raggio dell'incantesimo. Il Veleno non è intrinsecamente malvagio o caotico e non può essere individuato da questo incantesimo.
+- Come Individuare Legge, l'incantesimo funziona esattamente come Individuare Caos, tranne che individua la Legge.
 
 ### Individuare l'Invisibilità 
 *Livello:* M2  
-*Raggio d'azione:* 10' per livello incantatore  
+*Raggio d’azione:* 10' per livello dell’incantatore  
 *Durata:* 1 ora
 
 L'incantatore può percepire creature e oggetti invisibili.
@@ -333,23 +333,23 @@ L'incantatore può percepire in luoghi, persone o cose la presenza di un incante
 ### Inseguitore Invisibile
 *Livello:* M6  
 *Raggio d'azione:* Vicino all'incantatore  
-*Durata:* Finché la missione non viene completata.
+*Durata:* Finché la missione non viene completata
 
-Questo incantesimo evoca uno Inseguitore Invisibile con 8 DV. L'inseguitore compirà un solo compito come comandato dall'incantatore, indipendentemente da quanto sia lungo il compito o quanto debba viaggiare. L'inseguitore non può essere bandito per alcun motivo da Dissolvi Magie; deve essere ucciso per fermare la sua missione.
+Questo incantesimo evoca un Inseguitore Invisibile con 8 DV. L'inseguitore compirà un solo compito come comandato dall'incantatore, indipendentemente da quanto sia lungo il compito o quanto debba viaggiare. L'inseguitore non può essere bandito per alcun motivo da Dissolvere le Magie; deve essere ucciso per fermare la sua missione.
 
 ### Invisibilità 
 *Livello:* M2  
 *Raggio d'azione:* 240'  
 *Durata:* Finché non viene dissolta o avviene un attacco.
 
-Il bersaglio dell'incantesimo, che sia un oggetto o una persona, diventa invisibile sia per la visione normale che per la scurovisione. Se l'Arbitro sta usando le regole dell'invisibilità non modificate, la creatura non può essere attaccata a meno che la posizione approssimativa non sia conosciuta, tutti gli attacchi subiscono -4 al tiro.
+Il bersaglio dell'incantesimo, che sia un oggetto o una persona, diventa invisibile sia per la visione normale che per la scurovisione. Se l'Arbitro sta usando le regole dell'invisibilità non modificate, la creatura non può essere attaccata a meno che la posizione approssimativa non sia conosciuta; tutti gli attacchi subiscono una penalità di -4 al tiro.
 
 ### Invisibilità, raggio 10'.
 *Livello:* M3  
 *Raggio d'azione:* 240'  
 *Durata:* Finché non viene dissolta o avviene un attacco.
 
-Identico all'incantesimo Invisibilità, il quale rende la creatura o l'oggetto bersaglio invisibile alla normale visione o scurovisione, eccezione fatta che lancia una sfera di invisibilità (con un raggio di 10') intorno al ricevente, che si muove assieme al bersaglio.
+Identico all'incantesimo Invisibilità, il quale rende la creatura o l'oggetto bersaglio invisibile alla normale visione o scurovisione, tranne che lancia una sfera di invisibilità (con un raggio di 10') intorno al ricevente, che si muove assieme al bersaglio.
 
 ### Leggere il Pensiero
 *Livello:* M2  
@@ -395,7 +395,7 @@ Questo incantesimo indica all'incantatore la direzione corretta (in linea d'aria
 *Raggio d'azione:* 120'  
 *Durata:* 2 ore (C), 1 ora + 10 minuti per livello
 
-- Come incantesimo di Luce, l'incantatore bersaglia una persona o un oggetto il quale comincia a produrre luce brillante quanto una torcia con un raggio di 20'.
+- Come incantesimo di Luce, l'incantatore bersaglia una persona o un oggetto che comincia a produrre luce brillante quanto una torcia con un raggio di 20'.
 - Come incantesimo di Oscurità, l'incantatore causa un'oscurità come la notte entro l'area di un raggio di 20'.
 
 ### Luce (Oscurità), Continua
@@ -403,13 +403,13 @@ Questo incantesimo indica all'incantatore la direzione corretta (in linea d'aria
 *Raggio d'azione:* 120'  
 *Durata:* Permanente finché non viene dissolto
 
-- Come incantesimo di Luce, l'incantatore bersaglia una persona o un oggetto il quale comincia a produrre luce brillante quanto una torcia con un raggio di 20'.
+- Come incantesimo di Luce, l'incantatore bersaglia una persona o un oggetto che comincia a produrre luce brillante quanto una torcia con un raggio di 20'.
 - Come incantesimo di Oscurità, l'incantatore causa un'oscurità come la notte entro l'area di un raggio di 20'.
 
 ### Missione
 *Livello:* C5, M6  
 *Raggio d'azione:* 30'  
-*Durata:* Finché completo
+*Durata:* Finché non viene completata
 
 Se la vittima fallisce il tiro salvezza, l'incantatore può affidargli un compito. Se il Mago lancia questo incantesimo la vittima morirà se ignorerà totalmente la missione. Se un Chierico lancia questo incantesimo il fallimento della creatura nell'obbedire risulterà in una maledizione che l'Arbitro dovrà determinare. 
 
@@ -419,7 +419,7 @@ Se la vittima fallisce il tiro salvezza, l'incantatore può affidargli un compit
 *Durata:* Vedere sotto 
 
 L'incantatore può annunciare quale delle due opzioni lancerà:
-- L'incantesimo abbassa la profondità e il livello d'acqua di laghi, fiumi, pozzi e altri corpi d'acqua di metà (1/2) del loro normale livello. Usato in tal modo, l'incantesimo dura per 10 turni.
+- L'incantesimo abbassa la profondità e il livello d'acqua di laghi, fiumi, pozzi e altri specchi d'acqua a metà del loro normale livello. Usato in tal modo, l'incantesimo dura per 10 turni.
 - Alternativamente, questo incantesimo crea un passaggio attraverso l'acqua, ma solo a una profondità di 10'. Usato in tal modo, l'incantesimo dura per 6 turni.
 
 ### Muovere la Terra
@@ -435,7 +435,7 @@ Questo incantesimo può essere usato solo al di sopra del terreno. Permette all'
 *Durata:* Concentrazione
 
 L'incantatore deve annunciare quale delle due opzioni viene lanciata:
-- Come incantesimo di Muro di Fuoco, l'incantatore evoca un muro di fuoco che si agita e brucia fintanto che si mantiene la concentrazione. Le creature con 3 dadi vita o meno non possono oltrepassarla e nessuna creatura può vedere cosa ci sia dall'altro lato. Passare attraverso le fiamme infligge 1d6 punti ferita di danno (nessun tiro salvezza) e le creature non-morte subiscono il doppio del danno. L'incantatore può scegliere di creare un muro lungo 60' e alto 20' o un muro circolare di 15' di raggio alto anche 20'.
+- Come incantesimo di Muro di Fuoco, l'incantatore evoca un muro di fuoco che si agita e brucia fintanto che si mantiene la concentrazione. Le creature con 3 dadi vita o meno non possono oltrepassarlo e nessuna creatura può vedere cosa ci sia dall'altro lato. Passare attraverso le fiamme infligge 1d6 punti ferita di danno (nessun tiro salvezza) e le creature non-morte subiscono il doppio del danno. L'incantatore può scegliere di creare un muro lungo 60' e alto 20' o un muro circolare di 15' di raggio alto anche 20'.
 - Come incantesimo di Muro di Ghiaccio, l'incantatore evoca un muro di ghiaccio spesso fino a 6'. L'incantatore può scegliere di creare un muro lungo 60' e alto 20' o un muro circolare di 15' di raggio alto anche 20'. Le creature con 3 dadi vita o meno non possono sfondare il muro, ma creature con 4 o più dadi vita possono buttarlo giù, subendo 1d6 danni nel mentre. Le creature con un metabolismo basato sul fuoco subiscono 2d6 danni invece che un normale 1d6. Gli incantesimi di fuoco e gli effetti magici sono impediti in prossimità del muro. 
 
 ### Muro di Pietra o Ferro
@@ -444,7 +444,7 @@ L'incantatore deve annunciare quale delle due opzioni viene lanciata:
 *Durata:* Permanente (pietra) o 2 ore (ferro)
 
 L'incantatore deve annunciare quale delle due opzioni verrà lanciata:
-- Come incantesimo di Muro di Pietra, l'incantatore evoca un muro di pietra spesso 2', con una superficie di area 1.000' quadrati. 
+- Come incantesimo di Muro di Pietra, l'incantatore evoca un muro di pietra spesso 2', con una superficie di 1.000' quadrati. 
 - Come incantesimo di Muro di Ferro, l'incantatore evoca un muro di ferro dal nulla. Il muro è spesso 3', con una superficie di 500' quadrati.
 
 ### Mutaforma di Massa
@@ -499,14 +499,14 @@ L'incantatore può parlare alle piante e comprendere le loro risposte. Le piante
 *Raggio d'azione:* 30'  
 *Durata:* 30 minuti
 
-Questo incantesimo crea un buco attraverso la roccia solida. Il foro o tunnel raggiunge fino a 10' di profondità ed è largo abbastanza per permette il passaggio di un umano di taglia media.
+Questo incantesimo crea un buco attraverso la roccia solida. Il foro o tunnel raggiunge fino a 10' di profondità ed è largo abbastanza da permettere il passaggio di un umano di taglia media.
 
 ### Piaga di Insetti
 *Livello:* C5  
 *Raggio d'azione:* 480'  
 *Durata:* 1 giorno
 
-Questo incantesimo funziona solo negli spazi all'aperto. Uno sciame di insetti si riunisce e va ovunque l'incantatore desidera. La nube è larga approssimativamente 400' quadrati (20' per 20' e alta lo stesso). Qualunque creatura con meno di 2 DV esposta alla nube di insetti fuggirà terrorizzata (niente tiro salvezza). 
+Questo incantesimo funziona solo negli spazi all'aperto. Uno sciame di insetti si riunisce e va ovunque l'incantatore desidera. La nube copre approssimativamente 400' quadrati (20' per 20' e alta lo stesso). Qualunque creatura con meno di 2 DV esposta alla nube di insetti fuggirà terrorizzata (niente tiro salvezza). 
 
 ### Polimorfismo
 *Livello:* M4  
@@ -515,14 +515,14 @@ Questo incantesimo funziona solo negli spazi all'aperto. Uno sciame di insetti s
 
 L'incantatore deve annunciare quale delle due opzioni sarà lanciata:
 - L'incantatore assume la forma di un qualunque oggetto o creatura, ottenendo gli attributi della nuova forma (l'uso delle ali, per esempio), ma non i suoi punti ferita o abilità combattive. L'Arbitro potrebbe permettere come beneficio la Classe Armatura della nuova forma, se questa ha una pelle pesantemente corazzata. Buona parte degli effetti dell'incantesimo è lasciata a discrezione dell'Arbitro. Questa forma dell'incantesimo dura almeno un'ora più una addizionale per ogni livello dell'incantatore
-- In alternativa, questo incantesimo permette all'incantatore di trasformare un altro essere in un tipo differente di creatura (come un drago, una lumaca da giardino, e certamente, un rospo o una salamandra). La creatura trasformata guadagna tutte le abilita della forma, ma mantiene la sua coscienza e i suoi punti ferita. Usato in tal modo, il raggio dell'incantesimo è di 60'. Questa versione dell'incantesimo dura finché non viene dissolta.
+- In alternativa, questo incantesimo permette all'incantatore di trasformare un altro essere in un tipo differente di creatura (come un drago, una lumaca da giardino, e certamente, un rospo o una salamandra). La creatura trasformata guadagna tutte le abilità della forma, ma mantiene la sua coscienza e i suoi punti ferita. Usato in tal modo, il raggio dell'incantesimo è di 60'. Questa versione dell'incantesimo dura finché non viene dissolta.
 
 ### Portale Dimensionale 
 *Livello:* M4  
 *Raggio d'azione:* 10' lancio, 360' distanza massima  
 *Durata:* Istantaneo
 
-Portale Dimensionale è una forma minore dell'incantesimo Teletrasporto che può essere gestita da maghi meno potenti. L'incantatore può teletrasportare se stesso, un oggetto o un'altra persona con precisione perfetto alla posizione prescelta, ammesso che sia nel raggio dell'incantesimo.
+Portale Dimensionale è una forma minore dell'incantesimo Teletrasporto che può essere gestita da maghi meno potenti. L'incantatore può teletrasportare se stesso, un oggetto o un'altra persona con precisione perfetta alla posizione prescelta, ammesso che sia nel raggio dell'incantesimo.
 
 ### Proiettare un'Immagine
 *Livello:* M6  
@@ -537,15 +537,15 @@ L'incantatore proietta l'immagine della sua persona fino a un massimo di 240'. N
 *Durata:* 2 ore (C), 1 ora (M)
 
 - Come incantesimo di Protezione dal Caos, l'incantatore crea un campo magico di protezione intorno a sé stesso per bloccare tutti i mostri caotici, i quali soffrono una penalità di -1 per colpire contro l'incantatore; l'incantatore guadagna un +1 su tutti i tiri salvezza contro questi attacchi.
-- Come Incantesimo di Protezione dalla Legge, fa la stessa cosa eccezion fatta che le creature legali soffrono la penalità di -1. 
+- Come Incantesimo di Protezione dalla Legge, fa la stessa cosa, tranne che sono le creature legali a soffrire la penalità di -1. 
 
 ### Protezione dal Caos (dalla Legge), raggio 10'
 *Livello:* C4, M3  
 *Raggio d'azione:* 10' di raggio intorno all'incantatore  
 *Durata:* 2 ore
 
-- Come incantesimo di Protezione dal Caos, 10' di raggio, ha lo stesso effetto di Protezione dal Caos — eccezion fatta che il suo effetto copre un'area piuttosto che un individuo.
-- Come incantesimo di Protezione dalla Legge, 10' di raggio, ha lo stesso effetto di Protezione dalla Legge — eccezion fatta che il suo effetto copre un'area piuttosto che un individuo.
+- Come incantesimo di Protezione dal Caos, 10' di raggio, ha lo stesso effetto di Protezione dal Caos — tranne che il suo effetto copre un'area piuttosto che un individuo.
+- Come incantesimo di Protezione dalla Legge, 10' di raggio, ha lo stesso effetto di Protezione dalla Legge — tranne che il suo effetto copre un'area piuttosto che un individuo.
 
 ### Protezione dai Proiettili Normali 
 *Livello:* M3  
@@ -559,15 +559,15 @@ Il ricevente diventa invulnerabile a proiettili non-magici di piccole dimensioni
 *Raggio d'azione:* Contatto/Tocco  
 *Durata:* Istantaneo
 
-- Come incantesimo di Purificare Cibo e Bevande, l'incantatore purifica da putrefazione e veleno cibo e acqua sufficienti per una dozzina di persone rendendolo puro.
-- Come incantesimo di Putrefare Cibo e Bevande, l'incantatore rende putrido e velenoso cibo e acqua sufficienti per una dozzina di persone.
+- Come incantesimo di Purificare Cibo e Bevande, l'incantatore purifica da putrefazione e veleno cibo e acqua sufficienti per una dozzina di persone rendendoli puri.
+- Come incantesimo di Putrefare Cibo e Bevande, l'incantatore rende putridi e velenosi cibo e acqua sufficienti per una dozzina di persone.
 
 ### Ragnatela
 *Livello:* M2  
 *Raggio d'azione:* 30'  
 *Durata:* 8 ore
 
-Ragnatele appiccicose e fibrose riempiono un'area fino a 10' per 10' per 20'. È estremamente difficile attraversare la massa di fili — necessita un turno se una torcia e una spada (o una spada fiammeggiante) sono impiegate mentre le creature più larghe di un cavallo possono sfondare in 2 turni. Gli umani impiegano più tempo per attraversalo — probabilmente dai 3 ai 4 o più turni a discrezione dell'Arbitro.
+Ragnatele appiccicose e fibrose riempiono un'area fino a 10' per 10' per 20'. È estremamente difficile attraversare la massa di fili — occorre un turno se una torcia e una spada (o una spada fiammeggiante) sono impiegate mentre le creature più larghe di un cavallo possono sfondare in 2 turni. Gli umani impiegano più tempo per attraversarla — probabilmente dai 3 ai 4 turni, o più, a discrezione dell'Arbitro.
 
 ### Regressione Mentale
 *Livello:* M5  
@@ -595,7 +595,7 @@ Questo incantesimo conferisce l'abilità di respirare sott'acqua finché la dura
 *Raggio d'azione:* Linea di tiro  
 *Durata:* Vedi sotto
 
-Resurrezione dei Morti permette al Chierico di far risorgere un corpo dalla morte, ammesso che non sia morto da molto tempo. Il tempo massimo è 4 giorni, ma per ogni livello dell'incantatore superiore all'8°, il limite viene esteso di 4 giorni. I personaggi con una Costituzione bassa potrebbero non sopravvivere al rito; anche per coloro di costituzione robusta, un periodo di due settimane è richiesto prima che possa riprendersi. Questo incantesimo può funzionare solo su specie che possono essere usate dai personaggi giocanti (cioè "umanoidi"). 
+Resurrezione dei Morti permette al Chierico di far risorgere un corpo dalla morte, ammesso che non sia morto da molto tempo. Il tempo massimo è 4 giorni, ma per ogni livello dell'incantatore superiore all'8°, il limite viene esteso di 4 giorni. I personaggi con una Costituzione bassa potrebbero non sopravvivere al rito; anche per coloro di costituzione robusta, un periodo di due settimane è richiesto prima che possano riprendersi. Questo incantesimo può funzionare solo su specie che possono essere usate dai personaggi giocanti (cioè "umanoidi"). 
 
 ### Rimuovere una Maledizione
 *Livello:* C3, M4  
@@ -616,11 +616,11 @@ Questo incantesimo schiude e apre tutte le porte, cancelli e portali entro il su
 *Raggio d'azione:* Incantatore  
 *Durata:* 2 ore
 
-Un bolla invisibile di forza circonda l'incantatore, impenetrabile alla magia. Incantesimi o altri effetti magici non possono passare dentro o fuori dallo scudo.
+Una bolla invisibile di forza circonda l'incantatore, impenetrabile alla magia. Incantesimi o altri effetti magici non possono passare dentro o fuori dallo scudo.
 
 ### Scurovisione
 *Livello:* M3  
-*Raggio d'azione:* Tocco  
+*Raggio d'azione:* Ravvicinato/Tocco  
 *Durata:* 1 giorno
 
 Il beneficiario dell'incantesimo può vedere nell'oscurità più totale. Il beneficiario dovrebbe tirare sulla tabella per determinare il raggio di visione.
@@ -639,7 +639,7 @@ Il beneficiario dell'incantesimo può vedere nell'oscurità più totale. Il bene
 *Raggio d'azione:* Ravvicinato  
 *Durata:* Permanente finché non viene dissolto
 
-Come l'incantesimo Blocca Porte, ma è permanente finché non viene dissolto. Le creature con resistenza magica possono frantumare l'incantesimo. Qualunque Mago di tre livelli o più rispetto all'incantatore può aprire la porta, come anche un incantesimo Scassinare (anche se l'incantesimo non viene dissolto permanentemente in questi casi).  
+Come l’incantesimo Blocca Porte, ma è permanente finché non viene dissolto. Le creature con resistenza magica possono frantumare l’incantesimo. Qualunque Mago di almeno tre livelli più esperto dell’incantatore può aprire la porta, come anche un incantesimo Scassinare (anche se l’incantesimo non viene dissolto permanentemente in questi casi).  
 
 ### Sfera di Cristallo
 *Livello:* M3  
@@ -647,8 +647,8 @@ Come l'incantesimo Blocca Porte, ma è permanente finché non viene dissolto. Le
 *Durata:* 2 ore
 
 L'incantatore deve annunciare quale delle due opzioni verrà lanciata. Uno strato di almeno 2' di pietra solida o uno strato sottile di piombo possono bloccare entrambe le varianti. 
-- Come incantesimo di Chiarudienza, l'incantatore può udire attraverso ostacoli solidi.
-- Come incantesimo di Chiaroveggenza, l'incantatore può vedere attraverso ostacoli soldi. 
+- Come incantesimo di Chiaroudienza, l'incantatore può udire attraverso ostacoli solidi.
+- Come incantesimo di Chiaroveggenza, l'incantatore può vedere attraverso ostacoli solidi. 
 
 ### Sonno
 *Livello:* M1  
@@ -689,14 +689,14 @@ L'incantatore può muovere oggetti usando solamente il potere della mente. La qu
 L'incantesimo trasporta l'incantatore o un'altra persona alla destinazione che l'incantatore conosce (o perlomeno che conosce tramite un dipinto o una mappa). Il successo dipende da quanto bene l'incantatore conosce la posizione bersaglio:
 - Se l'incantatore ha solo esperienza indiretta della posizione (conosciuta attraverso un'immagine o una mappa) c'è il 25% di probabilità di successo — e il fallimento rappresenta la morte.
 - Se l'incantatore ha visto ma non studiato la destinazione c'è il 20% di possibilità di fallimento. Metà dei fallimenti porterà il viaggiatore 1d10x10' sotto la posizione voluta, possibilmente risultando nella morte se arriva dentro una sostanza solida. L'altra metà dei fallimenti porterà il viaggiatore 1d10x10' sopra la posizione voluta, la quale risulterà possibilmente in una caduta mortale. 
-- Se l'incantatore è familiare con la posizione o l'ha studiata attentamente, c'è un 5% di possibilità, con 1 su 6 chance di fallimento si arrivi sopra o sotto la posizione bersaglio. In entrambi i casi, l'arrivo e 1d4x10' troppo alto o troppo basso. 
+- Se l'incantatore è familiare con la posizione o l'ha studiata attentamente, c'è solo il 5% di possibilità di errore; 1 fallimento su 6 arriva sotto la posizione designata, i restanti sopra. In entrambi i casi, il punto d'arrivo è sfalsato di 1d4x10'.
 
 ### Trasformare la Pietra in Carne
 *Livello:* M6  
 *Raggio d'azione:* 120'  
 *Durata:* Permanente finché non viene invertito
 
-Questo incantesimo trasforma la carne in pietra o pietra in carne, come desiderato dall'incantatore. Un tiro salvezza è concesso per evitare di essere tramutato in roccia, ma se l'incantesimo riesce la vittima viene trasformata in una statua. 
+Questo incantesimo trasforma la carne in pietra o la pietra in carne, come desiderato dall'incantatore. Un tiro salvezza è concesso per evitare di essere tramutato in roccia, ma se l'incantesimo riesce la vittima viene trasformata in una statua. 
 
 ### Trasformare la Roccia in Fango
 *Livello:* M5  
@@ -710,7 +710,7 @@ L'incantesimo trasforma la roccia (e qualunque altra forma di terreno) in fango 
 *Raggio d'azione:* 120'  
 *Durata:* 1 ora
 
-L'incantatore può tramutare fino a 2d8 bastoni ordinari in serpenti, ognuno ha la possibilità del 50% di essere velenoso. I serpenti seguono i suoi comandi, ma tornano a essere bastoni alla fine dell'incantesimo o quando vengono uccisi. 
+L'incantatore può tramutare fino a 2d8 bastoni ordinari in serpenti, ognuno dei quali ha la possibilità del 50% di essere velenoso. I serpenti seguono i suoi comandi, ma tornano a essere bastoni alla fine dell'incantesimo o quando vengono uccisi. 
 
 ### Trovare le Trappole
 *Livello:* C2  

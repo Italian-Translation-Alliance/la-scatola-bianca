@@ -37,7 +37,7 @@ La "Resistenza alla Magia" non è una delle voci, ma alcune creature possono ave
 
 ### Movimento
 
-Il "Movimento" è la velocità del mostro e viene gestita come per i PG.
+Il "Movimento" è la velocità del mostro e viene gestito come per i PG.
 
 ### Tiro Salvezza
 
@@ -103,7 +103,7 @@ Le apparizioni sono delle potenti anime dannate, immuni a tutte le armi non magi
 
 *Classe Armatura*: 7 [12]  
 *Dadi Vita*: 3  
-*Attacchi*: Talenti  
+*Attacchi*: Artigli  
 *Speciale*: Volo, canto della sirena  
 *Movimento*: 6/18 (quando vola)  
 *DVE/PE*: 4/120
@@ -119,7 +119,7 @@ Le arpie hanno la parte superiore del corpo di una femmina umana e la parte infe
 *Movimento*: 12  
 *DVE/PE*: 11/1,700
 
-Le banshee sono orribili creature Fey (o non-morte) che vivono nelle paludi e altri luoghi desolati. Possono essere danneggiate solo da armi magiche o d'argento. Le Banshee hanno una resistenza del 49% alla magia e sono immuni agli incantesimi. Il loro urlo (una volta al giorno) richiede un tiro salvezza contro la morte o l'ascoltatore morirà in 2d6 round. Possono viaggiare sull'acqua e altri terreni come se fossero terreno, ma attraversare l'acqua corrente fa perdere loro la resistenza alla magia per 3d6 ore. Hanno l'aspetto di esseri umani smilzi con lunghi capelli filiformi e occhi gialli. Spesso indossano mantelli. A discrezione dell'Arbitro, queste creature potrebbero essere non-morti invece che fate/folletti con l'equivalente di 9 DV per essere scacciate.
+Le banshee sono orribili creature Fey (o non-morte) che vivono nelle paludi e in altri luoghi desolati. Possono essere danneggiate solo da armi magiche o d'argento. Le Banshee hanno una resistenza del 49% alla magia e sono immuni agli incantesimi. Il loro urlo (una volta al giorno) richiede un tiro salvezza contro la morte o l'ascoltatore morirà in 2d6 round. Possono viaggiare sull'acqua e su altri terreni come se fossero terreno, ma attraversare l'acqua corrente fa perdere loro la resistenza alla magia per 3d6 ore. Hanno l'aspetto di esseri umani smilzi con lunghi capelli filiformi e occhi gialli. Spesso indossano mantelli. A discrezione dell'Arbitro, queste creature potrebbero essere non-morti invece che fate/folletti con l'equivalente di 9 DV per essere scacciate.
 
 ### Basilisco
 
@@ -130,7 +130,7 @@ Le banshee sono orribili creature Fey (o non-morte) che vivono nelle paludi e al
 *Movimento*: 6  
 *DVE/PE*: 8/800
 
-I basilischi sono grandi lucertole il cui sguardo trasforma in pietra chiunque lo incroci (combattere senza guardare comporta una penalità di -4 "per colpire"). Se lo sguardo del basilisco si riflette su sé stesso, insiste una probabilità del 10% di costringere il basilisco a un tiro salvezza per evitare di essere trasformato in pietra esso stesso.
+I basilischi sono grandi lucertole il cui sguardo trasforma in pietra chiunque lo incroci (combattere senza guardare comporta una penalità di -4 "per colpire"). Se lo sguardo del basilisco si riflette su sé stesso, esiste una probabilità del 10% di costringere il basilisco a un tiro salvezza per evitare di essere trasformato in pietra esso stesso.
 
 ### Bugbear
 
@@ -145,7 +145,7 @@ Questi grandi umanoidi pelosi simili a goblin sono più furtivi di quanto la lor
 
 ### Centauro
 
-*Classe Armatura*: 5 [14], 4 [16] con scudo  
+*Classe Armatura*: 5 [14], 4 [15] con scudo  
 *Dadi Vita*: 4  
 *Attacchi*: Arma o calcio  
 *Speciale*: Nessuna  
@@ -167,7 +167,7 @@ I cani intermittenti sono cacciatori in branchi, intelligenti e solitamente amic
 
 ### Cavaliere della Morte
 
-*Classe Armatura*: 0 [20]  
+*Classe Armatura*: 0 [19]  
 *Dadi Vita*: 10  
 *Attacchi*: Spada a due mani (1d6+3)  
 *Speciale*: Vedi sotto  
@@ -189,7 +189,7 @@ I cavalli hanno CA 7 [12], con i cavalli da corsa che hanno 2 DV e un movimento 
 *Movimento*: 12/18 (quando vola)  
 *DVE/PE*: 11/1,700
 
-La chimera è una bestia alata a tre teste; una è una testa di capra, l'altra di leone e la terza di drago. La testa di drago può sputare fuoco (3 volte al giorno) con una portata di 50', causando 3d8 danni a chiunque venga catturato dal getto di fuoco (tiro salvezza per subire solo metà danno).
+La chimera è una bestia alata a tre teste; una è una testa di capra, l'altra di leone e la terza di drago. La testa di drago può sputare fuoco (3 volte al giorno) con una portata di 50', causando 3d8 danni a chiunque venga colpito dal getto di fuoco (tiro salvezza per subire solo metà del danno).
 
 ### Coboldi
 
@@ -248,7 +248,7 @@ Questi potenti demoni assomigliano un po' a grandi minotauri con grandi ali di p
 *Movimento*: 6 (12 quando vola)  
 *DVE/PE*: 3/60
 
-Queste piccole creature diaboliche hanno la pelle di colore rosso o nero con occhi da gatto, lunghe code appuntite e ali di pipistrello. Sono demoni inferiori e spesso servono come schiavi di demoni superiori o servitori di potenti chierici malvagi e maghi. I folletti sono immuni alle armi non magiche e al fuoco e possono lanciare Individuare la Magia a volontà e Invisibilità una volta al giorno - entrambi come un mago. La loro coda ha un veleno moderatamente potente che può uccidere se un tiro salvezza non ha successo, sebbene la vittima riceve un bonus di +4 al suo tiro.
+Queste piccole creature diaboliche hanno la pelle di colore rosso o nero con occhi da gatto, lunghe code appuntite e ali di pipistrello. Sono demoni inferiori e spesso servono come schiavi di demoni superiori o servitori di potenti chierici malvagi e maghi. I folletti sono immuni alle armi non magiche e al fuoco e possono lanciare Individuare la Magia a volontà e Invisibilità una volta al giorno - entrambi come un mago. La loro coda ha un veleno moderatamente potente che può uccidere se un tiro salvezza non ha successo, sebbene la vittima riceva un bonus di +4 al suo tiro.
 
 ### Demone, Lemure
 
@@ -281,7 +281,7 @@ Una succube è un demone della lussuria che appare come una donna umana voluttuo
 *Movimento*: 15 (18 quando vola)  
 *DVE/PE*: 5/240
 
-Un destriero notturno è un cavallo nero con occhi rosso fuoco e una criniera di fuoco. Anche i suoi zoccoli bruciano di fuoco infernale e può volare tanto facilmente quanto correre. Attaccano con i loro zoccoli infuocati e una volta al giorno possono emettere un grido terribile che richiede a tutti coloro che lo sentono di effettuare un tiro salvezza o fuggire in preda al terrore del destriero notturno per 1d6 round.
+Un destriero notturno è un cavallo nero con occhi rosso fuoco e una criniera di fuoco. Anche i suoi zoccoli bruciano di fuoco infernale e può volare tanto facilmente quanto correre. Attacca con i suoi zoccoli infuocati e una volta al giorno può emettere un grido terribile che richiede a tutti coloro che lo sentono di effettuare un tiro salvezza o fuggire in preda al terrore del destriero notturno per 1d6 round.
 
 ### Djinni
 
@@ -292,7 +292,7 @@ Un destriero notturno è un cavallo nero con occhi rosso fuoco e una criniera di
 *Movimento*: 9/24 (quando vola)  
 *DVE/PE*: 9/1,100
 
-I Djinn sono uno dei geni del folklore, creature dell'aria (e forse dei piani elementali). Possono trasportare 700 libbre (317 kg) di peso e hanno una serie di poteri magici. Un djinni può creare cibo e acqua di alta qualità, così come oggetti di legno e stoffa; può anche creare oggetti di metallo (comprese le monete), ma tutti i metalli creati magicamente scompaiono nel tempo. I Djinn possono evocare delle illusioni che, sebbene siano a loro modo eccellenti, scompaiono quando vengono toccate. I djinn possono trasformarsi in forma gassosa (non possono attaccare o essere attaccati, possono entrare in qualsiasi area che non sia ermeticamente chiusa) e possono diventare invisibili a volontà. Infine, un djinni può trasformarsi in un turbine molto simile a un elementale dell'aria, spazzando via qualsiasi creatura con uno o meno dadi vita (il diametro del turbine è di 10'). Tipi più potenti di djinn potrebbero essere in grado di concedere desideri limitati o addirittura veri desideri.
+I Djinn sono uno dei geni del folklore, creature dell'aria (e forse dei piani elementali). Possono trasportare 700 libbre di peso e hanno una serie di poteri magici. Un djinni può creare cibo e acqua di alta qualità, così come oggetti di legno e stoffa; può anche creare oggetti di metallo (comprese le monete), ma tutti i metalli creati magicamente scompaiono nel tempo. I Djinn possono evocare delle illusioni che, sebbene siano a loro modo eccellenti, scompaiono quando vengono toccate. I djinn possono trasformarsi in forma gassosa (non possono attaccare o essere attaccati, possono entrare in qualsiasi area che non sia ermeticamente chiusa) e possono diventare invisibili a volontà. Infine, un djinni può trasformarsi in un turbine molto simile a un elementale dell'aria, spazzando via qualsiasi creatura con uno o meno dadi vita (il diametro del turbine è di 10'). Tipi più potenti di djinn potrebbero essere in grado di concedere desideri limitati o addirittura veri desideri.
 
 ### Doppelganger
 
@@ -425,7 +425,7 @@ Le driadi sono bellissimi spiriti arborei femminili e non si avventurano lontano
 *Movimento*: 9/24 (quando vola)  
 *DVE/PE*: 12/2,000
 
-Gli Efreet sono un tipo di genio, associato al fuoco (a differenza dei djinn, che hanno poteri sull'aria). Gli efreet possono trasportare fino a mille libbre di peso, e nelle giuste circostanze possono essere asserviti (finché non capiscono come liberarsi). Un efreeti può lanciare Muro di Fuoco. Appaiono come umani giganti dai tratti crudeli, la loro pelle tremolante di fiamme.
+Gli Efreet sono un tipo di genio, associato al fuoco (a differenza dei djinn, che hanno poteri sull'aria). Gli efreet possono trasportare fino a mille libbre di peso, e nelle giuste circostanze possono essere asserviti (finché non capiscono come liberarsi). Un efreeti può lanciare Muro di Fuoco. Appaiono come umani giganti dai tratti crudeli, con la pelle tremolante di fiamme.
 
 ## Elementali
 
@@ -440,7 +440,7 @@ Gli elementali sono manifestazioni viventi delle forme fondamentali della materi
 *Movimento*: 6/18 (quando nuota)  
 *DVE/PE*: 9/1,100; 13/2,300; 17/3,500
 
-Gli elementali d'acqua non possono muoversi a più di 60' da un grande corpo d'acqua e il loro danno è ridotto di 1d6 se l'avversario non sopra (o dentro) un corpo d'acqua. Questi potenti esseri possono rovesciare piccole imbarcazioni e possono persino rovesciare una nave se gli si danno 1d4+4 minuti per farlo. Sull'acqua, possono attaccare le navi, facendole a pezzi in un'ora se non vengono impediti o distratti.
+Gli elementali d'acqua non possono muoversi a più di 60' da un grande corpo d'acqua e il loro danno è ridotto di 1d6 se l'avversario non è sopra (o dentro) un corpo d'acqua. Questi potenti esseri possono rovesciare piccole imbarcazioni e possono persino rovesciare una nave se gli si danno 1d4+4 minuti per farlo. Sull'acqua, possono attaccare le navi, facendole a pezzi in un'ora se non vengono impediti o distratti.
 
 ### Elementale, Aria
 
@@ -488,14 +488,14 @@ L'esempio di cui sopra è per un elfo tipico; i guerrieri addestrati avrebbero p
 
 ### Elfo, Scuro
 
-*Classe Armatura*: 5 [16]  
+*Classe Armatura*: 5 [14]  
 *Dadi Vita*: 2  
 *Attacchi*: Vedi sotto  
 *Speciale*: Vedi sotto  
 *Movimento*: 12  
 *DVE/PE*: 2/30
 
-Questi cugini degli elfi di superficie hanno la pelle scura e i capelli bianchi. Razziano tutti gli abitanti della superficie, ma soprattutto gli elfi che odiano di più. Solitamente brandiscono spade corte (1d6 danni) e balestre leggere i cui dardi sono rivestiti di un veleno paralizzante (1d6 danni, salvando o rimanendo paralizzati per un turno). Sono straordinariamente furtivi, sorprendendo i loro nemici con 1-4 su 1d6. Sono anche molto resistenti alla magia, ricevendo un bonus di +5 a tutti i tiri salvezza effettuati per resistere alla magia.
+Questi cugini degli elfi di superficie hanno la pelle scura e i capelli bianchi. Razziano tutti gli abitanti della superficie, ma soprattutto gli elfi che odiano di più. Solitamente brandiscono spade corte (1d6 danni) e balestre leggere i cui dardi sono rivestiti di un veleno paralizzante (1d6 danni, tiro salvezza per non venir paralizzati per un turno). Sono straordinariamente furtivi, sorprendendo i loro nemici con 1-4 su 1d6. Sono anche molto resistenti alla magia, ricevendo un bonus di +5 a tutti i tiri salvezza effettuati per resistere alla magia.
 
 ### Fata Drago
 
@@ -635,7 +635,7 @@ Gli gnoll sono umanoidi alti con teste simili a iene. Possono essere trovati sia
 
 ### Gnomo
 
-*Classe Armatura*: 7  
+*Classe Armatura*: 7 [12]  
 *Dadi Vita*: 1  
 *Attacchi*: Arco corto o Spada corta  
 (1d6-1)  
@@ -779,8 +779,8 @@ Gli inseguitori invisibili si trovano generalmente solo come risultato dell'inca
 *Movimento*: 12/36 (quando vola)  
 *DVE/PE*: 3/60
 
-L'ippogrifo è simile a un grifone, avendo la testa, gli artigli anteriori e le ali di un'aquila, ma invece del corpo di un leone, ha il corpo di un cavallo. Il poema Orlando Furioso (scritto nel 1516) suggerisce che l'ippogrifo è la progenie di un grifone e di un cavallo, ma sono apparentemente una razza indipendente, perché la tradizione folcloristica sostiene che i grifoni attaccano spesso gli ippogrifi. Gli ippogrifi non sono così difficili da addestrare come i grifoni - di nuovo, dall'Orlando Furioso: 
-> "Quivi per forza lo tirò d’incanto; e poi che l’ebbe, ad altro non attese, e con studio e fatica operò tanto, ch’a sella e briglia il cavalcò in un mese: cosí ch’in terra e in aria e in ogni canto lo facea volteggiar senza contese."
+L'ippogrifo è simile a un grifone, avendo la testa, gli artigli anteriori e le ali di un'aquila, ma invece del corpo di un leone, ha il corpo di un cavallo. Il poema Orlando Furioso (scritto nel 1516) suggerisce che l'ippogrifo è la progenie di un grifone e di un cavallo, ma è apparentemente una razza indipendente, perché la tradizione folcloristica sostiene che i grifoni attaccano spesso gli ippogrifi. Gli ippogrifi non sono così difficili da addestrare come i grifoni - di nuovo, dall'Orlando Furioso: 
+> "Quivi per forza lo tirò d’incanto; e poi che l’ebbe, ad altro non attese, e con studio e fatica operò tanto, ch’a sella e briglia il cavalcò in un mese: così ch’in terra e in aria e in ogni canto lo facea volteggiar senza contese."
 
 ### Kraken
 
@@ -910,7 +910,7 @@ La melma grigia è quasi identica alla roccia bagnata, ma è una sostanza viscid
 
 ### Melma Verde
 
-La melma verde non è tecnicamente un mostro, solo un rischio estremamente pericoloso nelle tombe sotterranee e altri luoghi simili. Qualsiasi sostanza metallica o organica che tocca inizia a trasformarsi in melma verde (tiro salvezza). Può essere uccisa con il fuoco o con il freddo estremo, e il processo di trasformazione può essere arrestato con l'uso dell'incantesimo Curare le Malattie.
+La melma verde non è tecnicamente un mostro, solo un rischio estremamente pericoloso nelle tombe sotterranee e in altri luoghi simili. Qualsiasi sostanza metallica o organica che tocca inizia a trasformarsi in melma verde (tiro salvezza). Può essere uccisa con il fuoco o con il freddo estremo, e il processo di trasformazione può essere arrestato con l'uso dell'incantesimo Curare le Malattie.
 
 ### Millepiedi, Gigante (piccolo)
 
@@ -954,7 +954,7 @@ Un orrore lungo 20' di chitina, molteplici zampe e pinze schioccanti e che grond
 *Movimento*: 0  
 *DVE/PE*: 3/60  
 
-La muffa gialla è un fungo sotterraneo; non si muove né attacca. Tuttavia, se viene colpito o punzecchiato, può (50% di probabilità) rilasciare una nuvola di spore velenose, del diametro di circa 10'. Fallire un tiro salvezza contro le spore significa che il personaggio muore di una morte piuttosto orribile. Toccare la muffa gialla causa 1d6 punti di danno acido. Queste escrescenze possono essere distrutte con il fuoco.
+La muffa gialla è un fungo sotterraneo; non si muove né attacca. Tuttavia, se viene colpita o punzecchiata, può (50% di probabilità) rilasciare una nuvola di spore velenose, del diametro di circa 10'. Fallire un tiro salvezza contro le spore significa che il personaggio muore di una morte piuttosto orribile. Toccare la muffa gialla causa 1d6 punti di danno acido. Queste escrescenze possono essere distrutte con il fuoco.
 
 ### Nano
 
@@ -1119,7 +1119,7 @@ Gli scheletri sono ossa animate dei morti e sono solitamente sotto il controllo 
 *Movimento*: 12  
 *DVE/PE*: 5/240; 6/400; 7/600; 8/800
 
-I segugi infernale sono cani sputafuoco degli inferi o dei piani inferiori. Oltre a mordere, possono sputare fuoco ogni round, infliggendo 2 danni PF per dado colpito (raggio di 10', tiro salvezza per metà danno).
+I segugi infernali sono cani sputafuoco degli inferi o dei piani inferiori. Oltre a mordere, possono sputare fuoco ogni round, infliggendo 2 danni per dado vita (raggio di 10', tiro salvezza per dimezzare il danno).
 
 ### Serpente Marino
 
@@ -1130,11 +1130,11 @@ I segugi infernale sono cani sputafuoco degli inferi o dei piani inferiori. Oltr
 *Movimento*: 18 (quando nuota)  
 *DVE/PE*: 30/8,400
 
-La dimensione e la natura dei serpenti marini è una questione che spetta all'Arbitro determinare. Il serpente marino qui raffigurato sarebbe di dimensioni medie, circa 60' di lunghezza, con quelli più piccoli che sono la metà di quella dimensione (con statistiche aggiustate, ovviamente), e quelli grandi che sono circa il 50% più grandi di quello descritto qui. Un serpente marino sarebbe senza dubbio in grado di inghiottire un uomo intero, probabilmente con un tiro di attacco naturale di 14 o superiore. Un personaggio inghiottito intero verrebbe digerito entro, forse, tre ore.
+La dimensione e la natura dei serpenti marini sono questioni che spetta all'Arbitro determinare. Il serpente marino qui raffigurato sarebbe di dimensioni medie, circa 60' di lunghezza, mentre quelli più piccoli sono circa la metà (con statistiche aggiustate, ovviamente), e i più grandi che sono circa il 50% più grossi di quello descritto qui. Un serpente marino sarebbe senza dubbio in grado di inghiottire un uomo intero, probabilmente con un tiro di attacco naturale di 14 o superiore. Un personaggio inghiottito intero verrebbe digerito entro, forse, tre ore.
 
 ### Sidhe
 
-*Classe Armatura*: 3 [17]  
+*Classe Armatura*: 3 [16]  
 *Dadi Vita*: 5  
 *Attacchi*: Lama Fey (2d6)  
 *Speciale*: Vedi sotto  
@@ -1190,7 +1190,7 @@ I troll sono alti come gli orchi e altrettanto forti. A differenza degli orchi, 
 
 ## Umani
 
-Gli umani sono una razza così versatile tanto da poter creare qualsiasi numero di "mostri" e PNG da loro. Guerrieri berserker, uomini delle tribù, uomini delle caverne, principesse, sommi sacerdoti malvagi, capitani della guardia, fanti e locandieri sono tutti diversi "mostri" umani. Non cercate di costruire i vostri personaggi non giocanti secondo le regole dei personaggi giocanti. Qui ci sono alcuni esempi, altrimenti inventate le loro statistiche e abilità come meglio credete.
+Gli umani sono una razza così versatile da poter creare qualsiasi numero di "mostri" e PNG da loro. Guerrieri berserker, uomini delle tribù, uomini delle caverne, principesse, sommi sacerdoti malvagi, capitani della guardia, fanti e locandieri sono tutti diversi "mostri" umani. Non cercate di costruire i vostri personaggi non giocanti secondo le regole dei personaggi giocanti. Qui ci sono alcuni esempi, altrimenti inventate le loro statistiche e abilità come meglio credete.
 
 ### Umano, Bandito
 
@@ -1267,11 +1267,11 @@ Gli uomini lucertola sono rettili umanoidi  che di solito vivono in villaggi tri
 *Movimento*: 12/18 (quando vola)  
 *DVE/PE*: 9/1,100; 10/1,400; 11/1,700
 
-I vampiri sono tra le creature non-morte più potenti. Possono essere colpiti solo con armi magiche e quando vengono "uccisi" in questo modo si trasformano in una forma gassosa, tornando nelle loro bare. Si rigenerano al ritmo di 3 punti ferita per round, possono trasformarsi in forma gassosa o in un pipistrello gigante a volontà e possono evocare un'orda di pipistrelli o 3d6 lupi dalla notte. Guardare negli occhi di un vampiro richiede un tiro salvezza a -2 o il personaggio viene incantato (come per l'incantesimo Ammaliare le Persone). Ancor più terrificante, il morso di un vampiro drena due livelli alla vittima.
+I vampiri sono tra le creature non-morte più potenti. Possono essere colpiti solo con armi magiche e quando vengono "uccisi" in questo modo si trasformano in una forma gassosa, tornando nelle loro bare. Si rigenerano al ritmo di 3 punti ferita per round, possono trasformarsi in forma gassosa o in un pipistrello gigante a volontà e possono evocare un'orda di pipistrelli o 3d6 lupi dal profondo della notte. Guardare negli occhi di un vampiro richiede un tiro salvezza a -2 o il personaggio viene incantato (come per l'incantesimo Ammaliare le Persone). Ancor più terrificante, il morso di un vampiro drena due livelli alla vittima.
 
 Fortunatamente, i vampiri hanno alcune debolezze. Possono essere uccisi (questi sono gli unici metodi conosciuti) immergendoli in acqua corrente, esponendoli alla luce del sole o conficcando un paletto di legno nel cuore. Sono repulsi dall'odore di aglio, dalla vista di uno specchio o dalla vista di simboli sacri "buoni". Ogni essere umano ucciso da un vampiro diventa un vampiro sotto il controllo del suo creatore. Questa descrizione si riconosce facilmente come il tipo di vampiro "Dracula".
 
-Molte altre possibilità di vampiri esistono nel folklore: Vampiri cinesi, per esempio e bevitori di sangue più feroci che intelligenti. Inoltre, si potrebbero creare altri modelli culturali con attributi diversi - che ne dite di un antico vampiro egiziano mummificato o di un vampiro azteco?
+Molte altre possibilità di vampiri esistono nel folklore: Vampiri cinesi, per esempio, e bevitori di sangue più feroci che intelligenti. Inoltre, si potrebbero creare altri modelli culturali con attributi diversi - che ne dite di un antico vampiro egiziano mummificato o di un vampiro azteco?
 
 ### Verme Viola
 
@@ -1284,7 +1284,7 @@ Molte altre possibilità di vampiri esistono nel folklore: Vampiri cinesi, per e
 
 I vermi viola sono massicci anellidi che crescono di oltre 40' di lunghezza e a volte superano i 10' di larghezza. Sono sotterranei e scavano gallerie nella roccia (o attraverso la sabbia, nei deserti, dove sono di colore marrone). Queste bestie ingoiano la loro preda intera con un tiro di 4 superiore al numero necessario o se il verme tira il doppio del numero richiesto "per colpire". Possono inghiottire qualsiasi cosa delle dimensioni di un cavallo o più piccola.
 
-Oltre al temuto morso, il verme possiede un aculeo velenoso sulla coda, lungo quanto una spada e altrettanto letale anche per il colpo perforante che infligge. Il veleno iniettato dall'aculeo è letale se la vittima fallisce un tiro salvezza. Quali tipi di prede i vermi viola cacciavano un tempo (o forse lo fanno ancora, nei luoghi profondi) con tali armi naturali devono essere state davvero terrificanti. Potrebbero esistere anche versioni acquatiche del verme viola.
+Oltre al temuto morso, il verme possiede un aculeo velenoso sulla coda, lungo quanto una spada e altrettanto letale anche per il colpo perforante che infligge. Il veleno iniettato dall'aculeo è letale se la vittima fallisce un tiro salvezza. Qualunque fossero le prede che i vermi viola cacciavano un tempo (o forse lo fanno ancora, nei luoghi profondi) con tali armi naturali, dovevano essere davvero terrificanti. Potrebbero esistere anche versioni acquatiche del verme viola.
 
 ### Viverna
 

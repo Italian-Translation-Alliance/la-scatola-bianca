@@ -5,7 +5,7 @@ parent: Regole Base
 
 # Capitolo 5: Come Giocare
 
-Una volta che i personaggi sono stati creati, l'Arbitro descrive dove essi si trovano e cosa possono vedere. Il gioco potrebbe iniziare in un villaggio rurale abitato da contadini, in una enorme e brulicante città costellata di torri e minareti, in un castello, in una taverna o alle porte di un'antica tomba. Da quel punto in poi, i giocatori descrivono ciò che i propri personaggi fanno. Scendere delle scale, attaccare un drago, parlare con altri Personaggi Giocanti (PG) o Personaggi Non Giocanti (PNG) controllati dall'Arbitro - tutti questi tipi di azioni sono decise dai giocatori; l'Arbitro poi descrive cosa succede di conseguenza: le scale conducono in un'enorme tomba, il drago attacca i personaggi, ecc. Le regole che seguono sono linee guida per gestire eventi come il combattimento, guadagnare esperienza, il movimento, la guarigione, la morte e altre importanti parti del gioco. 
+Una volta che i personaggi sono stati creati, l'Arbitro descrive dove essi si trovano e cosa possono vedere. Il gioco potrebbe iniziare in un villaggio rurale abitato da contadini, in un’enorme e brulicante città costellata di torri e minareti, in un castello, in una taverna o alle porte di un'antica tomba. Da quel punto in poi, i giocatori descrivono ciò che i propri personaggi fanno. Scendere delle scale, attaccare un drago, parlare con altri Personaggi Giocanti (PG) o Personaggi Non Giocanti (PNG) controllati dall'Arbitro - tutte queste azioni sono decise dai giocatori; l'Arbitro poi descrive cosa succede di conseguenza: le scale conducono in un’enorme tomba, il drago attacca i personaggi, ecc. Le regole che seguono sono linee guida per gestire eventi come il combattimento, guadagnare esperienza, il movimento, la guarigione, la morte e altre importanti parti del gioco. 
 
 Fondamentalmente i giocatori e l'Arbitro lavorano insieme, con l'Arbitro che gestisce i dettagli di un pericoloso mondo fantasy e il giocatore che gestisce ciò che il suo personaggio fa in esso. È il giocatore a creare la storia epica dell'ascesa di un personaggio alla grandezza (o della sua morte nel tentativo) nel mondo dell'Arbitro.
 
@@ -13,7 +13,7 @@ Fondamentalmente i giocatori e l'Arbitro lavorano insieme, con l'Arbitro che ges
 
 I personaggi ottengono punti esperienza (PE) uccidendo mostri e accumulando tesori; quando si guadagnano abbastanza PE, il personaggio sale di livello. I mostri hanno valori di punti esperienza stabiliti nelle loro descrizioni e un pezzo d'oro acquisito equivale a 1 PE. L'esperienza viene assegnata accumulando tesori perché ogni pezzo d'oro guadagnato da un personaggio è un indice dell'abilità del suo giocatore. Assegnare esperienza solo per l'uccisione di mostri non premia un gruppo di avventurieri che riesce ad attirare un drago lontano dal suo tesoro, in modo da poterlo derubare senza combattere; non premia i personaggi che operano con intelligenza, furtività, inganno e depistaggio. 
 
-Ogni Classe Personaggio ha un Attributo Primario indicato nella sua descrizione e il processo di creazione del personaggio spiega come determinare il bonus PE totale del personaggio. Ci sono due modi diversi di farlo, ma ognuno si traduce in un bonus percentuale. Se il bonus di un personaggio è del 10%, per esempio e l'Arbitro assegna 1000 PE a ogni personaggio, quel particolare personaggio riceverà 1100 PE (il 10% di 1000 è 100, quindi il personaggio riceverà un bonus di 100 PE).
+Ogni Classe Personaggio ha un Attributo Primario indicato nella sua descrizione e il processo di creazione del personaggio spiega come determinare il bonus PE totale del personaggio. Ci sono due modi diversi di farlo, ma ognuno si traduce in un bonus percentuale. Se, per esempio, il bonus di un personaggio è del 10% e l'Arbitro assegna 1000 PE a ogni personaggio, quel particolare personaggio riceverà 1100 PE (il 10% di 1000 è 100, quindi il personaggio riceverà un bonus di 100 PE).
 
 ### Tempo
 
@@ -47,11 +47,11 @@ Il movimento di combattimento si usa quando i personaggi sono impegnati in comba
 
 ### Movimento all'aperto
 
-La velocità di movimento di base è in miglia al giorno, ma può essere raddoppiata durante una marcia forzata. Per la velocità di movimento per round di combattimento all'aperto, prendete la velocità di base, dividete per tre e moltiplica per 10 iarde. Per esempio una velocità di movimento base di 9 permette normalmente 9 miglia di viaggio al giorno, 18 miglia forzate e 30 iarde di movimento per round di combattimento. L'Arbitro dovrebbe diminuire la normale velocità di movimento per i viaggi su terreni difficili, come paludi o montagne.
+La velocità di movimento di base è in miglia al giorno, ma può essere raddoppiata durante una marcia forzata. Per la velocità di movimento per round di combattimento all'aperto, prendete la velocità di base, dividete per tre e moltiplicate per 10 iarde. Per esempio, una velocità di movimento base di 9 permette normalmente 9 miglia di viaggio al giorno, 18 miglia forzate e 30 iarde di movimento per round di combattimento. L'Arbitro dovrebbe diminuire la normale velocità di movimento per i viaggi su terreni difficili, come paludi o montagne.
 
 ### Porte dei dungeon
 
-Le porte dei dungeon sono grandi, pesanti e anche se sbloccate sono difficili da aprire. Umani ed elfi apriranno una porta aperta con un tiro di 1-2 su 6, mentre nani e halfling hanno una probabilità di base di 1 su 6. A discrezione dell'Arbitro, i personaggi possono applicare qualsiasi bonus o penalità di forza a questo tiro. Si presume che la maggior parte dei mostri possa facilmente aprire le porte e che, una volta aperte, le porte si richiudano da sole.
+Le porte dei dungeon sono grandi, pesanti e anche se sbloccate sono difficili da aprire. Umani ed elfi apriranno una porta sbloccata con un tiro di 1-2 su 6, mentre nani e halfling hanno una probabilità di base di 1 su 6. A discrezione dell'Arbitro, i personaggi possono applicare qualsiasi bonus o penalità di forza a questo tiro. Si presume che la maggior parte dei mostri possa facilmente aprire le porte e che, una volta aperte, le porte si richiudano da sole.
 
 ### Luce
 
@@ -67,11 +67,11 @@ Le porte segrete possono essere individuate da qualsiasi giocatore che ne stia a
 
 ### Trappole
 
-La maggior parte delle trappole e delle fosse si attivano con un tiro di 1-2 su un d6 quando un giocatore passa sopra il meccanismo di attivazione. Nota che i nani possono rilevare le trappole di pietra in modo simile a come gli elfi rilevano le porte segrete - hanno una probabilità di 1-4 su un d6 di rilevare tali trappole se cercano attivamente, o 1-2 su 6 se semplicemente ci passano accanto. I giocatori che cadono in una trappola prendono 1d6 danni ogni 10' di caduta.
+La maggior parte delle trappole e delle fosse si attiva con un tiro di 1-2 su un d6 quando un giocatore passa sopra il meccanismo di attivazione. Nota che i nani possono rilevare le trappole di pietra in modo simile a come gli elfi rilevano le porte segrete - hanno una probabilità di 1-4 su un d6 di rilevare tali trappole se cercano attivamente, o 1-2 su 6 se semplicemente ci passano accanto. I giocatori che cadono in una trappola prendono 1d6 danni ogni 10' di caduta.
 
 ### Nota sulla ricerca di porte segrete e trappole
 
-Idealmente, i giocatori saranno abbastanza descrittivi durante una ricerca da trovare automaticamente una trappola o una porta segreta. Per esempio, se spostando un portatorcia si apre una porta segreta e il giocatore dice "Esamino i portatorce sulla parete nord per trovare qualcosa di insolito", un Arbitro potrebbe automaticamente permettergli di capire come si apre la porta segreta. Se, invece, si limita a dire "cerco sul muro nord se ci sono porte segrete", l'Arbitro può richiedere un tiro di dado. Alcune caratteristiche potrebbero essere così ben nascoste da meritare sempre un tiro di dado o almeno un tiro con qualche tipo di adeguamento.
+Idealmente, i giocatori saranno abbastanza descrittivi durante una ricerca per trovare automaticamente una trappola o una porta segreta. Per esempio, se spostando un portatorcia si apre una porta segreta e il giocatore dice "Esamino i portatorce sulla parete nord per trovare qualcosa di insolito", un Arbitro potrebbe automaticamente permettergli di capire come si apre la porta segreta. Se, invece, si limita a dire "cerco sul muro nord se ci sono porte segrete", l'Arbitro può richiedere un tiro di dado. Alcune caratteristiche potrebbero essere così ben nascoste da meritare sempre un tiro di dado o almeno un tiro con qualche tipo di adeguamento.
 
 ## Combattimento
 
@@ -81,7 +81,7 @@ Quando il gruppo di avventurieri entra in contatto con i nemici, l'ordine degli 
 
 - La parte che ha l'iniziativa agisce per prima (lancio di dardi, incantesimi, movimento, attacchi in mischia, ecc.) e i risultati hanno effetto.
 - La parte che ha perso l'iniziativa agisce; i risultati hanno effetto.  
-- Il round è concluso; mantenere l'ordine dei turni per il round successivo se la battaglia non è stata risolta.
+- Il round è concluso; tirate l’iniziativa per il round successivo se la battaglia non è stata risolta.
 
 ### Intento (opzionale)
 
@@ -95,9 +95,9 @@ I tiri di iniziativa possono risultare in un pareggio. Quando questo accade, si 
 
 ### Sequenza di combattimento alternativa (opzionale)
 
-La sequenza di combattimento è una delle parti del gioco più comunemente governate dal caso. Ecco una possibilità, anch'essa basata sul Gioco Originale:
+La sequenza di combattimento è una delle parti del gioco più comunemente modificate con regole della casa. Ecco una possibilità, anch'essa basata sul Gioco Originale:
 
-- Tirate per la sorpresa. Chi non viene sorpreso ottiene un turno di combattimento gratuito nell'ordine normale (vedi sotto). Se nessuna delle due parti, o entrambe, sono sorprese, passate alla fase successiva.
+- Tirate per la sorpresa. Chi non viene sorpreso ottiene un turno di combattimento gratuito nell'ordine normale (vedi sotto). Se nessuna delle due parti è sorpresa, o se lo sono entrambe, passate alla fase successiva.
 
 - Tirate per l'iniziativa (un tiro per ogni parte) e seguite la sequenza descritta:
 
@@ -188,7 +188,7 @@ Un avversario invisibile può essere attaccato solo se la sua posizione è nota 
 
 ### Olio
 
-L'olio lanciato che viene successivamente incendiato da una torcia gettata o qualcosa di simile brucerà per due round, facendo 1d6 danni per round su un colpo a segno di CA 8 \[11\]. L'Arbitro dovrebbe regolare la probabilità di colpire in base alla dimensione della creatura bersaglio, ovviamente creature grandi come orchi e giganti saranno più facili da colpire rispetto, per esempio, a ragni giganti.
+L'olio lanciato che viene successivamente incendiato da una torcia gettata o qualcosa di simile brucerà per due round, facendo 1d6 danni per round su un colpo a segno di CA 8 \[11\]. L'Arbitro dovrebbe regolare la probabilità di colpire in base alla dimensione della creatura bersaglio; ovviamente, creature grandi come orchi e giganti saranno più facili da colpire rispetto, per esempio, a ragni giganti.
 
 ### Attacco in mischia
 
@@ -200,7 +200,7 @@ Gli attacchi a distanza sono effettuati con armi come balestre, fionde o asce la
 
 ### Morale
 
-Alcuni mostri, come le creature senza intelletto o non-morte, non hanno paura e combatteranno sempre fino alla morte. La maggior parte, tuttavia, non continuerà a combattere una battaglia senza speranza e cercherà di ritirarsi, arrendersi o fuggire. L'Arbitro deciderà quando i mostri abbandonano la battaglia e si ritirano, basandosi sulla situazione e sull'intelligenza del mostro. Gli arbitri dovrebbero anche usare il morale per determinare le azioni e la lealtà dei gregari o di altri PNG compagni.
+Alcuni mostri, come le creature senza intelletto o non-morte, non hanno paura e combatteranno sempre fino alla morte. La maggior parte, tuttavia, non continuerà a combattere una battaglia senza speranza e cercherà di ritirarsi, arrendersi o fuggire. L'Arbitro deciderà quando i mostri abbandonano la battaglia e si ritirano, basandosi sulla situazione e sull'intelligenza del mostro. Gli Arbitri dovrebbero anche usare il morale per determinare le azioni e la lealtà dei gregari o di altri PNG compagni.
 
 Se c'è incertezza sul morale dei PNG o dei mostri, la tabella in questo paragrafo può essere utilizzata a discrezione dell'Arbitro. Il valore ottenuto dopo il tiro dei dadi può essere modificato da valori dipendenti dagli avvenimenti dell’incontro (la presenza di un comandante carismatico darà un valore positivo, la perdita di più di metà del gruppo un modificatore negativo e così via).
 
@@ -222,7 +222,7 @@ Alcuni combattimenti possono essere evitati con poche parole ben scelte (persino
 
 Una giostra è una gara in cui due combattenti si affrontano brandendo delle lance. L'obiettivo è quello di stabilire un contatto con l'armatura o lo scudo dell'avversario che sia abbastanza forte da rompere la lancia o da disarcionare effettivamente l'avversario.
 
-La giostra, come sport, consisteva in tre tornei. In *La Scatola Bianca*, questo equivale a tre round di combattimento. Ogni round consiste in un attacco con una lancia. Se le lance sono smussate, infliggono 1d6-1 punti di danno, ma non possono uccidere il giostratore. A 0 punti ferita, il giostratore è stordito e cade dal suo destriero (nessun danno aggiuntivo). Se le lance non sono smussate, infliggono danni normali e potrebbero uccidere.
+La giostra, come sport, consisteva in tre assalti. In *La Scatola Bianca*, questo equivale a tre round di combattimento. Ogni round consiste in un attacco con una lancia. Se le lance sono smussate, infliggono 1d6-1 punti di danno, ma non possono uccidere il giostratore. A 0 punti ferita, il giostratore è stordito e cade dal suo destriero (nessun danno aggiuntivo). Se le lance non sono smussate, infliggono danni normali e potrebbero uccidere.
 
 Ogni giostratore che subisce danni deve superare un tiro salvezza o essere sbalzato dal suo destriero e subire 1d6 danni per la caduta.
 
@@ -232,7 +232,7 @@ Ogni giostratore che subisce danni deve superare un tiro salvezza o essere sbalz
 |:-------------------------------:|:---------:|
 | Tiro d'Attacco di 12 o più alto | 1         |
 | Infliggere danni                | 2         |
-| Sconfiggere l'avversario        | 3         |
+| Disarcionare l'avversario        | 3         |
 
 I cavalli da guerra medi concedono un bonus di +1 all'attacco. I cavalli da guerra pesanti garantiscono un +2.
 
@@ -295,7 +295,7 @@ Il sistema di tiro salvezza di *La Scatola Bianca* è un adattamento dell'origin
 | ------- | ------------ | --------------- | --------------- | ------------ | ------------------- | -------- |
 | 1       | 12           | 13              | 14              | 15           | 16                  | 14       |
 | 2       | 12           | 13              | 14              | 15           | 16                  | 13       |
-| 3       | 10           | 11              | 12              | 15           | 14                  | 16       |
+| 3       | 10           | 11              | 12              | 15           | 14                  | 12       |
 | 4       | 10           | 11              | 12              | 12           | 14                  | 11       |
 | 5       | 10           | 11              | 12              | 12           | 14                  | 10       |
 | 6       | 8            | 9               | 10              | 12           | 12                  | 9        |
@@ -325,7 +325,7 @@ Il sistema di tiro salvezza di *La Scatola Bianca* è un adattamento dell'origin
 | ------- | ------------ | --------------- | --------------- | ------------ | ------------------- | -------- |
 | 1       | 13           | 14              | 13              | 15           | 16                  | 14       |
 | 2       | 12           | 14              | 12              | 14           | 15                  | 13       |
-| 3       | 12           | 14              | 12              | 14           | 15                  | 16       |
+| 3       | 12           | 14              | 12              | 14           | 15                  | 12       |
 | 4       | 11           | 11              | 11              | 13           | 14                  | 11       |
 | 5       | 11           | 11              | 11              | 13           | 14                  | 10       |
 | 6       | 10           | 11              | 10              | 12           | 13                  | 9        |

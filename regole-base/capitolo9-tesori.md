@@ -6,7 +6,7 @@ parent: Regole Base
 
 La quantità di tesori che un mostro possiede o custodisce è di solito correlata ai DVE del mostro. Questo non è necessariamente realistico, ma tenete a mente che il tesoro è uno dei modi in cui il gioco misura ciò che un personaggio ha fatto: è usato per assegnare i punti esperienza. Tesori troppo grandi e i personaggi diventeranno potenti senza aver fatto abbastanza; troppi mostri con tesori piccoli e i personaggi non guadagneranno livelli che misurino i loro successi.
 
-Come linea guida generale, il valore monetario di un tesoro dovrebbe essere circa 2-3 volte il valore del mostro in punti esperienza e tenete presente che i mostri che cacciano e pattugliano probabilmente non si porteranno dietro il loro tesoro. Se i personaggi non riescono a trovare la tana del mostro, potrebbero non ottenere alcun tesoro. Inoltre, ovviamente non ha senso che ogni cinghiale o lupo abbia un tesoro nascosto da qualche parte. Fare una media del tesoro su diversi mostri in un'avventura è un buon modo per assicurarsi che i personaggi ottengano la giusta quantità di punti esperienza dal tesoro. Forse il tesoro dei goblin contiene qualche "extra" per tenere conto dei lupi nella zona. Se i personaggi evitano i lupi e uccidono i goblin, tanto meglio. Se devono combattere i lupi e non trovano mai i goblin, allora il tesoro è lì per loro da trovare la prossima volta.
+Come linea guida generale, il valore monetario di un tesoro dovrebbe essere circa 2-3 volte il valore del mostro in punti esperienza e tenete presente che i mostri che cacciano e pattugliano probabilmente non si porteranno dietro il loro tesoro. Se i personaggi non riescono a trovare la tana del mostro, potrebbero non ottenere alcun tesoro. Inoltre, ovviamente non ha senso che ogni cinghiale o lupo abbia un tesoro nascosto da qualche parte. Fare una media del tesoro su diversi mostri in un’avventura è un buon modo per assicurarsi che i personaggi ottengano la giusta quantità di punti esperienza dal tesoro. Forse il tesoro dei goblin contiene qualche "extra" per tenere conto dei lupi nella zona. Se i personaggi evitano i lupi e uccidono i goblin, tanto meglio. Se devono combattere i lupi e non trovano mai i goblin, allora il tesoro è lì per loro da trovare la prossima volta.
 
 Ecco una tabella che un Arbitro può usare come linea guida per aiutare a creare un tesoro:
 
@@ -17,41 +17,41 @@ Ecco una tabella che un Arbitro può usare come linea guida per aiutare a creare
 | 1    | PE × 1              | 50%    | 30%    | 20%    |
 | 2-3  | PE × 2              | 20%    | 50%    | 30%    |
 | 4-5  | PE × 3              | 10%    | 40%    | 50%    |
-| 6    | PE × 4              | -      | 25%    | 75%    |
+| 6    | PE × 4              | —      | 25%    | 75%    |
 
-\* Il valore totale del tesoro è espresso in termini di monete d'oro. Se il valore totale del tesoro fosse 100 PE con un tiro di 1, il destinatario riceverebbe 20 po, 300 pa e 5.000 pr
+\* Il valore totale del tesoro è espresso in termini di monete d’oro. Se il valore totale del tesoro fosse 100 PE con un tiro di 1, il destinatario riceverebbe 20 po, 300 pa e 5.000 pr
 
-Ricordate che le monete trovate non sono sempre pezzi d'oro: nel tesoro potrebbero esserci anche pezzi di rame (pr) e d'argento (pa). Un pezzo d'oro (po) vale 10 pezzi d'argento (pa) o 100 pezzi di rame (pr).
+Ricordate che le monete trovate non sono sempre pezzi d’oro: nel tesoro potrebbero esserci anche pezzi di rame (pr) e d’argento (pa). Un pezzo d’oro (po) vale 10 pezzi d’argento (pa) o 100 pezzi di rame (pr).
 
 ### Dividere il bottino
 
-Una volta che i mostri sono stati uccisi e le ferite sono state fasciate, è il momento di dividere il tesoro. Si suggerisce che il valore totale in po del bottino sia totalizzato e diviso tra i partecipanti in  modo che ognuno ottenga una "quota" uguale. Molti Arbitri stabiliscono che il tesoro debba essere condiviso con i PNG che ottengono una quota intera o metà, a seconda del loro livello. È anche consuetudine che i compagni caduti (morti) ricevano comunque una parte del bottino da dare al loro parente più prossimo.
+Una volta che i mostri sono stati uccisi e le ferite sono state fasciate, è il momento di dividere il tesoro. Si suggerisce che il valore totale in po del bottino sia totalizzato e diviso tra i partecipanti in modo che ognuno ottenga una "quota" uguale. Molti Arbitri stabiliscono che il tesoro debba essere condiviso con i PNG che ottengono una quota intera o metà, a seconda del loro livello. È anche consuetudine che i compagni caduti (morti) ricevano comunque una parte del bottino da dare al loro parente più prossimo.
 
-### Oggetti del Tesoro
+### Oggetti del tesoro
 
 Oltre alle monete, i tesori possono contenere gemme, gioielli e oggetti magici. I tesori dovrebbero essere interessanti - una serie infinita di "un altro tesoro che vale 100 po in totale" è una ricetta sicura per annoiare i vostri giocatori.
 
-- Per ogni 5.000 po di valore, c'è il 10% di possibilità di scambiare 5.000 po con un oggetto sulla tabella delle gemme/gioielli maggiori o della magia maggiore.
-- Per ogni 1.000 po di valore, c'è il 10% di possibilità di scambiare 1.000 po con un oggetto sulla tabella delle gemme/gioielli medi o della magia media.
-- Per ogni 100 po di valore, c'è il 10% di possibilità di scambiare 100 po con un oggetto sulla tabella delle gemme/gioielli minori o della magia minore.
+- Per ogni 5.000 po di valore, c’è il 10% di possibilità di scambiare 5.000 po con un oggetto sulla tabella delle gemme/gioielli maggiori o della magia maggiore.
+- Per ogni 1.000 po di valore, c’è il 10% di possibilità di scambiare 1.000 po con un oggetto sulla tabella delle gemme/gioielli medi o della magia media.
+- Per ogni 100 po di valore, c’è il 10% di possibilità di scambiare 100 po con un oggetto sulla tabella delle gemme/gioielli minori o della magia minore.
 
-Calcolate la percentuale totale del tesoro che può essere scambiato e tirate un d100 per vedere se potete tirare per un oggetto su una delle seguenti tabelle. Si suggerisce che l'Arbitro inizi con i valori da 5.000 po e scenda fino ai valori da 100 po. "Gioiello" si riferisce a un singolo oggetto di gioielleria.
+Calcolate la percentuale totale del tesoro che può essere scambiato e tirate un d100 per vedere se potete tirare per un oggetto su una delle seguenti tabelle. Si suggerisce che l’Arbitro inizi con i valori da 5.000 po e scenda fino ai valori da 100 po. "Gioiello" si riferisce a un singolo oggetto di gioielleria.
 
 Ricordate sempre che queste tabelle sono solo linee guida - se desiderate collocare un particolare oggetto o tipo di tesoro, fatelo pure! Se non volete includere gemme, gioielli o oggetti magici, allora lasciate che il tesoro sia di sole monete. Queste tabelle sono qui solo per aiutare.
 
-### Cambio Tesori (Esempio \#1)
+### Cambio tesori (esempio \#1)
 
-Se popolate un'area con 5 scheletri, il loro valore PE totale sarebbe 75. Se voi tiraste sulla tabella dei valori del tesoro e otteneste un 4, il valore totale del tesoro per quell'incontro è 225 po e la ripartizione sarebbe (arrotondata per difetto): 112 po, 900 pa e 2.250 pr. C'è il 10% di possibilità di scambiare 100 po di quel tesoro con un oggetto minore. Se, con un d100, tirate meno del 10%, allora il valore del tesoro di quell'incontro sarebbe di 12 po, 900 pa, 2.250 pr e un oggetto minore (tirato sulla tabella Gemme/Gioielli minori o Magia minore).
+Se popolate un’area con 5 scheletri, il loro valore PE totale sarebbe 75. Se voi tiraste sulla tabella dei valori del tesoro e otteneste un 4, il valore totale del tesoro per quell’incontro è 225 po e la ripartizione sarebbe (arrotondata per difetto): 112 po, 900 pa e 2.250 pr. C’è il 10% di possibilità di scambiare 100 po di quel tesoro con un oggetto minore. Se, con un d100, tirate meno del 10%, allora il valore del tesoro di quell'incontro sarebbe di 12 po, 900 pa, 2.250 pr e un oggetto minore (tirato sulla tabella Gemme/Gioielli minori o Magia minore).
 
-### Cambio Tesori (Esempio \#2)
+### Cambio tesori (esempio \#2)
 
-Piazzate un temibile minotauro in una stanza chiusa del dungeon per un totale di 400 PE. Tirando sulla tabella dei valori del tesoro, se voi tiraste un 6, il valore totale del tesoro per questo incontro è di 1.600 po e la ripartizione sarebbe: 1.200 po e 4.000 pa. C'è il 10% di possibilità di scambiare 1.000 po di quel tesoro con un oggetto medio. Se, su un d100, tirate meno del 10%, allora il valore del tesoro in quell'incontro sarebbe di 200 po, 4.000 pa e un oggetto medio (tirato sulla tabella Gemme/Gioielli medi o Magia media). Con il restante valore totale in oro, ci potrebbe essere una possibilità del 60% di scambiare 600 po per un oggetto minore, sei possibilità del 10% di scambiare 600 po per un totale di sei oggetti minori o qualche altra variante come una possibilità del 10% di scambiare 100 po per un oggetto minore (mantenendo i restanti 500 po).
+Piazzate un temibile minotauro in una stanza chiusa del dungeon per un totale di 400 PE. Tirando sulla tabella dei valori del tesoro, se voi tiraste un 6, il valore totale del tesoro per questo incontro è di 1.600 po e la ripartizione sarebbe: 1.200 po e 4.000 pa. C’è il 10% di possibilità di scambiare 1.000 po di quel tesoro con un oggetto medio. Se, su un d100, tirate meno del 10%, allora il valore del tesoro in quell’incontro sarebbe di 200 po, 4.000 pa e un oggetto medio (tirato sulla tabella Gemme/Gioielli medi o Magia media). Con il restante valore totale in oro, ci potrebbe essere una possibilità del 60% di scambiare 600 po per un oggetto minore, sei possibilità del 10% di scambiare 600 po per un totale di sei oggetti minori o qualche altra variante come una possibilità del 10% di scambiare 100 po per un oggetto minore (mantenendo i restanti 500 po).
 
 ### Cambio per 5.000 po
 
 Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle gemme/gioielli maggiori. Un tiro di 20 risulta in un tiro sulla tabella degli Oggetti Magici Maggiori.
 
-#### Tabella 45: Gemma Maggiore/Gioiello
+#### Tabella 45: Gemma maggiore/gioiello
 
 | Tiro | **Valore**           |
 |:----:|:--------------------:|
@@ -60,7 +60,7 @@ Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle gemme/gioielli m
 | 4-5  | (1d100 x 10) x 12 po |
 | 6    | (1d100 x 10) x 20 po |
 
-#### Tabella 46: Oggetto Magico Maggiore
+#### Tabella 46: Oggetto magico maggiore
 
 | Tiro | **Risultato**                                                       |
 |:----:|:-------------------------------------------------------------------:|
@@ -69,7 +69,7 @@ Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle gemme/gioielli m
 | 4-5  | Tirate 1d8+12 sulla tabella delle Armi e Armature                   |
 | 6    | Tirate 1d20+40 sulla tabella delle Varie (include Anelli e Bastoni) |
 
-#### Cambio per 1,000 po
+#### Cambio per 1.000 po
 
 Un tiro di 1–19 con un d20 significa un tiro sulla tabella Gemme/Gioielli Medi. Un tiro di 20 risulta in un tiro sulla tabella degli Oggetti Magici Medi.
 
@@ -82,7 +82,7 @@ Un tiro di 1–19 con un d20 significa un tiro sulla tabella Gemme/Gioielli Medi
 | 4-5  | 1d100 x 10 + 750 po |
 | 6    | 1d100 x 100 po      |
 
-#### Tabella 48: Oggetto Magico Medio
+#### Tabella 48: Oggetto magico medio
 
 | Tiro | **Risultato**                                                       |
 |:----:|:-------------------------------------------------------------------:|
@@ -95,7 +95,7 @@ Un tiro di 1–19 con un d20 significa un tiro sulla tabella Gemme/Gioielli Medi
 
 Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle Gemme/Gioielli Minori. Un tiro di 20 risulta in un tiro sulla tabella degli Oggetti Magici Minori.
 
-#### Tabella 49: Gemma/Gioiello Minore
+#### Tabella 49: Gemma/gioiello minore
 
 | Tiro | **Valore**    |
 |:----:|:-------------:|
@@ -104,7 +104,7 @@ Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle Gemme/Gioielli M
 | 4-5  | 1d100 + 75 po |
 | 6    | 1d100 x 10 po |
 
-#### Tabella 50: Oggetto Magico Minore
+#### Tabella 50: Oggetto magico minore
 
 | Tiro | **Risultato**                                                           |
 |:----:|:-----------------------------------------------------------------------:|
@@ -115,7 +115,7 @@ Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle Gemme/Gioielli M
 
 ## Pozioni magiche
 
-#### Tabella 51: Pozioni Magiche
+#### Tabella 51: Pozioni magiche
 
 | Tiro (d100) | **Tipo\***              |
 |:-----------:|:-----------------------:|
@@ -148,9 +148,9 @@ Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle Gemme/Gioielli M
 
 **Avvelenamento**: Tiro salvezza riuscito o si muore.
 
-**Controllo degli animali**: Risultati come per l'incantesimo Ammaliare i Mostri.
+**Controllo degli animali**: Risultati come per l’incantesimo Ammaliare i Mostri.
 
-**Controllo del drago**: 1d3 draghi di un tipo specifico (determinato a caso dall'Arbitro) sono influenzati come da incantesimo Ammaliare i Mostri.
+**Controllo del drago**: 1d3 draghi di un tipo specifico (determinato a caso dall’Arbitro) sono influenzati come da incantesimo Ammaliare i Mostri.
 
 **Controllo dei non morti**: 2d4 non-morti con meno di 4 DV e 1d4 non-morti con 4+ dadi vita cadono sotto il controllo di chi beve come da incantesimo Ammaliare i Mostri.
 
@@ -166,9 +166,9 @@ Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle Gemme/Gioielli M
 
 **Eroismo**: +2 agli attacchi e ai danni.
 
-**Etereità**: Chi beve questa pozione può muoversi attraverso gli oggetti solidi ma non può attaccare. Anche l'equipaggiamento diventa etereo.
+**Etereità**: Chi beve questa pozione può muoversi attraverso gli oggetti solidi ma non può attaccare. Anche l’equipaggiamento diventa etereo.
 
-**Forma gassosa**: Il corpo di chi beve si trasforma in una nebbia che egli controlla, permettendogli di accedere a qualsiasi luogo che non sia ermetico. L'equipaggiamento viene lasciato, solo il corpo diventa gassoso.
+**Forma gassosa**: Il corpo di chi beve si trasforma in una nebbia che egli controlla, permettendogli di accedere a qualsiasi luogo che non sia ermetico. L’equipaggiamento viene lasciato, solo il corpo diventa gassoso.
 
 **Forza gigante**: Il personaggio guadagna forza oltre il 18. Guadagna un 1d6 aggiuntivo ai tiri per i danni e +4 "per colpire".
 
@@ -188,7 +188,7 @@ Un tiro di 1-19 su un d20 significa un tiro sulla tabella delle Gemme/Gioielli M
 
 **Scivolosità**: Tranne le piante dei piedi e i palmi delle mani, il personaggio ha una superficie praticamente senza attrito.
 
-**Volare**: Risultati come per l'incantesimo Volare.
+**Volare**: Risultati come per l’incantesimo Volare.
 
 ## Pergamene
 
@@ -217,9 +217,9 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 | 19    | Pergamena Maledetta                                      |                     |
 | 20    | Pergamena di Protezione (durata tripla e doppio effetto) |                     |
 
-\* Tirate 1d6 per il tipo di incantatore (1-3 pergamene sono per i maghi, 4-6 per i chierici). Ricordate che non ci sono incantesimi di 6° livello per i Chierici, quindi tirate di nuovo per il livello dell'incantesimo con un risultato di 6
+\* Tirate 1d6 per il tipo di incantatore (1-3 pergamene sono per i maghi, 4-6 per i chierici). Ricordate che non ci sono incantesimi di 6° livello per i Chierici, quindi tirate di nuovo per il livello dell’incantesimo con un risultato di 6
 
-#### Tabella 53: Pergamene di Protezione
+#### Tabella 53: Pergamene di protezione
 
 | Tiro | **Protezione Da:** |
 |:----:|:------------------:|
@@ -232,15 +232,15 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 | 7    | Veleno             |
 | 8    | Non-morti          |
 
-### Descrizioni delle Pergamene di Protezione
+### Descrizioni delle pergamene di protezione
 
-**Annegamento**: Tutte le persone entro un raggio di 10' da chi legge guadagnano la capacità di respirare sott'acqua per 1 giorno intero.
+**Annegamento**: Tutte le persone entro un raggio di 10' da chi legge guadagnano la capacità di respirare sott’acqua per 1 giorno intero.
 
 **Demoni**: Tutte le persone in un raggio di 10' intorno a chi legge sono protette dagli attacchi di 1 demone per round per un periodo di 40 minuti.
 
 **Elementali**: Questa pergamena protegge da un singolo elementale e dura per una durata di 40 minuti.
 
-**Licantropi**: Tutte le persone in un raggio di 10' intorno a chi legge, per la durata di un'ora, sono protette dai licantropi.
+**Licantropi**: Tutte le persone in un raggio di 10' intorno a chi legge, per la durata di un’ora, sono protette dai licantropi.
 
 **Magia**: Un guscio antimagia circonda e si muove con chi legge per 1 ora, con un raggio di 10'. Gli incantesimi non possono entrare o uscire dal guscio.
 
@@ -250,11 +250,11 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 
 **Veleno**: Il veleno non può danneggiare chi legge per un periodo di 6 ore, e qualsiasi veleno nel suo sistema viene rimosso.
 
-## Armi e Armature Magiche
+## Armi e armature magiche
 
 Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o maggiore.
 
-#### Tabella 54: Armi e Armature Magiche
+#### Tabella 54: Armi e armature magiche
 
 | Tiro | **Tipo**                               |
 |:----:|:--------------------------------------:|
@@ -276,7 +276,7 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 | 19   | Arma insolita (opzionale) o Ritira     |
 | 20   | Armatura insolita (opzionale) o Ritira |
 
-#### Tabella 55: Armature, Armi e Scudi Maledetti
+#### Tabella 55: Armature, armi e scudi maledetti
 
 | Tiro | **Tipo\***             |
 |:----:|:----------------------:|
@@ -285,11 +285,11 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 | 5    | -3 Arma o Armatura     |
 | 6    | Attira Proiettili \*\* |
 
-\* Non può essere posate senza l'aiuto dell'incantesimo Rimuovere Maledizione
+\* Non può essere posate senza l’aiuto dell’incantesimo Rimuovere Maledizione
 
 \*\*Attira Proiettili: Questo oggetto attira il fuoco dei proiettili (anche quelli sparati contro altri nelle vicinanze) e garantisce un bonus di +1 "per colpire" agli attacchi su tali proiettili.
 
-#### Tabella 56: Armi Magiche da Mischia
+#### Tabella 56: Armi magiche da mischia
 
 | Tiro | **Tipo**           |
 |:----:|:------------------:|
@@ -306,7 +306,7 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 | 11   | Spada, a due mani  |
 | 12   | Martello da guerra |
 
-#### Tabella 57: Armi Magiche a Distanza
+#### Tabella 57: Armi magiche a distanza
 
 | Tiro  | **Tipo**            |
 |:-----:|:-------------------:|
@@ -324,7 +324,7 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 | 5    | Illumina, raggio 15'  |
 | 6    | Illumina, raggio 30'  |
 
-#### Tabella 59: Armi Magiche Insolite
+#### Tabella 59: Armi magiche insolite
 
 | Tiro | **Tipo**                                         |
 |:----:|:------------------------------------------------:|
@@ -339,19 +339,19 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 | 9    | Arma Danzante                                    |
 | 10   | Arma Intelligente                                |
 
-### Descrizioni delle Armi Insolite
+### Descrizioni delle armi insolite
 
 **Arma contundente che distrugge i non morti**: Le armi contundenti sono la mazza, la fionda, il bastone e il martello da guerra. I non-morti minori (meno di 4 DV) non hanno un tiro salvezza; quelli più potenti sì.
 
 **Arma Congelante**: 1d6 danni da freddo addizionali: lancia 1d4-1 per il bonus "per colpire".
 
-**Arma Danzante**: Combatte in aria dopo 3 round, come un'arma +1d3.
+**Arma Danzante**: Combatte in aria dopo 3 round, come un’arma +1d3.
 
 **Arma Fiammeggiante**: 1d6 danni da fuoco aggiuntivi: tirate 1d4-1 per il bonus "per colpire".
 
-**Arma Intelligente**: Tirate 1d3 per il bonus "per colpire". C'è il 10% di possibilità che un'arma del genere abbia la capacità di lanciare un incantesimo una volta al giorno. Tali spade generalmente possono comunicare con i loro portatori, e spesso (25% di probabilità) possono parlare in modo udibile.
+**Arma Intelligente**: Tirate 1d3 per il bonus "per colpire". C’è il 10% di possibilità che un’arma del genere abbia la capacità di lanciare un incantesimo una volta al giorno. Tali spade generalmente possono comunicare con i loro portatori, e spesso (25% di probabilità) possono parlare in modo udibile.
 
-**Arma lanciata ritorna alla mano**: Queste armi sono l'ascia, la lancia e il martello da guerra.
+**Arma lanciata ritorna alla mano**: Queste armi sono l’ascia, la lancia e il martello da guerra.
 
 **Bonus contro particolari tipi di nemici**: Esempi: draghi, giganti, orchi, licantropi, non-morti, ecc.
 
@@ -368,9 +368,9 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 
 **Armatura che deflette le frecce**: +2 contro il fuoco dei proiettili.
 
-**Armatura Demoniaca**: Posseduta da uno spirito o da un demone, con effetti che saranno determinati dall'Arbitro.
+**Armatura Demoniaca**: Posseduta da uno spirito o da un demone, con effetti che saranno determinati dall’Arbitro.
 
-**Armatura Eterea**: Corazza di piastre +3 che permette anche a chi la indossa di diventare insostanziale e incorporeo per 50 volte, dopo di che ritorna a essere una normale corazza di piastre +3. In forma eterea, chi la indossa non può essere colpito e non può attaccare (a meno che anche l'avversario non sia etereo).
+**Armatura Eterea**: Corazza di piastre +3 che permette anche a chi la indossa di diventare insostanziale e incorporeo per 50 volte, dopo di che ritorna a essere una normale corazza di piastre +3. In forma eterea, chi la indossa non può essere colpito e non può attaccare (a meno che anche l’avversario non sia etereo).
 
 **Armatura Fiammeggiante**: +1 armatura che è circondata da fiamme. Queste fiamme infliggono 1d6 danni agli attaccanti in mischia.
 
@@ -378,7 +378,7 @@ Tirate 1d8 e aggiungi +0, +6 o +12, a seconda che il tesoro sia minore, medio o 
 
 Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio o maggiore.
 
-#### Tabella 61: Oggetti Vari
+#### Tabella 61: Oggetti vari
 
 | Tiro  | **Tipo**                      |
 |:-----:|:-----------------------------:|
@@ -401,7 +401,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 ## Bacchette
 
-#### Tabella 62: Bacchette Minori
+#### Tabella 62: Bacchette minori
 
 | Tiro | **Tipo**                                      |
 |:----:|:---------------------------------------------:|
@@ -409,44 +409,44 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 3-4  | Incantesimo di livello 2, contiene 5 cariche  |
 | 5-6  | Incantesimo di livello 3, contiene 2 cariche  |
 
-#### Tabella 63: Bacchette Maggiori
+#### Tabella 63: Bacchette maggiori
 
 | Tiro | **Tipo\***                                            |
 |:----:|:-----------------------------------------------------:|
 | 1    | Incantesimo di livello 3, contiene 10 cariche         |
 | 2    | Incantesimo di livello 4, contiene 10 cariche         |
-| 3    | Bacchetta d'individuazione (nemici)                   |
-| 4    | Bacchetta d'individuazione (metallo)                  |
-| 5    | Bacchetta d'individuazione (magia)                    |
-| 6    | Bacchetta d'individuazione (trappole e porte segrete) |
+| 3    | Bacchetta d’individuazione (nemici)                   |
+| 4    | Bacchetta d’individuazione (metallo)                  |
+| 5    | Bacchetta d’individuazione (magia)                    |
+| 6    | Bacchetta d’individuazione (trappole e porte segrete) |
 | 7    | Bacchetta del Polimorfismo                            |
 | 8    | Bacchetta della Paura                                 |
 | 9    | Bacchetta del Freddo                                  |
 | 10   | Bacchetta della Paralisi                              |
 
-\* Le bacchette diventano inutilizzabili con 0 cariche. Una bacchetta può essere ricaricata lanciando un incantesimo in essa. C'è un 5% di possibilità per ogni ricarica che la bacchetta venga distrutta.
+\* Le bacchette diventano inutilizzabili con 0 cariche. Una bacchetta può essere ricaricata lanciando un incantesimo in essa. C’è un 5% di possibilità per ogni ricarica che la bacchetta venga distrutta.
 
-### Descrizioni delle Bacchette Maggiori
+### Descrizioni delle bacchette maggiori
 
-**Bacchetta d'individuazione (magia)**: Funziona come un incantesimo Individuare la Magia con una portata di 6 metri. L'utilizzatore della bacchetta ottiene una vaga percezione del tipo di magia che viene individuata. Sempre attiva quando viene tenuta in mano, non usa cariche.
+**Bacchetta d’individuazione (magia)**: Funziona come un incantesimo Individuare la Magia con una portata di 6 metri. L’utilizzatore della bacchetta ottiene una vaga percezione del tipo di magia che viene individuata. Sempre attiva quando viene tenuta in mano, non usa cariche.
 
-**Bacchetta d'individuazione (metallo)**: Rileva grandi quantità di metallo, con un raggio d'azione di 20'. L'utilizzatore della bacchetta ottiene anche una vaga percezione del tipo di metallo. Sempre attiva quando viene tenuta in mano, non usa cariche.
+**Bacchetta d’individuazione (metallo)**: Rileva grandi quantità di metallo, con un raggio d’azione di 20'. L’utilizzatore della bacchetta ottiene anche una vaga percezione del tipo di metallo. Sempre attiva quando viene tenuta in mano, non usa cariche.
 
-**Bacchetta d'individuazione (nemici)**: Rileva i nemici in un raggio di 60', a condizione che i nemici abbiano effettivamente pensieri ostili. Sempre attiva quando viene tenuta in mano, non usa cariche.
+**Bacchetta d’individuazione (nemici)**: Rileva i nemici in un raggio di 60', a condizione che i nemici abbiano effettivamente pensieri ostili. Sempre attiva quando viene tenuta in mano, non usa cariche.
 
-**Bacchetta d'individuazione (trappole e porte segrete)**: Rileva trappole e porte segrete con un raggio d'azione di 6 metri. Sempre attiva se tenuta in mano, non usa cariche.
+**Bacchetta d’individuazione (trappole e porte segrete)**: Rileva trappole e porte segrete con un raggio d’azione di 6 metri. Sempre attiva se tenuta in mano, non usa cariche.
 
 **Bacchetta del Freddo**: Lancia un cono di freddo di 60' a una base di 30' di lato. Le creature nel cono subiscono 6d6 danni (tiro salvezza per metà danno). Contiene 25 cariche e non può essere ricaricata).
 
 **Bacchetta della Paralisi**: Lancia un cono di paralisi di 60' a una base di 30' di diametro. Le creature nel cono sono paralizzate per 3d6 turni. Contiene 25 cariche e non può essere ricaricata).
 
-**Bacchetta della Paura**: Provoca la fuga delle creature in un percorso a forma di cono (tiro salvezza). C'è una probabilità del 60% che facciano cadere ciò che hanno in mano. Il cono si estende per 60' fino a una base di 30'. Contiene 25 cariche e non può essere ricaricato).
+**Bacchetta della Paura**: Provoca la fuga delle creature in un percorso a forma di cono (tiro salvezza). C’è una probabilità del 60% che facciano cadere ciò che hanno in mano. Il cono si estende per 60' fino a una base di 30'. Contiene 25 cariche e non può essere ricaricato).
 
 **Bacchetta del Polimorfismo**: Lancia Polimorfismo (se stesso) o Polimorfismo (altri), porta 10 cariche.
 
-## Anelli Minori
+## Anelli minori
 
-#### Tabella 64: Anelli Minori
+#### Tabella 64: Anelli minori
 
 | Tiro | **Tipo**                |
 |:----:|:-----------------------:|
@@ -457,7 +457,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 5    | Protezione, +1          |
 | 6    | Protezione, +2          |
 
-### Descrizioni degli Anelli Minori
+### Descrizioni degli anelli minori
 
 **Controllo dei mammiferi**: Chi lo indossa controlla 1d6 mammiferi a una distanza massima di 60'. Il controllo non si estende agli umani o agli animali giganti.
 
@@ -465,13 +465,13 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Protezione**: Conferisce un bonus alla classe armatura e ai tiri salvezza.
 
-**Resistenza al fuoco**: +5 ai tiri salvezza contro il fuoco magico e garantisce l'immunità al fuoco normale.
+**Resistenza al fuoco**: +5 ai tiri salvezza contro il fuoco magico e garantisce l’immunità al fuoco normale.
 
 **Resistenza al veleno**: +5 ai tiri salvezza contro il veleno.
 
 ## Anelli maggiori
 
-#### Tabella 65: Anelli Maggiori
+#### Tabella 65: Anelli maggiori
 
 | Tiro | **Tipo**                         |
 |:----:|:--------------------------------:|
@@ -486,19 +486,19 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 9    | Memorizza Incantesimi (Mago)     |
 | 10   | Memorizza Incantesimi (Chierico) |
 
-### Descrizioni degli Anelli Maggiori
+### Descrizioni degli anelli maggiori
 
-**Controllo umano**: Permette a chi lo indossa di lanciare Ammaliare le Persone una volta al giorno e mantenere l'incanto su un massimo di 3 individui alla volta.
+**Controllo umano**: Permette a chi lo indossa di lanciare Ammaliare le Persone una volta al giorno e mantenere l’incanto su un massimo di 3 individui alla volta.
 
 **Evocazione degli Djinn**: Chi indossa questo anello può evocare un djinni.
 
-**Rigenerazione**: Chi lo indossa rigenera 1 PF/round e quindi non può morire a meno che l'anello non venga rimosso o il corpo bruciato.
+**Rigenerazione**: Chi lo indossa rigenera 1 PF/round e quindi non può morire a meno che l’anello non venga rimosso o il corpo bruciato.
 
-**Memorizza Incantesimi (Mago)**: L'anello contiene 1d6 incantesimi per Maghi. Tirate 1d6 per ogni incantesimo per determinarne il livello. Chi lo indossa (se è un Mago) può lanciare questi incantesimi come se fossero i propri incantesimi memorizzati e preparati. Una volta che l'incantesimo è stato lanciato, non può essere lanciato una seconda volta finché l'incantatore non riposa per 8 ore.
+**Memorizza Incantesimi (Mago)**: L’anello contiene 1d6 incantesimi per Maghi. Tirate 1d6 per ogni incantesimo per determinarne il livello. Chi lo indossa (se è un Mago) può lanciare questi incantesimi come se fossero i propri incantesimi memorizzati e preparati. Una volta che l’incantesimo è stato lanciato, non può essere lanciato una seconda volta finché l’incantatore non riposa per 8 ore.
 
-**Memorizza Incantesimi (Chierico)**: L'anello contiene 1d6 incantesimi per Chierici. Tirate 1d6 per ogni incantesimo per determinarne il livello (rilancia un 6). Chi lo indossa (se è un Chierico) può lanciare questi incantesimi come se fossero i propri incantesimi memorizzati e preparati. Una volta che l'incantesimo è stato lanciato, non può essere lanciato una seconda volta finché l'incantatore non riposa per 8 ore.
+**Memorizza Incantesimi (Chierico)**: L’anello contiene 1d6 incantesimi per Chierici. Tirate 1d6 per ogni incantesimo per determinarne il livello (rilancia un 6). Chi lo indossa (se è un Chierico) può lanciare questi incantesimi come se fossero i propri incantesimi memorizzati e preparati. Una volta che l’incantesimo è stato lanciato, non può essere lanciato una seconda volta finché l’incantatore non riposa per 8 ore.
 
-**Rifletti Incantesimi**: Qualsiasi incantesimo (che non provenga da una bacchetta, ecc.) rivolto direttamente a chi indossa questo anello viene parzialmente riflesso all'incantatore. Tirate un d100 per determinare quanta parte del potere dell'incantesimo rimbalza indietro; la determinazione esatta di ciò che accade spetta all'Arbitro.
+**Rifletti Incantesimi**: Qualsiasi incantesimo (che non provenga da una bacchetta, ecc.) rivolto direttamente a chi indossa questo anello viene parzialmente riflesso all’incantatore. Tirate un d100 per determinare quanta parte del potere dell’incantesimo rimbalza indietro; la determinazione esatta di ciò che accade spetta all’Arbitro.
 
 **Stelle cadenti**: Una volta al giorno, questo anello può evocare 1d6 meteore infuocate dalle profondità dello spazio. Ogni meteora può colpire un nemico separato e infligge 3d6 danni. Se usate al chiuso o sottoterra, le meteore colpiranno qualsiasi cosa si trovi direttamente sopra il bersaglio.
 
@@ -525,11 +525,11 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 9    | Assorbimento        |
 | 10   | Potenza del Signore |
 
-### Descrizioni dei Bastoni
+### Descrizioni dei bastoni
 
-**Assorbimento**: Assorbe gli incantesimi lanciati direttamente a chi lo impugna e permette a chi lo impugna di lanciare un incantesimo dalla propria memoria usando quel potere (e quindi non perdendo l'incantesimo dalla memoria). Una volta che il bastone ha assorbito 50 livelli di incantesimi (che il potere sia stato rilanciato o meno), non assorbe più gli incantesimi.
+**Assorbimento**: Assorbe gli incantesimi lanciati direttamente a chi lo impugna e permette a chi lo impugna di lanciare un incantesimo dalla propria memoria usando quel potere (e quindi non perdendo l’incantesimo dalla memoria). Una volta che il bastone ha assorbito 50 livelli di incantesimi (che il potere sia stato rilanciato o meno), non assorbe più gli incantesimi.
 
-**Ammaliatore**: Lancia Ammaliare le Persone in un raggio di 20' da chi lo impugna (usa una carica). La durata dell'incanto è di 1 ora.
+**Ammaliatore**: Lancia Ammaliare le Persone in un raggio di 20' da chi lo impugna (usa una carica). La durata dell’incanto è di 1 ora.
 
 **Avvizzire**: Aggiunge dieci anni di invecchiamento fisico con un successo.
 
@@ -549,9 +549,9 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Cariche del bastone** - La maggior parte dei bastoni porta 200 cariche
 
-## Oggetti Magici Vari Minori
+## Oggetti magici vari minori
 
-#### Tabella 67: Oggetti Magici Vari (Minore)
+#### Tabella 67: Oggetti magici vari (Minore)
 
 | Tiro | **Oggetto**                                                      |
 | ---- |:----------------------------------------------------------------:|
@@ -560,25 +560,25 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 3    | Stivali degli Elfi                                               |
 | 4    | Stivali della Velocità o del Balzo (50%)                         |
 | 5    | Bracciali della Difesa, CA 6 \[13\]                              |
-| 6    | Campana dell'Apertura                                            |
+| 6    | Campana dell’Apertura                                            |
 | 7    | Mantello degli Elfi                                              |
 | 8    | Mantello della Protezione, +1                                    |
 | 9    | Oggetto Maledetto                                                |
-| 10   | Ampolla dell'Acqua Infinita                                      |
+| 10   | Ampolla dell’Acqua Infinita                                      |
 | 11   | Polvere di Apparizione o Scomparsa (50%)                         |
 | 12   | Polvere di Starnuti e Soffocamento                               |
-| 13   | Guanti del Nuoto e dell'Arrampicata                              |
+| 13   | Guanti del Nuoto e dell’Arrampicata                              |
 | 14   | Ferri di Cavallo della Velocità                                  |
 | 15   | Pietra della Fortuna (+1 ai tiri salvezza e ai tiri per colpire) |
 | 16   | Manuale di Esercizio Benefico                                    |
 | 17   | Tubi delle Fogne                                                 |
-| 18   | Corda dell'Arrampicata                                           |
-| 19   | Corda dell'Impigliamento                                         |
+| 18   | Corda dell’Arrampicata                                           |
+| 19   | Corda dell’Impigliamento                                         |
 | 20   | Vanga da Scavo                                                   |
 
-## Oggetti Magici Vari Medi
+## Oggetti magici vari medi
 
-#### Tabella 68: Oggetti Magici Vari (Medio)
+#### Tabella 68: Oggetti magici vari (Medio)
 
 | Tiro | **Oggetto**                                          |
 |:----:|:----------------------------------------------------:|
@@ -589,13 +589,13 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 5    | Mantello di Dislocazione                             |
 | 6    | Mantello di Protezione, +2 o +3                      |
 | 7    | Mazzo delle Molte Cose                               |
-| 8    | Figurina del Cane d'Onice                            |
+| 8    | Figurina del Cane d’Onice                            |
 | 9    | Guanti del Potere Orchesco                           |
 | 10   | Elmo di Lettura del Magico e delle Lingue            |
 | 11   | Buco, portatile                                      |
-| 12   | Corno di Valhalla, bronzo                            |
+| 12   | Corno di Valhalla, bronzo                           |
 | 13   | Corno del Valhalla, argento                          |
-| 14   | Brocca dell'Alchimia                                 |
+| 14   | Brocca dell’Alchimia                                 |
 | 15   | Manuale della Rapidità                               |
 | 16   | Medaglione del Rilevamento dei Pensieri (ESP)        |
 | 17   | Specchio di Scrittura Mentale                        |
@@ -603,9 +603,9 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 19   | Veste degli Occhi                                    |
 | 20   | Veste della Magia                                    |
 
-## Oggetti Magici Vari Maggiori
+## Oggetti magici vari maggiori
 
-#### Tabella 69: Oggetti Magici Vari (Maggiore)
+#### Tabella 69: Oggetti magici vari (Maggiore)
 
 | Tiro | **Oggetto**                                                           |
 |:----:|:---------------------------------------------------------------------:|
@@ -613,7 +613,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 2    | Bicchiere delle Pozioni                                               |
 | 3    | Incensiere, Ciotola, Braciere o Pietra del Controllo degli Elementali |
 | 4    | Sfera di Cristallo                                                    |
-| 5    | Bottiglia dell'Efreeti                                                |
+| 5    | Bottiglia dell’Efreeti                                                |
 | 6    | Figurina dei Leoni Dorati                                             |
 | 7    | Guanti della Destrezza                                                |
 | 8    | Gemma del Vedere                                                      |
@@ -623,16 +623,16 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 | 12   | Corno di Abbattimento                                                 |
 | 13   | Corno di Valhalla, di ferro                                           |
 | 14   | Lenti di Incanto                                                      |
-| 15   | Libram, magico (guadagno di livello)                                  |
+| 15   | Libram, magico (guadagno di livello)                                   |
 | 16   | Manuale dei Golem                                                     |
-| 17   | Manuale dell'Intelligenza                                             |
+| 17   | Manuale dell’Intelligenza                                             |
 | 18   | Manuale della Saggezza                                                |
 | 19   | Collana di Palle di Fuoco                                             |
 | 20   | Simbolo-Scarabeo della Follia                                         |
 
 ### Descrizioni di vari oggetti magici
 
-**Ampolla dell'Acqua Infinita**: Questa brocca versa un gallone di acqua al minuto quando non viene fermata. Utilizzabile da: tutte le classi.
+**Ampolla dell’Acqua Infinita**: Questa brocca versa un gallone di acqua al minuto quando non viene fermata. Utilizzabile da: tutte le classi.
 
 **Amuleto Contro la Scrittura**: Protegge chi lo indossa da tutte le attività di lettura, come Leggere il Pensiero o essere visti attraverso una sfera di cristallo. Utilizzabile da: tutte le classi. 
 
@@ -640,27 +640,27 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Bicchiere delle Pozioni**: Questa piccola brocca si riempie con la pozione richiesta, tra le 1d4+1 pozioni che è in grado di produrre. La brocca può essere usata tante volte alla settimana quante sono le pozioni che può creare. Utilizzabile da: Tutte le Classi.
 
-**Borsa di Raccolta**: L'interno di questa borsa è più grande dell'esterno. Le dimensioni interne sono circa 10' × 5' × 3', ma la borsa può trasportare fino a 1.000 libbre di peso. Se non è vuota, la borsa pesa 50 libbre, non importa quanto peso contenga effettivamente. Utilizzabile da: tutte le classi.
+**Borsa di Raccolta**: L’interno di questa borsa è più grande dell’esterno. Le dimensioni interne sono circa 10' × 5' × 3', ma la borsa può trasportare fino a 1.000 libbre di peso. Se non è vuota, la borsa pesa 50 libbre, non importa quanto peso contenga effettivamente. Utilizzabile da: tutte le classi.
 
-**Bottiglia dell'Efreeti**: L'Efreeti della bottiglia servirà il suo proprietario per un anno e un giorno, a meno che non venga accidentalmente liberato dalla servitù. Utilizzabile da: tutte le classi.
+**Bottiglia dell’Efreeti**: L’Efreeti della bottiglia servirà il suo proprietario per un anno e un giorno, a meno che non venga accidentalmente liberato dalla servitù. Utilizzabile da: tutte le classi.
 
-**Bracciali della Difesa, CA 4 \[15\] o CA 2 \[17\] (50% di possibilità)**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualunque sia la parte dovuta all'armatura vera e propria) al livello indicato - non c'è effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
+**Bracciali della Difesa, CA 4 \[15\] o CA 2 \[17\] (50% di possibilità)**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualunque sia la parte dovuta all’armatura vera e propria) al livello indicato - non c’è effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
 
-**Bracciali della Difesa, CA 6 \[13\]**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualsiasi parte di essa sia dovuta all'armatura vera e propria) fino al livello indicato - non c'è alcun effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
+**Bracciali della Difesa, CA 6 \[13\]**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualsiasi parte di essa sia dovuta all’armatura vera e propria) fino al livello indicato - non c’è alcun effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
 
-**Brocca dell'Alchimia**: Questa brocca produce qualsiasi liquido desiderato, in una grande quantità di uso comune (per esempio, 10 galloni di acqua, ma solo cinque galloni di vino). Può essere usata non più di 7 volte al giorno, e produrrà solo il liquido richiesto per primo in quel giorno. Non produce liquidi magici. Utilizzabile da: tutte le classi.
+**Brocca dell’Alchimia**: Questa brocca produce qualsiasi liquido desiderato, in una grande quantità di uso comune (per esempio, 10 galloni di acqua, ma solo cinque galloni di vino). Può essere usata non più di 7 volte al giorno, e produrrà solo il liquido richiesto per primo in quel giorno. Non produce liquidi magici. Utilizzabile da: tutte le classi.
 
-**Buco, portatile**: Un pezzo di stoffa scura di circa un metro e mezzo di diametro. È in realtà la bocca di un buco interdimensionale profondo 10' - gli oggetti e le persone possono cadere attraverso di esso o arrampicarsi in esso una volta che è posto sul terreno. Il pezzo di stoffa può essere tirato dall'interno per chiudere completamente il buco, anche se non c'è nessuna fonte di aria fresca all'interno, e rimanere all'interno asfissierà chi ci cade in poco tempo. Il pezzo di stoffa può essere preso e portato via quando si vuole, da cui il nome "portatile". Utilizzabile da: tutte le classi.
+**Buco, portatile**: Un pezzo di stoffa scura di circa un metro e mezzo di diametro. È in realtà la bocca di un buco interdimensionale profondo 10' - gli oggetti e le persone possono cadere attraverso di esso o arrampicarsi in esso una volta che è posto sul terreno. Il pezzo di stoffa può essere tirato dall’interno per chiudere completamente il buco, anche se non c’è nessuna fonte di aria fresca all’interno, e rimanere all’interno asfissierà chi ci cade in poco tempo. Il pezzo di stoffa può essere preso e portato via quando si vuole, da cui il nome "portatile". Utilizzabile da: tutte le classi.
 
-**Campana dell'Apertura**: Suonando questa piccola campana si apre qualsiasi porta, anche se la porta è sbarrata o bloccata da un mago. Utilizzabile da: tutte le classi.
+**Campana dell’Apertura**: Suonando questa piccola campana si apre qualsiasi porta, anche se la porta è sbarrata o bloccata da un mago. Utilizzabile da: tutte le classi.
 
 **Cintura della Forza Gigante**: Questa ampia cintura garantisce a chi la indossa la forza di un gigante delle colline (+8 danni alla forza, non cumulabili con eventuali bonus di forza esistenti). Non aumenta la probabilità di colpire. Utilizzabile da: tutte le classi. 
 
-**Collana di Palle di Fuoco**: Questa collana è appesa con 3d4 piccole palline. Quando viene lanciata, le palline esplodono in 6d6 palle di fuoco (secondo l'incantesimo). Utilizzabile da: tutte le classi. 
+**Collana di Palle di Fuoco**: Questa collana è appesa con 3d4 piccole palline. Quando viene lanciata, le palline esplodono in 6d6 palle di fuoco (secondo l’incantesimo). Utilizzabile da: tutte le classi. 
 
-**Corda dell'Arrampicata**: Una corda lunga 50' che salta magicamente verso l'alto e può legarsi e slegarsi a comando. Utilizzabile da: tutte le classi.
+**Corda dell’Arrampicata**: Una corda lunga 50' che salta magicamente verso l’alto e può legarsi e slegarsi a comando. Utilizzabile da: tutte le classi.
 
-**Corda dell'Impigliamento**: Questa corda, a comando, si attorciglia intorno a 2d4+1 nemici di taglia umana. La corda non può essere colpita se non con un tiro naturale di 20 (è magica), e può sostenere 20 punti ferita di danno prima di sfilacciarsi e diventare inutile. Utilizzabile da: tutte le classi.
+**Corda dell’Impigliamento**: Questa corda, a comando, si attorciglia intorno a 2d4+1 nemici di taglia umana. La corda non può essere colpita se non con un tiro naturale di 20 (è magica), e può sostenere 20 punti ferita di danno prima di sfilacciarsi e diventare inutile. Utilizzabile da: tutte le classi.
 
 **Corno di Abbattimento**: Questo corno, quando viene soffiato, ha lo stesso effetto sulle strutture di una catapulta, e causa 2d6 punti di danno alle creature, assordandole anche per 10 minuti. Il cono di suono è lungo 100', e si allarga a una base di 20' (la "punta" del cono, alla bocca del corno, è larga 10'). Utilizzabile da: tutte le classi.
 
@@ -670,15 +670,15 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Corno del Valhalla, Ferro**: Evoca 2d4 guerrieri berserk (4 DV) per assistere colui che ha caricato il corno. Utilizzabile da: Combattenti.
 
-**Elmo della Brillanza Ardente**: Questo elmo prodigiosamente potente garantisce molti benefici a chi lo indossa. Guadagna un +10 ai tiri salvezza contro i danni da fuoco e può creare lui stesso un muro di fuoco. I combattenti che indossano l'elmo possono comandare un'arma a mano infuocata (+1d6 danni). I maghi che indossano l'elmo possono aggiungere +1 a ogni dado di danno inflitto da un incantesimo Palla di fuoco. I chierici che indossano l'elmo possono incendiare a volontà gli oggetti nel raggio di 30' e possono lanciare due incantesimi di Luce o Luce Continua per ogni incantesimo effettivamente preparato. È probabile che chi indossa questo elmo venga attaccato da qualsiasi creatura dell'elemento aria, ma i tipi dell'elemento fuoco (come gli Efreet o le Salamandre) saranno favorevolmente disposti verso chi lo indossa. Utilizzabile da: tutte le classi.
+**Elmo della Brillanza Ardente**: Questo elmo prodigiosamente potente garantisce molti benefici a chi lo indossa. Guadagna un +10 ai tiri salvezza contro i danni da fuoco e può creare lui stesso un muro di fuoco. I combattenti che indossano l’elmo possono comandare un’arma a mano infuocata (+1d6 danni). I maghi che indossano l’elmo possono aggiungere +1 a ogni dado di danno inflitto da un incantesimo Palla di fuoco. I chierici che indossano l’elmo possono incendiare a volontà gli oggetti nel raggio di 30' e possono lanciare due incantesimi di Luce o Luce Continua per ogni incantesimo effettivamente preparato. È probabile che chi indossa questo elmo venga attaccato da qualsiasi creatura dell’elemento aria, ma i tipi dell’elemento fuoco (come gli Efreet o le Salamandre) saranno favorevolmente disposti verso chi lo indossa. Utilizzabile da: tutte le classi.
 
 **Elmo di Lettura del Magico e delle Lingue**: Chi lo indossa può leggere tutte le lingue, comprese le scritture magiche. Utilizzabile da: tutte le classi.
 
-**Elmo di Teletrasporto**: Quando chi lo indossa lancia un incantesimo di Teletrasporto su se stesso, mentre indossa l'elmo, può teletrasportarsi senza errori ovunque desideri. L'elmo non permette il lancio di un incantesimo di teletrasporto su nessun altro oltre a chi lo indossa. Utilizzabile da: maghi.
+**Elmo di Teletrasporto**: Quando chi lo indossa lancia un incantesimo di Teletrasporto su se stesso, mentre indossa l’elmo, può teletrasportarsi senza errori ovunque desideri. L’elmo non permette il lancio di un incantesimo di teletrasporto su nessun altro oltre a chi lo indossa. Utilizzabile da: maghi.
 
 **Ferri di Cavallo della Velocità**: Raddoppia la velocità di movimento di un cavallo. Utilizzabile da: Cavalli.
 
-**Figurina del Cane d'Onice:** Questa figura di pietra si trasforma in un segugio di pietra vivente quando viene pronunciata la sua parola di comando. Cercherà qualsiasi cosa il padrone gli dica di trovare, senza fermarsi finché non ci riesce o viene ucciso. Ha una probabilità del 75% di rilevare oggetti invisibili o nascosti (e naturalmente il suo olfatto rileva creature invisibili e nascoste con successo quasi perfetto). Ai fini della difesa e dell'attacco, il cane di pietra viene trattato come un lupo. Può essere usato dodici volte prima che la statuetta diventi non magica. Utilizzabile da: tutte le classi.
+**Figurina del Cane d’Onice:** Questa figura di pietra si trasforma in un segugio di pietra vivente quando viene pronunciata la sua parola di comando. Cercherà qualsiasi cosa il padrone gli dica di trovare, senza fermarsi finché non ci riesce o viene ucciso. Ha una probabilità del 75% di rilevare oggetti invisibili o nascosti (e naturalmente il suo olfatto rileva creature invisibili e nascoste con successo quasi perfetto). Ai fini della difesa e dell’attacco, il cane di pietra viene trattato come un lupo. Può essere usato dodici volte prima che la statuetta diventi non magica. Utilizzabile da: tutte le classi.
 
 **Figurina dei Leoni Dorati**: Una piccola statuetta di pietra che si trasforma in un leone quando viene pronunciata la parola di comando, combattendo agli ordini del proprietario. Se viene uccisa, torna a essere una statuetta, ma può essere usata di nuovo. La statuetta può essere usata una volta alla settimana e non di più. Utilizzabile da: tutte le classi.
 
@@ -692,7 +692,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Guanti del Potere Orchesco**: Questi guanti elevano la forza di chi li indossa a quella di un orco. La probabilità di colpire non è aumentata rispetto al normale, ma i bonus ai danni derivanti dalla forza sono aumentati a +4 (non cumulabili con il bonus alla forza esistente di chi li indossa, se presente). Utilizzabile da: tutti tranne gli utilizzatori di magia.
 
-**Incensiere, Ciotola, Braciere o Pietra del Controllo degli Elementali**: Gli incensieri controllano gli elementali dell'aria, le ciotole (se riempite) controllano gli elementali dell'acqua, i bracieri controllano gli elementali del fuoco e le pietre controllano gli elementali della terra. Questi oggetti possono essere utilizzati per evocare un elementale di 12 DV del tipo appropriato. Generalmente, ci vogliono 10 minuti per preparare l'oggetto per l'uso. Utilizzabile da: maghi.
+**Incensiere, Ciotola, Braciere o Pietra del Controllo degli Elementali**: Gli incensieri controllano gli elementali dell’aria, le ciotole (se riempite) controllano gli elementali dell’acqua, i bracieri controllano gli elementali del fuoco e le pietre controllano gli elementali della terra. Questi oggetti possono essere utilizzati per evocare un elementale di 12 DV del tipo appropriato. Generalmente, ci vogliono 10 minuti per preparare l’oggetto per l’uso. Utilizzabile da: maghi.
 
 **Lenti di Incanto**: Queste lenti, se poste sugli occhi, danno a chi le indossa la capacità di incantare chi lo guarda negli occhi (come per un incantesimo Ammaliare Persone). Il tiro salvezza contro il potere delle lenti viene effettuato a -2. Utilizzabile da: tutte le classi.
 
@@ -710,7 +710,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Manuale dei Golem**: Questo libro contiene le istruzioni e le formule di base per creare un singolo tipo di golem. Il processo è costoso, e il creatore deve aver raggiunto un certo livello di competenza magica per poter utilizzare il libro, ma questi sono inestimabili depositari di una tradizione dimenticata. Tali libri sono spesso protetti, dal proprietario originale, dal tocco di chiunque non appartenga alla classe degli utilizzatori di magia, incantati per infliggere danni o addirittura la perdita di un livello. Utilizzabile da: solo maghi.
 
-**Manuale dell'Intelligenza**: La lettura di questo tomo aumenta l'Intelligenza del lettore di 1 punto (fino a un massimo di 18). Utilizzabile da: tutte le classi.
+**Manuale dell’Intelligenza**: La lettura di questo tomo aumenta l’Intelligenza del lettore di 1 punto (fino a un massimo di 18). Utilizzabile da: tutte le classi.
 
 **Manuale della Rapidità**: La lettura di questo tomo aumenta la Destrezza del lettore di 1 punto (fino a un massimo di 18). Utilizzabile da: tutte le classi.
 
@@ -730,9 +730,9 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 - **Fiori** (♣)
   
-  - *Asso*: L'allineamento del personaggio viene cambiato. Se il gioco non usa allineamento, il personaggio riceve una Missione pericolosa (secondo l'incantesimo).
+  - *Asso*: L’allineamento del personaggio viene cambiato. Se il gioco non usa allineamento, il personaggio riceve una Missione pericolosa (secondo l’incantesimo).
   
-  - *Re*: L'oggetto magico più potente del personaggio viene risucchiato nel vuoto e scompare.
+  - *Re*: L’oggetto magico più potente del personaggio viene risucchiato nel vuoto e scompare.
   
   - *Regina*: Il personaggio viene istantaneamente trasformato in pietra, con uno sguardo di grande sorpresa sul suo volto.
   
@@ -742,9 +742,9 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
   
   - *Asso*: Perdete un livello di esperienza
   
-  - *Re*: Un guerriero con 9 DV, un'arma +4, uno scudo +4 e un'armatura +4 appare e attacca. Quando viene ucciso, il suo corpo e tutti i suoi averi scompaiono di nuovo.
+  - *Re*: Un guerriero con 9 DV, un’arma +4, uno scudo +4 e un’armatura +4 appare e attacca. Quando viene ucciso, il suo corpo e tutti i suoi averi scompaiono di nuovo.
   
-  - *Regina*: Il personaggio muore all'istante.
+  - *Regina*: Il personaggio muore all’istante.
   
   - *Jack*: Un mostro casuale, con 1d4+6 DV, attacca gli avventurieri. Il mostro guadagna un turno di sorpresa, perché appare dal nulla.
 
@@ -766,39 +766,39 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Pietra della Fortuna**: Questa pietra garantisce +1 ai tiri salvezza e ai tiri per colpire. Utilizzabile da: tutte le classi.
 
-**Polvere di Apparizione o Sparizione (50%)**: La Polvere di Apparizione viene lanciata in un raggio di 10' intorno all'utente, e rende completamente visibile qualsiasi cosa invisibile, astrale, spostata, fuori fase o dimensionale. La polvere viene generalmente fornita in un sacchetto, con abbastanza per 20-30 usi. La Polvere della Scomparsa funziona al contrario: quando viene aspersa in un raggio di 10', tutto ciò che vi si trova diventa invisibile per 5d6 turni. I normali mezzi per rilevare l'invisibilità (come l'incantesimo Rileva Invisibilità) non sono abbastanza forti da funzionare contro il potente incantesimo della polvere. Utilizzabile da: tutte le classi.
+**Polvere di Apparizione o Sparizione (50%)**: La Polvere di Apparizione viene lanciata in un raggio di 10' intorno all’utente, e rende completamente visibile qualsiasi cosa invisibile, astrale, spostata, fuori fase o dimensionale. La polvere viene generalmente fornita in un sacchetto, con abbastanza per 20-30 usi. La Polvere della Scomparsa funziona al contrario: quando viene aspersa in un raggio di 10', tutto ciò che vi si trova diventa invisibile per 5d6 turni. I normali mezzi per rilevare l’invisibilità (come l’incantesimo Rileva Invisibilità) non sono abbastanza forti da funzionare contro il potente incantesimo della polvere. Utilizzabile da: tutte le classi.
 
-**Polvere di Starnuti e Soffocamento**: I sacchetti che contengono questa polvere ne contengono normalmente solo per una "dose". Quando viene aspersa in un raggio di 3 metri, la polvere fa sì che tutti coloro che si trovano nell'area debbano effettuare un tiro salvezza o morire. Se la natura della polvere viene identificata prima che venga sperimentata, può essere usata come un'arma da lancio devastante. Utilizzabile da: tutte le classi.
+**Polvere di Starnuti e Soffocamento**: I sacchetti che contengono questa polvere ne contengono normalmente solo per una "dose". Quando viene aspersa in un raggio di 3 metri, la polvere fa sì che tutti coloro che si trovano nell’area debbano effettuare un tiro salvezza o morire. Se la natura della polvere viene identificata prima che venga sperimentata, può essere usata come un’arma da lancio devastante. Utilizzabile da: tutte le classi.
 
-**Sfera di Cristallo**: Permette all'utilizzatore di vedere ciò che desidera vedere, a una distanza considerevole. Una sfera di cristallo non può essere usata più di tre volte al giorno, o l'utilizzatore diventerà pazzo. Alcuni incantesimi e altre precauzioni possono essere usati per evitare di essere visti attraverso una sfera di cristallo. Alcune sfere di cristallo comunicano suoni o anche pensieri dall'area che viene scremata, anche se questi sono rari. Utilizzabile da: maghi.
+**Sfera di Cristallo**: Permette all’utilizzatore di vedere ciò che desidera vedere, a una distanza considerevole. Una sfera di cristallo non può essere usata più di tre volte al giorno, o l’utilizzatore diventerà pazzo. Alcuni incantesimi e altre precauzioni possono essere usati per evitare di essere visti attraverso una sfera di cristallo. Alcune sfere di cristallo comunicano suoni o anche pensieri dall’area che viene scremata, anche se questi sono rari. Utilizzabile da: maghi.
 
-**Simbolo-Scarabeo della Follia**: Questo è una scultura di uno scarabeo, o forse i resti pietrificati di uno vero. Quando lo scarabeo viene mostrato, tutte le creature con 9 o meno dadi per colpire, entro un raggio di 30', cadono in una temporanea follia che dura 2 ore. Le creature con 10 o più dadi per colpire non ricevono comunque un tiro salvezza, ma hanno una possibilità su 4 di superare l'insidiosa influenza dello scarabeo. Lo scarabeo può essere usato 12 volte, dopodiché si sgretola in polvere. A discrezione dell'Arbitro, può essere ricaricato, ma con una probabilità del 5% per ogni carica che l'oggetto venga distrutto. Utilizzabile da: tutte le classi.
+**Simbolo-Scarabeo della Follia**: Questo è una scultura di uno scarabeo, o forse i resti pietrificati di uno vero. Quando lo scarabeo viene mostrato, tutte le creature con 9 o meno dadi per colpire, entro un raggio di 30', cadono in una temporanea follia che dura 2 ore. Le creature con 10 o più dadi per colpire non ricevono comunque un tiro salvezza, ma hanno una possibilità su 4 di superare l’insidiosa influenza dello scarabeo. Lo scarabeo può essere usato 12 volte, dopodiché si sgretola in polvere. A discrezione dell’Arbitro, può essere ricaricato, ma con una probabilità del 5% per ogni carica che l’oggetto venga distrutto. Utilizzabile da: tutte le classi.
 
-**Specchio di Scrittura Mentale**: Questo specchio a mano (potrebbe anche essere trovato come uno specchio più piccolo su una collana) permette all'utente di lanciare Chiaroudienza, Chiaroveggenza e Leggere il Pensiero (ESP), con la portata normale, ma per un tempo illimitato. Lo specchio risponderà anche a una domanda su ciò che ritrae (la risposta sarà probabilmente piuttosto criptica), ma è possibile solo una domanda a settimana. Utilizzabile da: tutte le classi.
+**Specchio di Scrittura Mentale**: Questo specchio a mano (potrebbe anche essere trovato come uno specchio più piccolo su una collana) permette all’utente di lanciare Chiaroudienza, Chiaroveggenza e Leggere il Pensiero (ESP), con la portata normale, ma per un tempo illimitato. Lo specchio risponderà anche a una domanda su ciò che ritrae (la risposta sarà probabilmente piuttosto criptica), ma è possibile solo una domanda a settimana. Utilizzabile da: tutte le classi.
 
 **Stivali degli Elfi**: Chi li indossa si muove in completo silenzio. Utilizzabile da: tutte le classi.
 
 **Stivali di Levitazione**: Questi stivali permettono a chi li indossa di levitare (come da incantesimo) con durata illimitata. Utilizzabile da: tutte le classi.
 
-**Stivali della Velocità o Stivali del Balzo (50%)**: Gli Stivali della Velocità raddoppiano la velocità di movimento di chi li indossa, ma richiedono un riposo completo per un periodo di tempo equivalente a quello in cui sono stati usati. Gli Stivali del balzo permettono a chi li indossa di fare salti prodigiosi di 10' in altezza e fino a 30' in orizzontale. Questi stivali raddoppiano anche la velocità di movimento, ma solo all'aperto. Non richiedono che chi li indossa si riposi dopo averli usati. Utilizzabili da: tutte le classi.
+**Stivali della Velocità o Stivali del Balzo (50%)**: Gli Stivali della Velocità raddoppiano la velocità di movimento di chi li indossa, ma richiedono un riposo completo per un periodo di tempo equivalente a quello in cui sono stati usati. Gli Stivali del balzo permettono a chi li indossa di fare salti prodigiosi di 10' in altezza e fino a 30' in orizzontale. Questi stivali raddoppiano anche la velocità di movimento, ma solo all’aperto. Non richiedono che chi li indossa si riposi dopo averli usati. Utilizzabili da: tutte le classi.
 
 **Tappeto Volante**: Il tappeto può trasportare fino a tre persone, e viaggia a una velocità di 18 quando ha più di un passeggero. Con un solo cavaliere, il tappeto si muove a una velocità di 30. Utilizzabile da: tutte le classi.
 
-**Tubi delle Fogne**: Questi tubi evocano 10d6 ratti giganti. Il pifferaio non ha bisogno di concentrarsi una volta che i ratti arrivano (che richiede 1d4 × 10 minuti), ma è saggio farlo. Quando i ratti arrivano, c'è un 5% di possibilità che non gli obbediscano, e se smette di concentrarsi sulla sua melodia c'è un 10% di possibilità che perda il controllo su di loro. Ogni turno successivo in cui non riesce a concentrarsi c'è un'altra possibilità di perdere il controllo, e la possibilità aumenta del 10% ogni volta che viene fatta (primo turno, 10%, secondo turno 20%, ecc.). Utilizzabile da: tutte le classi.
+**Tubi delle Fogne**: Questi tubi evocano 10d6 ratti giganti. Il pifferaio non ha bisogno di concentrarsi una volta che i ratti arrivano (che richiede 1d4 × 10 minuti), ma è saggio farlo. Quando i ratti arrivano, c’è un 5% di possibilità che non gli obbediscano, e se smette di concentrarsi sulla sua melodia c’è un 10% di possibilità che perda il controllo su di loro. Ogni turno successivo in cui non riesce a concentrarsi c’è un’altra possibilità di perdere il controllo, e la possibilità aumenta del 10% ogni volta che viene fatta (primo turno, 10%, secondo turno 20%, ecc.). Utilizzabile da: tutte le classi.
 
-**Vanga da Scavo**: Questa vanga dall'aspetto ordinario scava da sola quando viene comandata, spalando fuori 1 metro cubo (3 x 3 x 3) ogni dieci minuti. Utilizzabile da: guerrieri.
+**Vanga da Scavo**: Questa vanga dall’aspetto ordinario scava da sola quando viene comandata, spalando fuori 1 metro cubo (3 x 3 x 3) ogni dieci minuti. Utilizzabile da: guerrieri.
 
 **Veste della Magia**: Questa veste garantisce a chi la indossa la capacità di lanciare Ammaliare, Polimorfismo e Bloccare le Persone con il 95% di probabilità di successo. Le tuniche possono essere legate a specifici allineamenti. Utilizzabile da: solo maghi.
 
-**Veste di Mimetizzazione**: Queste vesti fanno apparire chi le indossa come una parte dell'ambiente circostante, compresa la capacità di apparire come un altro di un gruppo di creature vicine. Apparirà come un piccolo albero nei dintorni della foresta, una formazione di sabbia nel deserto, ecc. Le creature con 10+ dadi per colpire (o livelli di esperienza) hanno una probabilità del 10% per ogni livello (o DV) superiore al 9° di percepire chi lo indossa come una figura vestita piuttosto che una parte dell'ambiente circostante. Utilizzabile da: tutte le classi.
+**Veste di Mimetizzazione**: Queste vesti fanno apparire chi le indossa come una parte dell’ambiente circostante, compresa la capacità di apparire come un altro di un gruppo di creature vicine. Apparirà come un piccolo albero nei dintorni della foresta, una formazione di sabbia nel deserto, ecc. Le creature con 10+ dadi per colpire (o livelli di esperienza) hanno una probabilità del 10% per ogni livello (o DV) superiore al 9° di percepire chi lo indossa come una figura vestita piuttosto che una parte dell’ambiente circostante. Utilizzabile da: tutte le classi.
 
-**Veste degli Occhi**: Centinaia di occhi sono intessuti e ricamati nel tessuto di queste vesti magiche, garantendo a chi le indossa enormi poteri di percezione soprannaturale. In un raggio di 240', qualsiasi cosa su cui guardi viene vista per quello che è: vede le creature invisibili, percepisce le illusioni e la sua vista si estende anche al piano astrale. Non può subire imboscate o essere colto di sorpresa e può seguire le tracce di qualsiasi cosa sia passata nell'ultimo giorno. Utilizzabile da: solo maghi.
+**Veste degli Occhi**: Centinaia di occhi sono intessuti e ricamati nel tessuto di queste vesti magiche, garantendo a chi le indossa enormi poteri di percezione soprannaturale. In un raggio di 240', qualsiasi cosa su cui guardi viene vista per quello che è: vede le creature invisibili, percepisce le illusioni e la sua vista si estende anche al piano astrale. Non può subire imboscate o essere colto di sorpresa e può seguire le tracce di qualsiasi cosa sia passata nell’ultimo giorno. Utilizzabile da: solo maghi.
 
-## Oggetti Maledetti
+## Oggetti maledetti
 
-Gli oggetti maledetti si presentano in molte forme: molto probabilmente si tratta di antichi oggetti magici la cui magia si è deteriorata o è cambiata con l'età, anche se alcuni di essi sono stati chiaramente creati per servire come trappole per gli incauti (o per i nemici del creatore, forse). Nota che gli oggetti maledetti di solito non possono essere lasciati cadere o rimossi senza l'assistenza di un incantesimo Rimuovere Maledizione. Anche se l'Arbitro è incoraggiato a creare i propri oggetti maledetti, gli esempi nella pagina seguente dovrebbero essere una guida utile:
+Gli oggetti maledetti si presentano in molte forme: molto probabilmente si tratta di antichi oggetti magici la cui magia si è deteriorata o è cambiata con l’età, anche se alcuni di essi sono stati chiaramente creati per servire come trappole per gli incauti (o per i nemici del creatore, forse). Nota che gli oggetti maledetti di solito non possono essere lasciati cadere o rimossi senza l’assistenza di un incantesimo Rimuovere Maledizione. Anche se l’Arbitro è incoraggiato a creare i propri oggetti maledetti, gli esempi nella pagina seguente dovrebbero essere una guida utile:
 
-#### Tabella 70: Oggetti Maledetti
+#### Tabella 70: Oggetti maledetti
 
 | Rotolo | **Articoli Maledetti**               |
 |:------:|:------------------------------------:|
@@ -810,27 +810,27 @@ Gli oggetti maledetti si presentano in molte forme: molto probabilmente si tratt
 | 6      | Fiaschetta delle Maledizioni Tappate |
 | 7      | Corno del Crollo                     |
 | 8      | Medaglione dei Pensieri Proiettati   |
-| 9      | Specchio dell'Opposizione            |
+| 9      | Specchio dell’Opposizione            |
 | 10     | Veste della Debolezza                |
 
-### Descrizioni degli Oggetti Maledetti
+### Descrizioni degli oggetti maledetti
 
 **Borsa del Divoramento**: Funziona come un sacchetto, ma divora qualsiasi oggetto posto al suo interno entro 1d4+1 ore.
 
-**Corno del Crollo**: Quando viene suonato, questo corno provoca un'esplosione distruttiva verso l'alto, sgretolando qualsiasi soffitto e facendolo crollare.
+**Corno del Crollo**: Quando viene suonato, questo corno provoca un’esplosione distruttiva verso l’alto, sgretolando qualsiasi soffitto e facendolo crollare.
 
 **Fiaschetta di Maledizioni Tappate**: Questa fiaschetta rilascia una maledizione di qualche tipo quando il suo sigillo viene rotto.
 
-**Incensiere degli Elementali Ostili**: Un incensiere (o braciere, ciotola o pietra) che evoca gli elementali, ma gli elementali sono ostili invece che sotto il controllo dell'evocatore.
+**Incensiere degli Elementali Ostili**: Un incensiere (o braciere, ciotola o pietra) che evoca gli elementali, ma gli elementali sono ostili invece che sotto il controllo dell’evocatore.
 
-**Mantello del Veleno**: Quando si indossa questo mantello, il corpo di chi lo indossa è soffuso di veleni magici di molti tipi, e muore all'istante, senza la possibilità di un tiro salvezza.
+**Mantello del Veleno**: Quando si indossa questo mantello, il corpo di chi lo indossa è soffuso di veleni magici di molti tipi, e muore all’istante, senza la possibilità di un tiro salvezza.
 
 **Medaglione dei Pensieri Proiettati**: I pensieri di chi lo indossa possono essere "sentiti" da tutti i vicini.
 
-**Sfera di Cristallo della Suggestione**: Non funziona come una sfera di cristallo, ma impianta una suggestione nella mente dell'osservatore. Versioni potenti di questo oggetto possono anche impiantare una Cerca.
+**Sfera di Cristallo della Suggestione**: Non funziona come una sfera di cristallo, ma impianta una suggestione nella mente dell’osservatore. Versioni potenti di questo oggetto possono anche impiantare una Cerca.
 
-**Specchio dell'Opposizione**: Tutte le persone che guardano in questo specchio vengono attaccate da versioni malvagie di se stessi, duplicati esatti compresi incantesimi e oggetti magici. Quando gli avversari usciti dello specchio vengono uccisi, i loro corpi e il loro equipaggiamento scompaiono nella nebbia e ritornano nello specchio.
+**Specchio dell’Opposizione**: Tutte le persone che guardano in questo specchio vengono attaccate da versioni malvagie di se stessi, duplicati esatti compresi incantesimi e oggetti magici. Quando gli avversari usciti dello specchio vengono uccisi, i loro corpi e il loro equipaggiamento scompaiono nella nebbia e ritornano nello specchio.
 
 **Stivali Danzanti**: Questi stivali funzionano come stivali elfici o di velocità, fino a quando chi li indossa è in combattimento o in fuga. Improvvisamente a quel punto inizierà a ballare una giga, o forse un valzer maestoso.
 
-**Veste della Debolezza**: Chiunque indossi questo mantello ha l'intelligenza ridotta a quella di una lumaca da giardino.
+**Veste della Debolezza**: Chiunque indossi questo mantello ha l’intelligenza ridotta a quella di una lumaca da giardino.

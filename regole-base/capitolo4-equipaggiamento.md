@@ -4,17 +4,17 @@ parent: Regole Base
 ---
 # Capitolo 4: Equipaggiamento
 
-Ogni personaggio inizia il gioco con 3d6x10 pezzi d'oro, che vengono usati per comprare l'equipaggiamento. Un pezzo d'oro (po) vale 10 pezzi d'argento (pa) o 100 pezzi di rame (pr). I prezzi dell'equipaggiamento sono elencati nelle tabelle sottostanti nella quantità di pezzi d'oro. L'Arbitro è incoraggiato a includere oggetti ed equipaggiamenti aggiuntivi.
+Ogni personaggio inizia il gioco con 3d6x10 pezzi d’oro, che vengono usati per comprare l’equipaggiamento. Un pezzo d’oro (po) vale 10 pezzi d’argento (pa) o 100 pezzi di rame (pr). I prezzi dell’equipaggiamento sono elencati nelle tabelle sottostanti nella quantità di pezzi d’oro. L’Arbitro è incoraggiato a includere oggetti ed equipaggiamenti aggiuntivi.
 
-## Peso dell'equipaggiamento
+## Peso dell’equipaggiamento
 
-Si presume che un equipaggiamento vario di livello "normale" pesi 10 libbre. Se il tesoro è aggiunto a quest'ultimo, ogni moneta e gemma si presume pesi 0,1 libbre.
+Si presume che un equipaggiamento vario di livello "normale" pesi 10 libbre. Se il tesoro è aggiunto a quest’ultimo, ogni moneta e gemma si presume pesi 0,1 libbre.
 
-## Danno dell'arma (opzionale)
+## Danno dell’arma (opzionale)
 
-Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal tipo. *La Scatola Bianca* fornisce alcune piccole varianti. Per giocare il gioco originale come è stato scritto, ignorate semplicemente tutte le varianti nei danni delle armi - in tal caso tutte infliggono 1d6 danni indipendentemente dal fatto che l'arma sia una spada a due mani o un pugnale.
+Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal tipo. *La Scatola Bianca* fornisce alcune piccole varianti. Per giocare il gioco originale come è stato scritto, ignorate semplicemente tutte le varianti nei danni delle armi - in tal caso tutte infliggono 1d6 danni indipendentemente dal fatto che l’arma sia una spada a due mani o un pugnale.
 
-#### Tabella 9: Equipaggiamento Vario
+#### Tabella 9: Equipaggiamento vario
 
 | Oggetto                         | **Costo (po)** |
 | ------------------------------- | -------------- |
@@ -34,7 +34,7 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 | Martello                        | 2              |
 | Olio (lampada), 1 pinta         | 2              |
 | Pala                            | 5              |
-| Otre d'acqua                    | 1              |
+| Otre d’acqua                    | 1              |
 | Picchetti (12), legno           | 1              |
 | Picchi (12), ferro              | 1              |
 | Piede di porco                  | 5              |
@@ -74,7 +74,7 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 | Sella                         | 25             |
 | Zattera                       | 40             |
 
-#### Tabella 11: Armi da Mischia
+#### Tabella 11: Armi da mischia
 
 | Arma                              | **Danno** | **Peso** | **Costo (po)** |
 | --------------------------------- | --------- | -------- | -------------- |
@@ -82,7 +82,7 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 | Ascia, da battaglia\*             | 1d6+1     | 15       | 7              |
 | Asta (berdiche, alabarde, ecc.)\* | 1d6+1     | 15       | 7              |
 | Bastone\*                         | 1d6       | 10       | 1              |
-| Clava                             | 1d6       | 10       | -              |
+| Clava                             | 1d6       | 10       | —              |
 | Flagello                          | 1d6       | 15       | 8              |
 | Lancia†‡                          | 1d6       | 10       | 2              |
 | Martello da guerra                | 1d6       | 10       | 5              |
@@ -108,15 +108,15 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 | Arco, lungo          | 1d6       | 2                      | 70'         | 5        | 40             |
 | Balestra, leggera    | 1d6-1     | 1                      | 60'         | 5        | 15             |
 | Balestra, pesante    | 1d6+1     | 1/2                    | 80'         | 5        | 25             |
-| Borsa (20 pietre)    | -         | -                      | -           | 1        | 1              |
-| Custodia (30 dardi)  | -         | -                      | -           | 1        | 5              |
-| Dardo, balestra (30) | -         | -                      | -           | 5        | 5              |
-| Faretra (20 frecce)  | -         | -                      | -           | 1        | 5              |
-| Fionda               | -         | 1                      | 30'         | 1        | 2              |
-| Frecce (20)          | -         | -                      | -           | 1        | 5              |
-| Freccia, argento     | -         | -                      | -           | 1        | 5              |
+| Borsa (20 pietre)    | —         | —                      | —           | 1        | 1              |
+| Custodia (30 dardi)  | —         | —                      | —           | 1        | 5              |
+| Dardo, balestra (30) | —         | —                      | —           | 5        | 5              |
+| Faretra (20 frecce)  | —         | —                      | —           | 1        | 5              |
+| Fionda               | —         | 1                      | 30'         | 1        | 2              |
+| Frecce (20)          | —         | —                      | —           | 1        | 5              |
+| Freccia, argento     | —         | —                      | —           | 1        | 5              |
 | Lancia               | 1d6       | 1                      | 20'         | 10       | 2              |
-| Pietre (20)          | 1d6       | -                      | -           | 1        | 1              |
+| Pietre (20)          | 1d6       | —                      | —           | 1        | 1              |
 
 \* La cadenza di fuoco è il numero di proiettili che possono essere tirati per round di combattimento
 
@@ -126,36 +126,36 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 
 | Armatura           | **Effetto sulla CA \[CAA\]** | **Peso (lb.)\*** | **Costo (po)** |
 | ------------------ | ---------------------------- | ---------------- | -------------- |
-| Armatura a piastre | -6 \[+6 \]                   | 75               | 50             |
-| Cotta di maglia    | -4 \[+4 \]                   | 50               | 30             |
-| Cuoio              | -2 \[+2]                     | 25               | 15             |
-| Scudo              | -1 \[+1]                     | 10               | 10             |
+| Armatura a piastre | -6 \[+6\]                   | 75               | 50             |
+| Cotta di maglia    | -4 \[+4\]                   | 50               | 30             |
+| Cuoio              | -2 \[+2\]                    | 25               | 15             |
+| Scudo              | -1 \[+1\]                    | 10               | 10             |
 
-\* A discrezione dell'Arbitro, l'armatura magica pesa la metà del suo peso normale o non pesa affatto.
+\* A discrezione dell’Arbitro, l’armatura magica pesa la metà del suo peso normale o non pesa affatto.
 
 ### Importante
 
 I numeri per il sistema di Classe Armatura "Ascendente" appaiono sempre tra parentesi \[così\].
 
-### Calcolo della Classe Armatura
+### Calcolo della classe armatura
 
-Per calcolare la Classe Armatura di un personaggio, dovete decidere quale sistema utilizzare. I due sistemi hanno la stessa protezione dell'armatura, ma in uno di essi è meglio una Classe Armatura alta e nell'altro una Classe Armatura bassa. Decidete quale preferite:
+Per calcolare la Classe Armatura di un personaggio, dovete decidere quale sistema utilizzare. I due sistemi hanno la stessa protezione dell’armatura, ma in uno di essi è meglio una Classe Armatura alta e nell’altro una Classe Armatura bassa. Decidete quale preferite:
 
-### Sistema AC Discendente
+### Sistema AC discendente
 
 In questo sistema, un umano senza armatura ha una CA di 9. Le armature che comprate abbassano la vostra CA e più bassa è la CA, più è difficile colpirvi. Per calcolare la vostra Classe Armatura, guardate la tabella delle armature qui sopra, nella colonna "Effetto sulla...". Qualsiasi sia il tipo di armatura che voi abbiate acquistato, sottraete il numero indicato dalla vostra CA base di 9. Questa è la vostra nuova Classe Armatura.
 
-### Sistema di CA Ascendente
+### Sistema di CA ascendente
 
 Per il sistema ascendente, una persona senza armatura ha una CA di \[10]. CAA significa "Classe Armatura Ascendente" ed è usato tra parentesi per ricordare quale sistema è in uso. La vostra armatura si aggiunge alla vostra CAA, quindi più alta è la vostra CAA, più difficile è per i vostri nemici colpirvi. Per calcolare la vostra Classe Armatura Ascendente, guardate la tabella delle Armature, nella colonna "Effetto sulla...". Qualsiasi sia il tipo di armatura che voi abbiate acquistato, aggiungete il numero indicato tra parentesi alla vostra CAA di base di 10\. Questa è la vostra nuova Classe Armatura.
 
-### Conversione tra sistemi di classi d'armatura
+### Conversione tra sistemi di classi d’armatura
 
-Per tradurre tra i sistemi di CA ascendente e discendente, i valori di classe d'armatura ascendente (CAA) e discendente (CA) devono sommarsi a 19. Quindi, CA 7 è uguale a CAA \[12\] (12+7=19).
+Per tradurre tra i sistemi di CA ascendente e discendente, i valori di classe d’armatura ascendente (CAA) e discendente (CA) devono sommarsi a 19. Quindi, CA 7 è uguale a CAA \[12\] (12+7=19).
 
-### Assumere Gregari
+### Assumere gregari
 
-Molti personaggi, soprattutto all'inizio della loro carriera avventurosa, hanno bisogno di gregari come aiuto per trasportare il bottino o per combattere i mostri. I personaggi sono liberi di pubblicare annunci e informarsi nelle taverne locali per trovare gregari disponibili. I prezzi sono in pezzi d'oro e sono per una settimana di servizio.
+Molti personaggi, soprattutto all’inizio della loro carriera avventurosa, hanno bisogno di gregari come aiuto per trasportare il bottino o per combattere i mostri. I personaggi sono liberi di pubblicare annunci e informarsi nelle taverne locali per trovare gregari disponibili. I prezzi sono in pezzi d’oro e sono per una settimana di servizio.
 
 #### Tabella 14: Gregari
 
@@ -175,4 +175,4 @@ Molti personaggi, soprattutto all'inizio della loro carriera avventurosa, hanno 
 | Soldato                                            | 5              |
 | Spia                                               | 125            |
 
-Queste tariffe si applicano solo agli umani. È più costoso assumere i semi-umani e con essi la promessa di pezzi d'oro potrebbe non essere sufficiente.
+Queste tariffe si applicano solo agli umani. È più costoso assumere i semi-umani e con essi la promessa di pezzi d’oro potrebbe non essere sufficiente.

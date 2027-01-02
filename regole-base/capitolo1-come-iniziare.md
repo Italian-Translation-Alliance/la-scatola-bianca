@@ -24,7 +24,7 @@ Il tiro di due zeri equivale al risultato di "100", quindi non si può tirare un
 *La Scatola Bianca* è molto facile da imparare a giocare, le regole sono semplici e chiare.
 Mentre create il vostro personaggio e leggete le regole, vedrete che ci sono diverse "regole opzionali" descritte. Queste servono a personalizzare il gioco per adattarlo al modo in cui volete giocarlo, ma se siete l’Arbitro e questa è la prima volta che gestite un gioco come questo, attenetevi alle regole di base e personalizzatele solo in seguito. Le regole opzionali, più qualsiasi ulteriore nuova regola che voi e il vostro gruppo inventerete, sono spesso chiamate "regole della casa", perché ogni gruppo di gioco userà un mix diverso di regole alternative inventate. Questo è bene, in quanto alla fine si suppone che personalizziate il vostro gioco per adattarlo a ciò che desiderate, non che seguiate le regole "ufficiali" per sempre.
 
-### Schede personaggio
+### Schede Personaggio
 
 Una scheda Personaggio è un foglio di carta pensato per organizzare e contenere quasi tutte le informazioni necessarie del PG, a beneficio sia dell’Arbitro che del Giocatore.
 Per *La Scatola Bianca*, il foglio del personaggio può essere una cosa molto semplice, come un cartoncino formato A7, con equipaggiamento e incantesimi scritti sul retro.
@@ -77,7 +77,7 @@ La Destrezza è una combinazione di coordinazione e rapidità. È l’Attributo 
 
 Il Carisma si riferisce al magnetismo personale e alla capacità di leadership di un personaggio. Qualsiasi personaggio con un Carisma di 15+ riceve un bonus del 5% ai PE. Il carisma determina anche il numero di Personaggi Non Giocanti (PNG) gregari che un personaggio può acquisire. Questi gregari includono specialisti (capitani di navi, assassini, ecc.) e creature non umane, ma di solito non includono i soldati semplici. Il Carisma modifica la lealtà dei PNG (vedi "Lealtà").
 
-#### Tabella 2: Modificatori di carisma
+#### Tabella 2: Modificatori di Carisma
 
 | Carisma | Gregari (Max #) | Lealtà |
 |:-------:|:---------------:|:------:|

@@ -12,7 +12,7 @@ Si presume che un equipaggiamento vario di livello "normale" pesi 10 libbre. Se 
 
 ## Danno dell’arma (opzionale)
 
-Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal tipo. *La Scatola Bianca* fornisce alcune piccole varianti. Per giocare il gioco originale come è stato scritto, ignorate semplicemente tutte le varianti nei danni delle armi — in tal caso tutte infliggono 1d6 danni indipendentemente dal fatto che l’arma sia una spada a due mani o un pugnale.
+Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal tipo. *La Scatola Bianca* fornisce alcune piccole varianti. Per giocare il gioco originale come è stato scritto, ignorate semplicemente tutte le varianti nei danni delle armi - in tal caso tutte infliggono 1d6 danni indipendentemente dal fatto che l’arma sia una spada a due mani o un pugnale.
 
 #### Tabella 9: Equipaggiamento vario
 
@@ -65,12 +65,12 @@ Nel gioco originale, tutte le armi infliggono 1d6 danni, indipendentemente dal t
 | Cavallo da guerra, pesante    | 200            |
 | Cavallo, cavalcatura leggera  | 40             |
 | Cavallo, da tiro              | 30             |
-| Galea, grande                 | 30.000         |
-| Galea, piccola                | 10.000         |
+| Galea, grande                 | 30,000         |
+| Galea, piccola                | 10,000         |
 | Mulo                          | 20             |
-| Nave da guerra                | 40.000         |
-| Nave, a vela (grande)         | 20.000         |
-| Nave, a vela (piccola)        | 5.000          |
+| Nave da guerra                | 40,000         |
+| Nave, a vela (grande)         | 20,000         |
+| Nave, a vela (piccola)        | 5,000          |
 | Sella                         | 25             |
 | Zattera                       | 40             |
 

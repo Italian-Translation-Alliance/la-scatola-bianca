@@ -17,7 +17,7 @@ La "Classe Armatura" è spiegata in precedenza nelle regole di combattimento. Se
 
 ### Attacchi
 
-"Attacchi" elenca il numero di attacchi di un mostro e il danno che infliggono. La maggior parte dei mostri ha un attacco e infligge 1d6 danni — ci sono, comunque, alcune eccezioni.
+"Attacchi" elenca il numero di attacchi di un mostro e il danno che infliggono. La maggior parte dei mostri ha un attacco e infligge 1d6 danni - ci sono, comunque, alcune eccezioni.
 
 ### Punti esperienza
 
@@ -29,7 +29,7 @@ I "Punti Esperienza" sono presentati dopo il punteggio di Dado Vita Equivalente 
 
 ### Dadi vita equivalenti
 
-Il "Dado Vita Equivalente" è usato per separare i mostri in "livelli di difficoltà" in modo che quando si crea un’avventura l’Arbitro abbia delle linee guida riguardo a ciò che i personaggi possono o non possono gestire. Alcuni mostri hanno più DVE elencati — questo perché alcuni mostri hanno una gamma di dadi vita. L’ordine è sempre dal DV più basso a quello più alto.
+Il "Dado Vita Equivalente" è usato per separare i mostri in "livelli di difficoltà" in modo che quando si crea un’avventura l’Arbitro abbia delle linee guida riguardo a ciò che i personaggi possono o non possono gestire. Alcuni mostri hanno più DVE elencati - questo perché alcuni mostri hanno una gamma di dadi vita. L’ordine è sempre dal DV più basso a quello più alto.
 
 ### Resistenza alla magia
 
@@ -117,7 +117,7 @@ Le arpie hanno la parte superiore del corpo di una femmina umana e la parte infe
 *Attacchi*: Artigli  
 *Speciale*: Vedi sotto  
 *Movimento*: 12  
-*DVE/PE*: 11/1.700
+*DVE/PE*: 11/1,700
 
 Le banshee sono orribili creature Fey (o non-morte) che vivono nelle paludi e altri luoghi desolati. Possono essere danneggiate solo da armi magiche o d’argento. Le Banshee hanno una resistenza del 49% alla magia e sono immuni agli incantesimi. Il loro urlo (una volta al giorno) richiede un tiro salvezza contro la morte o l’ascoltatore morirà in 2d6 round. Possono viaggiare sull’acqua e altri terreni come se fossero terreno, ma attraversare l’acqua corrente fa perdere loro la resistenza alla magia per 3d6 ore. Hanno l’aspetto di esseri umani smilzi con lunghi capelli filiformi e occhi gialli. Spesso indossano mantelli. A discrezione dell’Arbitro, queste creature potrebbero essere non-morti invece che fate/folletti con l’equivalente di 9 DV per essere scacciate.
 
@@ -187,7 +187,7 @@ I cavalli hanno CA 7 [12], con i cavalli da corsa che hanno 2 DV e un movimento 
 *Attacchi*: Morso (uguale al numero di teste)  
 *Speciale*: Soffia fuoco, vola  
 *Movimento*: 12/18 (quando vola)  
-*DVE/PE*: 11/1.700
+*DVE/PE*: 11/1,700
 
 La chimera è una bestia alata a tre teste; una è una testa di capra, l’altra di leone e la terza di drago. La testa di drago può sputare fuoco (3 volte al giorno) con una portata di 50', causando 3d8 danni a chiunque venga catturato dal getto di fuoco (tiro salvezza per subire solo metà danno).
 
@@ -222,7 +222,7 @@ Assomiglia a un gallo dalle ali di pipistrello con una lunga coda serpentina. Il
 *Movimento*: 6  
 *DVE/PE*: 5/240
 
-I cubi gelatinosi sono cubi semitrasparenti che strisciano nei passaggi sotterranei, inglobando detriti e carogne da digerire. Tutta la loro sostanza è acida: se il cubo colpisce con successo, la vittima deve effettuare un tiro salvezza o rimanere paralizzata per 6 turni — durante i quali il cubo tenterà di divorare la sua vittima. La maggior parte dei cubi gelatinosi contiene vari tesori metallici o gemme che hanno inghiottito ma non ancora digerito. I cubi gelatinosi sono immuni ai fulmini e al freddo.
+I cubi gelatinosi sono cubi semitrasparenti che strisciano nei passaggi sotterranei, inglobando detriti e carogne da digerire. Tutta la loro sostanza è acida: se il cubo colpisce con successo, la vittima deve effettuare un tiro salvezza o rimanere paralizzata per 6 turni - durante i quali il cubo tenterà di divorare la sua vittima. La maggior parte dei cubi gelatinosi contiene vari tesori metallici o gemme che hanno inghiottito ma non ancora digerito. I cubi gelatinosi sono immuni ai fulmini e al freddo.
 
 ## Demoni
 
@@ -235,7 +235,7 @@ I demoni sono creature dei piani inferiori dell’esistenza, ma si incontrano oc
 *Attacchi*: Spada o frusta (2d6)  
 *Speciale*: Vedi sotto  
 *Movimento*: 6/15 (quando vola)  
-*DVE/PE*: 10/1.400
+*DVE/PE*: 10/1,400
 
 Questi potenti demoni assomigliano un po’ a grandi minotauri con grandi ali di pipistrello; bruciano di fiamme infernali e ne sono avvolti. Gli incantesimi degli incantatori di livello inferiore al 6° non hanno effetto su di loro e contro gli incantatori di livello superiore sono ancora immuni al 75% a tutti gli incantesimi. In combattimento, un Balor usa la frusta e la spada; la frusta può essere usata per raggiungere grandi distanze — con un colpo riuscito la vittima viene tirata vicino al Balor e bruciata dalle fiamme del corpo del demone (3d6 danni). I Balor sono talvolta indicati nei testi antichi come Baalroch, che potrebbe essere il nome di un singolo demone anziché un termine che li indica tutti. Un Balor potrebbe essere costretto o ingannato al servizio di un potente mago, ma il rischio sarebbe immenso.
 
@@ -290,7 +290,7 @@ Un destriero notturno è un cavallo nero con occhi rosso fuoco e una criniera di
 *Attacchi*: Pugno o arma (2d6)  
 *Speciale*: Vedi sotto  
 *Movimento*: 9/24 (quando vola)  
-*DVE/PE*: 9/1.100
+*DVE/PE*: 9/1,100
 
 I Djinn sono uno dei geni del folklore, creature dell’aria (e forse dei piani elementali). Possono trasportare 700 libbre (317 kg) di peso e hanno una serie di poteri magici. Un djinni può creare cibo e acqua di alta qualità, così come oggetti di legno e stoffa; può anche creare oggetti di metallo (comprese le monete), ma tutti i metalli creati magicamente scompaiono nel tempo. I Djinn possono evocare delle illusioni che, sebbene siano a loro modo eccellenti, scompaiono quando vengono toccate. I djinn possono trasformarsi in forma gassosa (non possono attaccare o essere attaccati, possono entrare in qualsiasi area che non sia ermeticamente chiusa) e possono diventare invisibili a volontà. Infine, un djinni può trasformarsi in un turbine molto simile a un elementale dell’aria, spazzando via qualsiasi creatura con uno o meno dadi vita (il diametro del turbine è di 10'). Tipi più potenti di djinn potrebbero essere in grado di concedere desideri limitati o addirittura veri desideri.
 
@@ -309,7 +309,7 @@ Un doppelganger può cambiare forma per assomigliare all’aspetto fisico (compr
 
 Tutti i draghi hanno come arma un soffio di qualche tipo, che può essere usato fino a tre volte in un giorno. L’Arbitro sceglie quando un drago userà un soffio come arma o può tirare per esso (50% di possibilità) in qualsiasi turno.
 
-L’Arbitro non dovrebbe tirare per i punti ferita del drago, come si farebbe per altri mostri. Invece, determina la categoria di età del drago — questo darà sia i punti ferita del drago per dado vita che quanti punti di danno dell’arma del respiro per dado vita il drago infligge.
+L’Arbitro non dovrebbe tirare per i punti ferita del drago, come si farebbe per altri mostri. Invece, determina la categoria di età del drago - questo darà sia i punti ferita del drago per dado vita che quanti punti di danno dell’arma del respiro per dado vita il drago infligge.
 
 Per esempio, un drago "Adulto" ha sia 4 punti ferita che 4 punti di danno dell’arma del respiro per dado vita. Quindi un drago nero "Adulto" con 6 DV avrebbe 24 PF e infliggerebbe 24 punti di danno da acido quando usa il suo respiro come arma.
 
@@ -345,7 +345,7 @@ Notate che i draghi, pur essendo avversari pericolosi, non sono affatto invincib
 *Attacchi*: Morso (1d6 +1)  
 *Speciale*: Soffia gelo  
 *Movimento*: 12/24 (quando vola)  
-*DVE/PE*: 7/600; 8/800; 9/1.100
+*DVE/PE*: 7/600; 8/800; 9/1,100
 
 I draghi bianchi si trovano solitamente nelle regioni fredde, dove possono utilizzare il loro mimetismo naturale nel ghiaccio e nella neve per tendere imboscate alle loro prede. Soffiano aria d’un freddo intenso e congelano con un cono d’azione lungo 70' e largo circa 30' alla base.
 
@@ -356,7 +356,7 @@ I draghi bianchi si trovano solitamente nelle regioni fredde, dove possono utili
 *Attacchi*: Morso (2d6)  
 *Speciale*: Emette fulmini  
 *Movimento*: 12/24 (quando vola)  
-*DVE/PE*: 10/1.400; 11/1.700; 12/2.000
+*DVE/PE*: 10/1,400; 11/1,700; 12/2,000
 
 I draghi blu emettono un getto di fulmini elettrici che colpisce qualunque cosa sul suo cammino, in una linea ampia 5' e lunga 100'. Un tiro salvezza riuscito contro il getto di fulmini dimezza i danni. 
 
@@ -367,7 +367,7 @@ I draghi blu emettono un getto di fulmini elettrici che colpisce qualunque cosa 
 *Attacchi*: Morso (2d6+2)  
 *Speciale*: Soffia gas velenoso o fuoco  
 *Movimento*: 12/24 (quando vola)  
-*DVE/PE*: 12/2.000; 13/2.300; 14/2.600
+*DVE/PE*: 12/2,000; 13/2,300; 14/2.600
 
 I draghi d’oro sono di allineamento legale, possono sempre parlare e lanciano incantesimi come se fossero maghi di livello pari alla loro categoria di età (quindi i draghi d’oro "Molto vecchi" sono maghi di 6° livello). Possono scegliere di sputare fuoco in un cono lungo 90' e largo circa 30' alla base o di soffiare gas cloro in una nuvola di 50' di diametro.
 
@@ -378,7 +378,7 @@ I draghi d’oro sono di allineamento legale, possono sempre parlare e lanciano 
 *Attacchi*: Morso (1d6+2)  
 *Speciale*: Sputa acido  
 *Movimento*: 12/24 (quando vola)  
-*DVE/PE*: 8/800; 9/1.100; 10/1.400
+*DVE/PE*: 8/800; 9/1,100; 10/1,400
 
 I draghi neri sputano un acido mortale e corrosivo. L’acido copre tutto in una linea ampia 5' e lunga 60'.
 
@@ -389,7 +389,7 @@ I draghi neri sputano un acido mortale e corrosivo. L’acido copre tutto in una
 *Attacchi*: Morso (2d6+1)  
 *Speciale*: Sputa fuoco  
 *Movimento*: 12/24 (quando vola)  
-*DVE/PE*: 11/1.700; 12/2.000; 13/2.300
+*DVE/PE*: 11/1,700; 12/2,000; 13/2,300
 
 I draghi rossi sono gli spiriti di fuoco della leggenda. Sputano fuoco con un cono d’azione lungo 90' e largo circa 30' alla base.
 
@@ -400,7 +400,7 @@ I draghi rossi sono gli spiriti di fuoco della leggenda. Sputano fuoco con un co
 *Attacchi*: Morso (2d6)  
 *Speciale*: Soffia gas velenoso  
 *Movimento*: 12/24 (quando vola)  
-*DVE/PE*: 9/1.100; 10/1.400; 11/1.700
+*DVE/PE*: 9/1,100; 10/1,400; 11/1,700
 
 I draghi verdi soffiano una nuvola di gas velenoso che ha un diametro di 50'.
 Un tiro salvezza riuscito dimezza il danno.
@@ -423,7 +423,7 @@ Le driadi sono bellissimi spiriti arborei femminili e non si avventurano lontano
 *Attacchi*: Pugno o spada (2d6)  
 *Speciale*: Muro di fuoco  
 *Movimento*: 9/24 (quando vola)  
-*DVE/PE*: 12/2.000
+*DVE/PE*: 12/2,000
 
 Gli Efreet sono un tipo di genio, associato al fuoco (a differenza dei djinn, che hanno poteri sull’aria). Gli efreet possono trasportare fino a mille libbre di peso, e nelle giuste circostanze possono essere asserviti (finché non capiscono come liberarsi). Un efreeti può lanciare Muro di Fuoco. Appaiono come umani giganti dai tratti crudeli, la loro pelle tremolante di fiamme.
 
@@ -438,7 +438,7 @@ Gli elementali sono manifestazioni viventi delle forme fondamentali della materi
 *Attacchi*: Colpo (2d6)  
 *Speciale*: Rovesciare Navi  
 *Movimento*: 6/18 (quando nuota)  
-*DVE/PE*: 9/1.100; 13/2.300; 17/3.500
+*DVE/PE*: 9/1,100; 13/2,300; 17/3,500
 
 Gli elementali d’acqua non possono muoversi a più di 60' da un grande corpo d’acqua e il loro danno è ridotto di 1d6 se l’avversario non sopra (o dentro) un corpo d’acqua. Questi potenti esseri possono rovesciare piccole imbarcazioni e possono persino rovesciare una nave se gli si danno 1d4+4 minuti per farlo. Sull’acqua, possono attaccare le navi, facendole a pezzi in un’ora se non vengono impediti o distratti.
 
@@ -449,7 +449,7 @@ Gli elementali d’acqua non possono muoversi a più di 60' da un grande corpo d
 *Attacchi*: Colpo (2d6)  
 *Speciale*: Vortice  
 *Movimento*: 36 (quando vola)  
-*DVE/PE*: 9/1.100; 13/2.300; 17/3.500
+*DVE/PE*: 9/1,100; 13/2,300; 17/3,500
 
 Gli elementali dell’aria possono trasformarsi in un turbine d’aria con un diametro di 30', scagliando qualsiasi creatura di 1 DV o meno per grandi distanze (quasi certamente uccidendola). I vortici elementali sono alti circa 100'.
 
@@ -460,7 +460,7 @@ Gli elementali dell’aria possono trasformarsi in un turbine d’aria con un di
 *Attacchi*: Colpo (2d6)  
 *Speciale*: Dare fuoco  
 *Movimento*: 12  
-*DVE/PE*: 9/1.100; 13/2.300; 17/3.500
+*DVE/PE*: 9/1,100; 13/2,300; 17/3,500
 
 Gli elementali del fuoco sono masse informi di fiamme, forse con una forma vagamente umana. I loro attacchi causano l’incendio di materiali infiammabili se questi ultimi falliscono un tiro salvezza (determinato dall’Arbitro).
 
@@ -471,7 +471,7 @@ Gli elementali del fuoco sono masse informi di fiamme, forse con una forma vagam
 *Attacchi*: Pugno (2d6)  
 *Speciale*: Distruzione della pietra  
 *Movimento*: 6  
-*DVE/PE*: 9/1.100; 13/2.300; 17/3.500
+*DVE/PE*: 9/1,100; 13/2,300; 17/3,500
 
 Gli elementali di terra sono forme umane e massicce di roccia e terra. Colpiscono gli avversari con i loro grandi pugni, anche se il danno è ridotto di 1d6 se l’avversario non è in piedi su terra o roccia. Gli elementali di terra possono fare a pezzi le strutture di pietra e sono in grado di abbattere anche le mura di un castello in 1d4+4 minuti.
 
@@ -484,7 +484,7 @@ Gli elementali di terra sono forme umane e massicce di roccia e terra. Colpiscon
 *Movimento*: 12  
 *DVE/PE*: 1/15  
 
-L’esempio di cui sopra è per un elfo tipico; i guerrieri addestrati avrebbero probabilmente il massimo di 7 DV. Ovviamente, gli Elfi incontrati nel corso delle avventure di un gruppo di avventurieri avranno una varietà di poteri e attributi diversi. L’Arbitro assegnerà tali poteri come meglio crede, in accordo con il modo in cui immagina gli Elfi. Potrebbero essere gli abitanti dei boschi de Lo Hobbit di Tolkien, o gli alti Elfi del Signore degli Anelli, o potrebbero essere i folletti della leggenda irlandese. In ogni caso, come per i Nani, non preoccupatevi di cercare di far rientrare i vostri elfi "avanzati" nei vincoli delle classi personaggio — inventate semplicemente i loro attributi per adattarli a ciò che vi serve. I PNG non sono soggetti alle regole che governano la costruzione di un personaggio giocatore; sono i vostri strumenti per un buon fantasy, non un esercizio di applicazione di formule.
+L’esempio di cui sopra è per un elfo tipico; i guerrieri addestrati avrebbero probabilmente il massimo di 7 DV. Ovviamente, gli Elfi incontrati nel corso delle avventure di un gruppo di avventurieri avranno una varietà di poteri e attributi diversi. L’Arbitro assegnerà tali poteri come meglio crede, in accordo con il modo in cui immagina gli Elfi. Potrebbero essere gli abitanti dei boschi de Lo Hobbit di Tolkien, o gli alti Elfi del Signore degli Anelli, o potrebbero essere i folletti della leggenda irlandese. In ogni caso, come per i Nani, non preoccupatevi di cercare di far rientrare i vostri elfi "avanzati" nei vincoli delle classi personaggio - inventate semplicemente i loro attributi per adattarli a ciò che vi serve. I PNG non sono soggetti alle regole che governano la costruzione di un personaggio giocatore; sono i vostri strumenti per un buon fantasy, non un esercizio di applicazione di formule.
 
 ### Elfo, scuro
 
@@ -552,7 +552,7 @@ I giganti sono un punto di riferimento del gioco fantasy, creature enormi e peri
 *Attacchi*: Arma (2d6)  
 *Speciale*: Scaglia massi  
 *Movimento*: 12  
-*DVE/PE*: 9/1.100
+*DVE/PE*: 9/1,100
 
 I giganti di collina sono l’ultima delle razze giganti; la maggior parte sono brutali abitanti delle caverne che si vestono con pelli e pelli non curate. Lanciano massi per 2d8 punti di danno.
 
@@ -563,7 +563,7 @@ I giganti di collina sono l’ultima delle razze giganti; la maggior parte sono 
 *Attacchi*: Arma (2d6)  
 *Speciale*: Scagliare massi, Individuazione del Magico  
 *Movimento*: 12  
-*DVE/PE*: 10/1.400
+*DVE/PE*: 10/1,400
 
 Con l’aspetto di uomini giganti (alti 10') con barbe rosse fiammeggianti, i firbolg abitano le regioni rocciose e vulcaniche dove vivono in clan di minatori e coltivatori di funghi sotterranei. A differenza degli altri giganti, non sono bellicosi per natura e preferiscono invece fare un uso prodigioso della loro capacità di lanciare massi e combattere a distanza, che infliggono 2d6 punti di danno. Sono intelligenti come gli umani e hanno la capacità naturale di lanciare la magia a volontà.
 
@@ -574,7 +574,7 @@ Con l’aspetto di uomini giganti (alti 10') con barbe rosse fiammeggianti, i fi
 *Attacchi*: Arma (2d6)  
 *Speciale*: Lancia massi, immunità al fuoco  
 *Movimento*: 12  
-*DVE/PE*: 12/2.000
+*DVE/PE*: 12/2,000
 
 I giganti di fuoco si trovano di solito vicino alle montagne vulcaniche, in grandi castelli di basalto o anche di ferro. Lanciano massi per 5d6 punti ferita e sono immuni al fuoco.
 
@@ -585,7 +585,7 @@ I giganti di fuoco si trovano di solito vicino alle montagne vulcaniche, in gran
 *Attacchi*: Arma (2d6)  
 *Speciale*: Lancia massi, immunità al freddo  
 *Movimento*: 12  
-*DVE/PE*: 12/2.000
+*DVE/PE*: 12/2,000
 
 I giganti del gelo abitano nelle regioni fredde, dove costruiscono (o conquistano) castelli in luoghi remoti di ghiaccio e neve. Lanciano massi o grandi pezzi di ghiaccio per 4d6 punti di danno e sono immuni al freddo.
 
@@ -596,7 +596,7 @@ I giganti del gelo abitano nelle regioni fredde, dove costruiscono (o conquistan
 *Attacchi*: Arma (3d6)  
 *Speciale*: Lancia massi  
 *Movimento*: 15  
-*DVE/PE*: 13/2.300
+*DVE/PE*: 13/2,300
 
 I giganti delle nuvole sono bestie astute, che spesso vivono in castelli di nuvole nel cielo (da cui il loro nome) e lanciano massi per 6d6 punti ferita di danno. I giganti delle nuvole sono famosi per la loro capacità di fiutare il cibo, i nemici e gli inglesi.
 
@@ -607,7 +607,7 @@ I giganti delle nuvole sono bestie astute, che spesso vivono in castelli di nuvo
 *Attacchi*: Mazza (2d6)  
 *Speciale*: Scaglia massi  
 *Movimento*: 12  
-*DVE/PE*: 10/1.400  
+*DVE/PE*: 10/1,400  
 
 I giganti di pietra abitano nelle caverne, isolati nei pressi delle montagne. Lanciano massi per 3d6 punti di danno e possono essere piuttosto astuti nel tendere imboscate nelle loro montagne native: i viaggiatori che vagano nel territorio dei giganti di pietra raramente fanno ritorno.
 
@@ -618,7 +618,7 @@ I giganti di pietra abitano nelle caverne, isolati nei pressi delle montagne. La
 *Attacchi*: Arma (3d6)  
 *Speciale*: Vedi sotto  
 *Movimento*: 15  
-*DVE/PE*: 16/3.200
+*DVE/PE*: 16/3,200
 
 I giganti della tempesta sono i più grandi tra i giganti, i più intelligenti, i più magici e i più propensi a parlare con gli umani piuttosto che semplicemente a divorarli. I giganti della tempesta possono vivere in castelli sottomarini così come sulle alture delle montagne, lanciano massi per 7d6 punti di danno e hanno il potere di lanciare Controllo Atmosferico.
 
@@ -667,7 +667,7 @@ I golem sono creature a forma di uomo costruite per servire i loro padroni, di s
 *Attacchi*: Pugno (1d6+2)  
 *Speciale*: Vedi sotto  
 *Movimento*: 8  
-*DVE/PE*: 12/2.000
+*DVE/PE*: 12/2,000
 
 Una creazione cucita insieme da membra umane e altre parti, come il mostro di Frankenstein. I danni inflitti dai fulmini guariscono il golem, ed è rallentato dal fuoco e dal freddo. Nessun altro tipo di incantesimo che non sia il fulmine, il fuoco o il freddo colpisce un golem di carne. Solo le armi magiche +1 o migliori possono danneggiare un golem di carne.
 
@@ -678,7 +678,7 @@ Una creazione cucita insieme da membra umane e altre parti, come il mostro di Fr
 *Attacchi*: Pugno o Arma (3d6)  
 *Speciale*: Vedi sotto  
 *Movimento*: 6  
-*DVE/PE*: 17/3.500
+*DVE/PE*: 17/3,500
 
 I golem di ferro sono enormi statue di ferro in movimento. Possono respirare una nuvola di gas velenoso nel raggio di 10', oltre ad attaccare con grande potenza. Solo le armi magiche +3 o migliori possono danneggiare un golem di ferro. Queste statue massicce sono rallentate dagli incantesimi di fulmine, ma gli incantesimi basati sul fuoco ripristinano i punti ferita, mentre nessun altro tipo di incantesimo li colpisce.
 
@@ -689,7 +689,7 @@ I golem di ferro sono enormi statue di ferro in movimento. Possono respirare una
 *Attacchi*: pugno (1d6+2)  
 *Speciale*: Vedi sotto  
 *Movimento*: 6  
-*DVE/PE*: 10/1.400
+*DVE/PE*: 10/1,400
 
 Questi costrutti legnosi sono spesso scambiati per alberi e in genere proteggono boschetti e radure nascoste rivendicate da potenti incantatori. Sono quasi invisibili quando si trovano in un’area boschiva, sorprendendo i loro nemici con un 1-5 su 1d6. Sono immuni alle armi mondane e a tutte le magie, tranne il fuoco e gli incantesimi basati sul fuoco, che infliggono danni normali.
 
@@ -700,7 +700,7 @@ Questi costrutti legnosi sono spesso scambiati per alberi e in genere proteggono
 *Attacchi*: Pugno (2d6)  
 *Speciale*: Vedi sotto  
 *Movimento*: 6  
-*DVE/PE*: 16/3.200
+*DVE/PE*: 16/3,200
 
 I golem di pietra sono enormi statue di pietra animate da magie molto potenti (molto più di un semplice oggetto animato, in altre parole). Sono rallentati dagli incantesimi di fuoco, e danneggiati/guariti dagli incantesimi da roccia a fango e viceversa. Gli incantesimi che danneggiano la roccia (e gli incantesimi di fuoco) sono le uniche magie che li feriscono. Possono essere colpiti solo da armi +2 o migliori.
 
@@ -711,7 +711,7 @@ I golem di pietra sono enormi statue di pietra animate da magie molto potenti (m
 *Attacchi*: Pugno o Arma (1d6)  
 *Speciale*: Vedi sotto  
 *Movimento*: 9  
-*DVE/PE*: 9/1.100
+*DVE/PE*: 9/1,100
 
 Che siano fatti di vetro colorato animato o di enormi pile di frammenti frastagliati, questi colossi sono talvolta animati per proteggere le chiese e altri luoghi sacri. Sono immuni alle armi non magiche e subiscono solo un punto di danno dagli attacchi effettuati con armi magiche che non siano contundenti. Prendono metà dei danni dagli incantesimi di fuoco, ma riducono il loro movimento della metà per un round dopo averli subiti. Sono immuni a tutte le altre forme di magia.
 
@@ -722,7 +722,7 @@ Che siano fatti di vetro colorato animato o di enormi pile di frammenti frastagl
 *Attacchi*: Incornata (1d6+1)  
 *Speciale*: Soffio di pietra  
 *Movimento*: 12  
-*DVE/PE*: 10/1.400
+*DVE/PE*: 10/1,400
 
 I gorgoni sono creature simili a tori con scaglie simili a draghi. Il loro soffio trasforma le persone in pietra (raggio di 60', si applica un tiro salvezza).
 
@@ -755,7 +755,7 @@ Gli hobgoblin sono semplicemente dei grandi goblin, probabilmente una razza sepa
 *Attacchi*: 5-12 morsi  
 *Speciale*: Vedi sotto  
 *Movimento*: 9  
-*DVE/PE*: 6/400; 7/600; 8/800; 9/1.100; 10/1.400; 11/1.700; 12/2.000; 13/2.300
+*DVE/PE*: 6/400; 7/600; 8/800; 9/1,100; 10/1,400; 11/1,700; 12/2,000; 13/2,300
 
 Le Idre sono grandi creature simili a lucertole o serpenti con 5-12 teste. Ogni testa ha un proprio dado vita, e quando la testa viene uccisa, quella testa muore. Il corpo ha tanti dadi vita quanti sono quelli delle teste, quindi è una questione di buona strategia per gli avventurieri concentrarsi o sull’uccisione delle teste (quando tutte le teste sono morte il corpo muore) o sull’uccidere la creatura attaccando il corpo (nel qual caso anche le teste muoiono). Si sa che esistono idre che sputano fuoco o che rigenerano le loro teste. 
 
@@ -766,7 +766,7 @@ Le Idre sono grandi creature simili a lucertole o serpenti con 5-12 teste. Ogni 
 *Attacchi*: Morso  
 *Speciale*: Volo, invisibilità  
 *Movimento*: 12  
-*DVE/PE*: 9/1.100
+*DVE/PE*: 9/1,100
 
 Gli inseguitori invisibili si trovano generalmente solo come risultato dell’incantesimo Inseguitore Invisibile. Sono esseri volanti invisibili creati per seguire un singolo comando fatto dall’incantatore.
 
@@ -779,7 +779,7 @@ Gli inseguitori invisibili si trovano generalmente solo come risultato dell’in
 *Movimento*: 12/36 (quando vola)  
 *DVE/PE*: 3/60
 
-L’ippogrifo è simile a un grifone, avendo la testa, gli artigli anteriori e le ali di un’aquila, ma invece del corpo di un leone, ha il corpo di un cavallo. Il poema Orlando Furioso (scritto nel 1516) suggerisce che l’ippogrifo è la progenie di un grifone e di un cavallo, ma sono apparentemente una razza indipendente, perché la tradizione folcloristica sostiene che i grifoni attaccano spesso gli ippogrifi. Gli ippogrifi non sono così difficili da addestrare come i grifoni — di nuovo, dall’Orlando Furioso:
+L’ippogrifo è simile a un grifone, avendo la testa, gli artigli anteriori e le ali di un’aquila, ma invece del corpo di un leone, ha il corpo di un cavallo. Il poema Orlando Furioso (scritto nel 1516) suggerisce che l’ippogrifo è la progenie di un grifone e di un cavallo, ma sono apparentemente una razza indipendente, perché la tradizione folcloristica sostiene che i grifoni attaccano spesso gli ippogrifi. Gli ippogrifi non sono così difficili da addestrare come i grifoni - di nuovo, dall’Orlando Furioso:
 > "Quivi per forza lo tirò d’incanto; e poi che l’ebbe, ad altro non attese, e con studio e fatica operò tanto, ch’a sella e briglia il cavalcò in un mese: cosí ch’in terra e in aria e in ogni canto lo facea volteggiar senza contese."
 
 ### Kraken
@@ -789,7 +789,7 @@ L’ippogrifo è simile a un grifone, avendo la testa, gli artigli anteriori e l
 *Attacchi*: Tentacolo (2d6) o Morso (4d6)  
 *Speciale*: Ingoia Tutto  
 *Movimento*: 15 nuotare  
-*DVE/PE*: 15/2.900
+*DVE/PE*: 15/2,900
 
 Questi enormi mostri marini assomigliano a calamari di dimensioni inimmaginabili con otto (o più) appendici contorte. Attaccano intere navi, facendole a pezzi e ingoiandone l’intero equipaggio con la loro enorme bocca dentata. Quando un kraken attacca, afferra un bersaglio con uno dei suoi tentacoli nel primo round, tenta di morderlo nel secondo round e poi lo ingoia per intero nel terzo round. Un bersaglio che è stato inghiottito intero viene ucciso. I Kraken hanno tipicamente otto tentacoli e possono effettuare un attacco con ognuno di essi a ogni round di combattimento.
 
@@ -837,7 +837,7 @@ I ratti mannari si trovano per lo più nelle città, appostati in vicoli ombrosi
 *Attacchi*: Tocco  
 *Speciale*: Vedi sotto  
 *Movimento*: 6  
-*DVE/PE*: 15/2.900; 16/3.200; 17/3.500; 18/3.800; 19/4.100; 20/4.400; 21/4.700
+*DVE/PE*: 15/2,900; 16/3,200; 17/3,500; 18/3,800; 19/4,100; 20/4,400; 21/4,700
 
 I lich sono i resti non-morti degli stregoni, resi tali dalle loro azioni deliberate durante la vita o come risultato di altre forze magiche (possibilmente incluse le loro stesse magie andate male). Un lich ha gli stessi poteri di incantatore del mago originale (e lo stesso livello dei suoi DV). Il tocco di un lich provoca paralisi senza tiro salvezza e la sola vista di una di queste terribili creature provoca la paralisi in qualsiasi essere di 4 DV o inferiore. I lich sono molto maligni e intelligenti.
 
@@ -848,7 +848,7 @@ I lich sono i resti non-morti degli stregoni, resi tali dalle loro azioni delibe
 *Attacchi*: Morso  
 *Speciale*: Sputa acido (2d6)  
 *Movimento*: 6  
-*DVE/PE*: 13/2.300
+*DVE/PE*: 13/2,300
 
 Queste enormi masse di carne viscida e gommosa sono completamente immuni alle armi contundenti. Oltre al loro potente morso, le lumache giganti possono sputare la loro saliva acida (un bersaglio alla volta). La gittata di base per lo sputo è di 60', ed entro questa gittata lo sputo della lumaca avrà il 50% di probabilità di "colpire" (non è richiesto il tiro "per colpire"). Per ogni 10' di distanza in più, la probabilità di "colpire" diminuisce del 10%. Al suo primo attacco di sputo, la lumaca ha solo il 10% di possibilità di "colpire" entro 60', e nessuna possibilità di colpire oltre tale distanza. Alcune lumache giganti potrebbero avere un’acidità più o meno virulenta (cambiando così il danno inflitto).
 
@@ -1062,7 +1062,7 @@ I ratti giganti si trovano spesso nei dungeon e sono grandi quanto un gatto o un
 *Attacchi*: Artiglio (1d6+2)  
 *Speciale*: Nessuna  
 *Movimento*: 3/48 (quando vola)  
-*DVE/PE*: 12/2.000
+*DVE/PE*: 12/2,000
 
 I roc sono i grandi uccelli mitologici, abbastanza grandi da predare gli elefanti. Possono essere addestrati da pulcini per servire come destrieri, quindi le uova di roc o i pulcini possono essere un bel bottino, che vale grandi somme d’oro. I roc potrebbero crescere fino a 18 DV, con statistiche proporzionalmente aumentate.
 
@@ -1084,7 +1084,7 @@ Le salamandre sono creature intelligenti dei piani elementali del fuoco. Hanno l
 *Attacchi*: Colpo  
 *Speciale*: Acido  
 *Movimento*: 6  
-*DVE/PE*: 11/1.700
+*DVE/PE*: 11/1,700
 
 I sanguinacci neri sono globi amorfi con una superficie acida. Sono predatori e spazzini sotterranei. Qualsiasi arma o armatura che entra in contatto con un sanguinaccio nero verrà divorata dall’acido nel seguente modo: arma (1 colpo dell’arma sul sanguinaccio), cotta di maglia o armatura minore (1 colpo del sanguinaccio), cotta di maglia (2 colpi del sanguinaccio). Se un’arma o un’armatura è magica, può subire un colpo in più per +1 prima di essere dissolta. Sono immuni al freddo e si dividono se attaccati da un fulmine.
 
@@ -1128,7 +1128,7 @@ I segugi infernale sono cani sputafuoco degli inferi o dei piani inferiori. Oltr
 *Attacchi*: Morso (3d6)  
 *Speciale*: Vedi sotto  
 *Movimento*: 18 (quando nuota)  
-*DVE/PE*: 30/8.400
+*DVE/PE*: 30/8,400
 
 La dimensione e la natura dei serpenti marini è una questione che spetta all’Arbitro determinare. Il serpente marino qui raffigurato sarebbe di dimensioni medie, circa 60' di lunghezza, con quelli più piccoli che sono la metà di quella dimensione (con statistiche aggiustate, ovviamente), e quelli grandi che sono circa il 50% più grandi di quello descritto qui. Un serpente marino sarebbe senza dubbio in grado di inghiottire un uomo intero, probabilmente con un tiro di attacco naturale di 14 o superiore. Un personaggio inghiottito intero verrebbe digerito entro, forse, tre ore.
 
@@ -1150,7 +1150,7 @@ Gli Sidhe (pron. /ʃiː/) sono nobili Fey che raramente viaggiano nel regno mort
 *Attacchi*: Tocco (vedi sotto)  
 *Speciale*: Drena 2 livelli per colpo  
 *Movimento*: 15/30 (quando vola)  
-*DVE/PE*: 9/1.100
+*DVE/PE*: 9/1,100
 
 Gli spettri sono creature non-morte incorporee. Quando uno spettro colpisce un avversario, sia con la mano che con un’arma, il tocco drena due livelli alla vittima. Solo le armi magiche possono danneggiare uno spettro. In alcuni casi, queste creature terrificanti possono montare bestie viventi, se queste sono state addestrate a tollerare la vicinanza dei non-morti. Qualsiasi essere ucciso (o prosciugato al di sotto del livello 0) da uno spettro diventa egli stesso uno spettro, un pietoso schiavo del suo creatore.
 
@@ -1172,8 +1172,8 @@ Questi minuscoli uccelli hanno becchi simili ad aghi che usano per infilzare le 
 *Attacchi*: Colpo  
 *Speciale*: Controllo degli alberi 
 *Movimento*: 6  
-*DVE/PE*: 7/600; 8/800; 9/1.100;  
-10/1.400; 11/1.700; 12/2.000
+*DVE/PE*: 7/600; 8/800; 9/1,100;  
+10/1,400; 11/1,700; 12/2,000
 
 I treant sono protettori e "pastori" degli alberi della foresta. A seconda della loro taglia, hanno diversi dadi vita e danni; i treant da 7 a 8 dadi vita infliggono 2d6 punti di danno con ogni colpo delle loro mani simili a rami, i treant da 9-10 dadi vita infliggono 3d6 punti, e i treant da 11-12 dadi vita infliggono 4d6 punti. Tutti i treant possono "svegliare" gli alberi entro 60', permettendo loro di camminare a una velocità di 3, ed eventualmente di attaccare (non più di due alberi alla volta possono essere svegliati per ordine di un singolo treant).
 
@@ -1214,7 +1214,7 @@ I banditi sono gruppi di ladri erranti, a volte organizzati in piccole bande gui
 
 I Berserker sono esseri umani normali, ma combattono con una ferocia sbalorditiva, aggiungendo un bonus di +2 ai loro tiri per colpire e non indossano armature più pesanti di quelle di cuoio.
 
-### Umano, sergente d’armi
+### Umano, sergente d'armi
 
 *Classe Armatura*: 5 [14]  
 *Dadi Vita*: 3  
@@ -1265,7 +1265,7 @@ Gli uomini lucertola sono rettili umanoidi che di solito vivono in villaggi trib
 *Attacchi*: Morso (Vedi sotto)  
 *Speciale*: Vedi sotto  
 *Movimento*: 12/18 (quando vola)  
-*DVE/PE*: 9/1.100; 10/1.400; 11/1.700
+*DVE/PE*: 9/1,100; 10/1,400; 11/1,700
 
 I vampiri sono tra le creature non-morte più potenti. Possono essere colpiti solo con armi magiche e quando vengono "uccisi" in questo modo si trasformano in una forma gassosa, tornando nelle loro bare. Si rigenerano al ritmo di 3 punti ferita per round, possono trasformarsi in forma gassosa o in un pipistrello gigante a volontà e possono evocare un’orda di pipistrelli o 3d6 lupi dalla notte. Guardare negli occhi di un vampiro richiede un tiro salvezza a -2 o il personaggio viene incantato (come per l’incantesimo Ammaliare le Persone). Ancor più terrificante, il morso di un vampiro drena due livelli alla vittima.
 
@@ -1280,7 +1280,7 @@ Molte altre possibilità di vampiri esistono nel folklore: Vampiri cinesi, per e
 *Attacchi*: Morso (2d6) o pungiglione  
 *Speciale*: Pungiglione velenoso  
 *Movimento*: 9  
-*DVE/PE*: 17/3.500
+*DVE/PE*: 17/3,500
 
 I vermi viola sono massicci anellidi che crescono di oltre 40' di lunghezza e a volte superano i 10' di larghezza. Sono sotterranei e scavano gallerie nella roccia (o attraverso la sabbia, nei deserti, dove sono di colore marrone). Queste bestie ingoiano la loro preda intera con un tiro di 4 superiore al numero necessario o se il verme tira il doppio del numero richiesto "per colpire". Possono inghiottire qualsiasi cosa delle dimensioni di un cavallo o più piccola.
 
@@ -1293,7 +1293,7 @@ Oltre al temuto morso, il verme possiede un aculeo velenoso sulla coda, lungo qu
 *Attacchi*: Morso o pungiglione  
 *Speciale*: Volo, pungiglione velenoso  
 *Movimento*: 6/24 (quando vola)  
-*DVE/PE*: 9/1.100
+*DVE/PE*: 9/1,100
 
 Una viverna ha la forma di drago a due zampe e queste creature sono più piccole e meno intelligenti dei veri draghi a quattro zampe, per non parlare del fatto che non hanno il soffio come arma. Le viverne hanno un aculeo velenoso alla fine della coda, ma non sono abbastanza coordinate da attaccare sia con il morso che con l’aculeo in un solo round. A ogni round, la viverna ha il 60% di probabilità di usare la sua coda, che può sferzare la creatura di fronte anche più lontano di quanto la sua testa possa raggiungere.
 
@@ -1349,10 +1349,10 @@ I mostri sono Personaggi Non Giocanti e le loro abilità non sono affatto determ
 | 6         | +6                               | 13                | 400               |
 | 7         | +7                               | 12                | 600               |
 | 8         | +8                               | 11                | 800               |
-| 9         | +9                               | 10                | 1.100             |
-| 10        | +10                              | 9                 | 1.400             |
-| 11        | +11                              | 8                 | 1.700             |
-| 12        | +12                              | 7                 | 2.000             |
-| 13        | +13                              | 6                 | 2.300             |
-| 14        | +14                              | 5                 | 2.600             |
-| 15        | +15                              | 4                 | 2.900             |
+| 9         | +9                               | 10                | 1,100             |
+| 10        | +10                              | 9                 | 1,400             |
+| 11        | +11                              | 8                 | 1,700             |
+| 12        | +12                              | 7                 | 2,000             |
+| 13        | +13                              | 6                 | 2,300             |
+| 14        | +14                              | 5                 | 2,600             |
+| 15        | +15                              | 4                 | 2,900             |

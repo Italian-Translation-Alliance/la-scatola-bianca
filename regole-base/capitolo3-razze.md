@@ -5,7 +5,7 @@ parent: Regole Base
 
 # Capitolo 3: Razze
 
-In un mondo fantasy, gli umani spesso non sono soli. Gli elfi possono popolare le grandi foreste, i nani possono scavare le loro sale e miniere nel cuore della terra, e gli halfling possono risiedere nelle comode case di collina delle loro bucoliche contee. Al contrario, alcuni mondi fantasy descrivono una razza umana isolata contrapposta ad antichi mali preter-umani e alla cupa e selvaggia natura di mondi all'alba (o al crepuscolo) della civiltà umana stessa. Altri mondi fantasy, come terzo esempio, accentuano il bizzarro, con un'ampia varietà di razze fantasy a disposizione dei giocatori - tali mondi sono pieni di conflitti e contraddizioni, sempre con una nuova meraviglia da scoprire dietro il prossimo angolo. L'Arbitro determina quali razze non umane, se presenti, potete scegliere per i vostri personaggi.
+In un mondo fantasy, gli umani spesso non sono soli. Gli elfi possono popolare le grandi foreste, i nani possono scavare le loro sale e miniere nel cuore della terra e gli halfling possono risiedere nelle comode case di collina delle loro bucoliche contee. Al contrario, alcuni mondi fantasy descrivono una razza umana isolata contrapposta ad antichi mali preterumani e alla cupa e selvaggia natura di mondi all'alba (o al crepuscolo) della civiltà umana stessa. Altri mondi fantasy, come terzo esempio, accentuano il bizzarro, con un'ampia varietà di razze fantasy a disposizione dei giocatori — tali mondi sono pieni di conflitti e contraddizioni, sempre con una nuova meraviglia da scoprire dietro il prossimo angolo. L'Arbitro determina quali razze non umane, se presenti, potete scegliere per i vostri personaggi.
 
 ## Il Nano
 
@@ -37,11 +37,11 @@ I nani non usano la magia e sono in qualche modo immuni ai suoi effetti; ricevon
 
 Per le campagne che danno a ogni razza il proprio dialetto, i nani dovrebbero essere in grado di parlare con gnomi, goblin, orchi e coboldi.
 
-## L'Elfo
+## L’Elfo
 
 L'Arbitro può interpretare gli Elfi in modi molti diversi. Sono i folletti della leggenda irlandese, i Vanir della mitologia norrena, o forse qualcosa di più simile agli Elfi dell'immaginario di Tolkien?
 
-Per iniziare, la maggior parte degli Elfi è associata alla magia, oltre a essere abili con la spada e l'arco. L'avventuriero elfico può scegliere ogni giorno - magari quando sorge la luna - se usare le capacità del guerriero o del mago. Di conseguenza, l'elfo ha due percorsi di avanzamento alternativi (punti esperienza, dadi vita, tiri salvezza, bonus "per colpire", ecc.) a seconda che quel giorno abbia indossato l'acciaio o abbia evocato il potere della magia. Gli elfi devono usare un libro di incantesimi per preparare gli incantesimi, proprio come un mago. Gli incantesimi scompaiono dalla sua memoria una volta lanciati, finché non vengono preparati di nuovo. 
+Per iniziare, la maggior parte degli Elfi è associata alla magia, oltre a essere abili con la spada e l'arco. L'avventuriero elfico può scegliere ogni giorno — magari quando sorge la luna — se usare le capacità del guerriero o del mago. Di conseguenza, l'elfo ha due percorsi di avanzamento alternativi (punti esperienza, dadi vita, tiri salvezza, bonus "per colpire", ecc.) a seconda che quel giorno abbia indossato l'acciaio o abbia evocato il potere della magia. Gli elfi devono usare un libro di incantesimi per preparare gli incantesimi, proprio come un mago. Gli incantesimi scompaiono dalla sua memoria una volta lanciati, finché non vengono preparati di nuovo. 
 
 ### Abilità degli Elfi
 
@@ -65,23 +65,23 @@ Gli elfi sono bravi a individuare le porte nascoste e celate (1-4 su un d6 quand
 
 Per le campagne che danno a ogni razza il proprio dialetto, gli elfi dovrebbero essere in grado di parlare con gnoll, goblin, orchi e hobgoblin.
 
-## L'Elfo (Variante)
+## L’Elfo (Variante)
 
 Alcuni arbitri potrebbero voler permettere all'elfo di avanzare come una fusione di guerriero e un mago invece che farlo passare da uno all'altro di continuo. In questo modello, potrebbe essere usata piuttosto la seguente tabella di avanzamento. A parte l'avanzamento del personaggio e alle restrizioni su armi e armature, le abilità della razza elfica rimangono le stesse.
 
-#### Tabella 8: Avanzamento dell'Elfo
+#### Tabella 8: Avanzamento dell’Elfo
 
 | Livello | Punti Esperienza | Dado Vita | Per Colpire | Tiro Salvezza | Incantesimi |     |     |
 | ------- | ---------------- | --------- | ----------- | ------------- | ----------- | --- | --- |
 |         |                  |           |             |               | 1           | 2   | 3   |
 | 1       | 0                | 1+1       | +0          | 14            | –           | –   | –   |
-| 2       | 5,000            | 2         | +1          | 13            | 1           | –   | –   |
-| 3       | 10,000           | 2+1       | +1          | 12            | 2           | –   | –   |
-| 4       | 20,000           | 3         | +1          | 11            | 2           | 1   | –   |
-| 5       | 40,000           | 3+1       | +2          | 10            | 3           | 2   | –   |
-| 6       | 80,000           | 4         | +2          | 9             | 4           | 2   | –   |
-| 7       | 160,000          | 4+1       | +2          | 8             | 4           | 2   | 1   |
-| 8       | 320,000          | 5         | +2          | 7             | 4           | 2   | 2   |
+| 2       | 5.000            | 2         | +1          | 13            | 1           | –   | –   |
+| 3       | 10.000           | 2+1       | +1          | 12            | 2           | –   | –   |
+| 4       | 20.000           | 3         | +1          | 11            | 2           | 1   | –   |
+| 5       | 40.000           | 3+1       | +2          | 10            | 3           | 2   | –   |
+| 6       | 80.000           | 4         | +2          | 9             | 4           | 2   | –   |
+| 7       | 160.000          | 4+1       | +2          | 8             | 4           | 2   | 1   |
+| 8       | 320.000          | 5         | +2          | 7             | 4           | 2   | 2   |
 
 #### Restrizioni su Armi e Armature
 
@@ -89,7 +89,7 @@ Gli elfi avrebbero il vantaggio della magia e dell'armatura allo stesso tempo, q
 
 ## L'Halfling
 
-Gli halfling sono bassi, spesso corpulenti, e vivono nelle contee, comunità rustiche che di solito sono lontane da quelle dei popoli più grandi. Alcuni di loro hanno uno spirito leggermente avventuroso, abbastanza da avventurarsi almeno per un po', esplorando il mondo oltre le fattorie e i campi della contea locale.
+Gli halfling sono bassi, spesso corpulenti e vivono nelle contee, comunità rustiche che di solito sono lontane da quelle dei popoli più grandi. Alcuni di loro hanno uno spirito leggermente avventuroso, abbastanza da avventurarsi almeno per un po’ esplorando il mondo oltre le fattorie e i campi della contea locale.
 
 ### Abilità degli Halfling
 

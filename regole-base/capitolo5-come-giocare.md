@@ -5,7 +5,7 @@ parent: Regole Base
 
 # Capitolo 5: Come Giocare
 
-Una volta che i personaggi sono stati creati, l'Arbitro descrive dove essi si trovano e cosa possono vedere. Il gioco potrebbe iniziare in un villaggio rurale abitato da contadini, in una enorme e brulicante città costellata di torri e minareti, in un castello, in una taverna o alle porte di un'antica tomba. Da quel punto in poi, i giocatori descrivono ciò che i propri personaggi fanno. Scendere delle scale, attaccare un drago, parlare con altri Personaggi Giocanti (PG) o Personaggi Non Giocanti (PNG) controllati dall'Arbitro - tutti questi tipi di azioni sono decise dai giocatori; l'Arbitro poi descrive cosa succede di conseguenza: le scale conducono in un'enorme tomba, il drago attacca i personaggi, ecc. Le regole che seguono sono linee guida per gestire eventi come il combattimento, guadagnare esperienza, il movimento, la guarigione, la morte e altre importanti parti del gioco. 
+Una volta che i personaggi sono stati creati, l'Arbitro descrive dove essi si trovano e cosa possono vedere. Il gioco potrebbe iniziare in un villaggio rurale abitato da contadini, in una enorme e brulicante città costellata di torri e minareti, in un castello, in una taverna o alle porte di un'antica tomba. Da quel punto in poi, i giocatori descrivono ciò che i propri personaggi fanno. Scendere delle scale, attaccare un drago, parlare con altri Personaggi Giocanti (PG) o Personaggi Non Giocanti (PNG) controllati dall'Arbitro — tutti questi tipi di azioni sono decise dai giocatori; l'Arbitro poi descrive cosa succede di conseguenza: le scale conducono in un'enorme tomba, il drago attacca i personaggi, ecc. Le regole che seguono sono linee guida per gestire eventi come il combattimento, guadagnare esperienza, il movimento, la guarigione, la morte e altre importanti parti del gioco. 
 
 Fondamentalmente i giocatori e l'Arbitro lavorano insieme, con l'Arbitro che gestisce i dettagli di un pericoloso mondo fantasy e il giocatore che gestisce ciò che il suo personaggio fa in esso. È il giocatore a creare la storia epica dell'ascesa di un personaggio alla grandezza (o della sua morte nel tentativo) nel mondo dell'Arbitro.
 
@@ -34,7 +34,7 @@ La velocità di movimento base per tutte le razze è calcolata sulla tabella sot
 
 Il movimento cauto è usato per esplorare, controllare le trappole e ciò che è nascosto. Il movimento di corsa si usa quando si sta cercando di arrivare da qualche parte velocemente o di scappare da qualcosa di ostile. Il movimento normale copre praticamente tutto il resto. 
 
-Il movimento di combattimento si usa quando i personaggi sono impegnati in combattimento e il tempo è passato dai Turni ai Round.
+Il movimento di combattimento si usa quando i personaggi sono impegnati in combattimento e il tempo passa dai Turni ai Round.
 
 #### Tabella 16: Adeguamenti al Tasso di Movimento
 
@@ -67,7 +67,7 @@ Le porte segrete possono essere individuate da qualsiasi giocatore che ne stia a
 
 ### Trappole
 
-La maggior parte delle trappole e delle fosse si attivano con un tiro di 1-2 su un d6 quando un giocatore passa sopra il meccanismo di attivazione. Nota che i nani possono rilevare le trappole di pietra in modo simile a come gli elfi rilevano le porte segrete - hanno una probabilità di 1-4 su un d6 di rilevare tali trappole se cercano attivamente, o 1-2 su 6 se semplicemente ci passano accanto. I giocatori che cadono in una trappola prendono 1d6 danni ogni 10' di caduta.
+La maggior parte delle trappole e delle fosse si attivano con un tiro di 1-2 su un d6 quando un giocatore passa sopra il meccanismo di attivazione. Nota che i nani possono rilevare le trappole di pietra in modo simile a come gli elfi rilevano le porte segrete — hanno una probabilità di 1-4 su un d6 di rilevare tali trappole se cercano attivamente, o 1-2 su 6 se semplicemente ci passano accanto. I giocatori che cadono in una trappola prendono 1d6 danni ogni 10' di caduta.
 
 ### Nota sulla ricerca di porte segrete e trappole
 
@@ -76,7 +76,7 @@ Idealmente, i giocatori saranno abbastanza descrittivi durante una ricerca da tr
 ## Combattimento
 
 Quando il gruppo di avventurieri entra in contatto con i nemici, l'ordine degli eventi nel round di combattimento è il seguente:  
-1\) L'arbitro determina se una parte o l'altra abbia diritto a un attacco gratuito o a una mossa come risultato della sorpresa - questo è una valutazione o un tiro di dado di qualche tipo, a seconda delle circostanze. Normalmente, chiunque è sorpreso se tira un 1 o un 2 su un d6.  
+1\) L’Arbitro determina se una parte o l'altra abbia diritto a un attacco gratuito o a una mossa come risultato della sorpresa — questa è una valutazione o un tiro di dado di qualche tipo, a seconda delle circostanze. Normalmente, chiunque è sorpreso se tira un 1 o un 2 su un d6.  
 2\) Si determina l'iniziativa. Si effettua un tiro per ogni parte, non per ogni individuo in combattimento.  
 
 - La parte che ha l'iniziativa agisce per prima (lancio di dardi, incantesimi, movimento, attacchi in mischia, ecc.) e i risultati hanno effetto.
@@ -89,7 +89,7 @@ Alcuni Arbitri preferiscono che tutte le parti facciano una "dichiarazione d'int
 
 ### Come funziona l'iniziativa
 
-All'inizio del primo round di combattimento, ogni parte tira l'iniziativa su un d6 - il tiro più alto vince. La parte vincente agisce per prima, lanciando incantesimi, muovendosi e attaccando. L'altra parte subisce danni e perdite e poi effettua il suo turno.
+All'inizio del primo round di combattimento, ogni parte tira l'iniziativa su un d6 — il tiro più alto vince. La parte vincente agisce per prima, lanciando incantesimi, muovendosi e attaccando. L'altra parte subisce danni e perdite e poi effettua il suo turno.
 
 I tiri di iniziativa possono risultare in un pareggio. Quando questo accade, si considera che entrambe le parti agiscono simultaneamente. L'Arbitro può gestire questa situazione nel modo che preferisce, con un'avvertenza. I danni inflitti dai combattenti durante qualsiasi iniziativa simultanea sono inflitti anche se uno dei combattenti muore durante il round. È possibile che due combattenti si uccidano a vicenda in questa situazione. Se volete giocare in modo più semplice, se c'è un pareggio tirate nuovamente l'iniziativa semplicemente fino a quando una parte o l'altra vince l'iniziativa.  
 
@@ -111,7 +111,7 @@ Se è importante sapere quale personaggio del gruppo va prima di un altro, basta
 
 ### Il Tiro d'Attacco
 
-Per attaccare con un'arma, il giocatore tira un d20 e aggiunge qualsiasi bonus al risultato. Questi bonus "per colpire" possono includere un bonus alla forza (per gli attacchi con armi a mano), un bonus alla destrezza (per gli attacchi con armi a distanza) e qualsiasi bonus per le armi magiche. Il giocatore sottrae poi qualsiasi penalità "per colpire" che potrebbe avere dal suo tiro.
+Per attaccare con un'arma, il giocatore tira un d20 e aggiunge qualsiasi bonus al risultato. Questi bonus "per colpire" possono includere un bonus alla forza (per gli attacchi con armi a mano), un bonus alla destrezza (per gli attacchi con armi a distanza) e qualsiasi bonus per le armi magiche. Il giocatore sottrae poi qualsiasi penalità "per colpire" che potrebbe avere al suo tiro.
 
 Il Tiro d'Attacco viene poi confrontato con una tabella per vedere se l'attacco va a segno. Se il tiro di attacco è uguale o superiore al numero sulla tabella, l'attacco va a segno. Se state usando il sistema di CA ascendente, piuttosto che fare riferimento a queste tabelle, c'è un metodo veloce presentato qui sotto che potete usare. L'Arbitro decide quale sarà usato.
 
@@ -119,7 +119,7 @@ Se un attacco va a segno, infligge un danno (determinato dal dado del danno dell
 
 #### Tabella 17: Tiri d'Attacco del Chierico/Ladro
 
-| Livello del Chierico/Ladro | Classe Armatura Bersaglio or \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
+| Livello Chierico/Ladro | Classe Armatura Bersaglio o \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
 | -------------------------- | ----------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 |                            | 9 \[10\]                                                    | 8 \[11\] | 7 \[12\] | 6 \[13\] | 5 \[14\] | 4 \[15\] | 3 \[16\] | 2 \[17\] | 1 \[18\] | 0 \[19\] |
 | 1–3                        | 10                                                          | 11       | 12       | 13       | 14       | 15       | 16       | 17       | 18       | 19       |
@@ -131,7 +131,7 @@ Se un attacco va a segno, infligge un danno (determinato dal dado del danno dell
 
 #### Tabella 18: Tiri d'Attacco del Guerriero
 
-| Livello del Guerriero | Classe Armatura Bersaglio or \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
+| Livello Guerriero | Classe Armatura Bersaglio o \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
 | --------------------- | ----------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 |                       | 9 \[10\]                                                    | 8 \[11\] | 7 \[12\] | 6 \[13\] | 5 \[14\] | 4 \[15\] | 3 \[16\] | 2 \[17\] | 1 \[18\] | 0 \[19\] |
 | 1                     | 10                                                          | 11       | 12       | 13       | 14       | 15       | 16       | 17       | 18       | 19       |
@@ -144,7 +144,7 @@ Se un attacco va a segno, infligge un danno (determinato dal dado del danno dell
 
 #### Tabella 19: Tiri d'Attacco del Mago
 
-| Livello del Mago | Classe Armatura Bersaglio or \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
+| Livello Mago | Classe Armatura Bersaglio o \[Classe Armatura Ascendente\] |          |          |          |          |          |          |          |          |          |
 | ---------------- | ----------------------------------------------------------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 |                  | 9 \[10\]                                                    | 8 \[11\] | 7 \[12\] | 6 \[13\] | 5 \[14\] | 4 \[15\] | 3 \[16\] | 2 \[17\] | 1 \[18\] | 0 \[19\] |
 | 1–4              | 10                                                          | 11       | 12       | 13       | 14       | 15       | 16       | 17       | 18       | 19       |
@@ -152,9 +152,9 @@ Se un attacco va a segno, infligge un danno (determinato dal dado del danno dell
 | 7–8              | 8                                                           | 9        | 10       | 11       | 12       | 13       | 14       | 15       | 16       | 17       |
 | 9–10             | 7                                                           | 8        | 9        | 10       | 11       | 12       | 13       | 14       | 15       | 16       |
 
-### Combattimento a CA ascendente - Metodo rapido
+### Combattimento a CA ascendente — Metodo rapido
 
-Se state usando il sistema di CA ascendente, potrebbe essere più facile calcolare i vostri tiri per colpire secondo una semplice formula. I numeri sono gli stessi delle tabelle della CA Discendente - questo è solo un modo diverso di calcolare i risultati. Ecco come si fa:
+Se state usando il sistema di CA ascendente, potrebbe essere più facile calcolare i vostri tiri per colpire secondo una semplice formula. I numeri sono gli stessi delle tabelle della CA Discendente — questo è solo un modo diverso di calcolare i risultati. Ecco come si fa:
 
 Per attaccare con un'arma, il giocatore tira un d20 e aggiunge qualsiasi bonus al risultato. Questi bonus "per colpire" ora includono il bonus base "per colpire" del personaggio, come indicato nella tabella delle classi personaggio, e possono includere un bonus alla forza (per gli attacchi con armi a mano), un bonus alla destrezza (per gli attacchi con armi a distanza) e qualsiasi bonus per le armi magiche. Il giocatore, poi, sottrae al tiro qualsiasi penalità "per colpire" che potrebbe avere. Se il risultato è uguale o superiore alla CA ascendente dell'avversario, l'attacco va a segno.
 
@@ -226,11 +226,11 @@ La giostra, come sport, consisteva in tre tornei. In *La Scatola Bianca*, questo
 
 Ogni giostratore che subisce danni deve superare un tiro salvezza o essere sbalzato dal suo destriero e subire 1d6 danni per la caduta.
 
-#### Tabella 21: Punti Giostra
+#### Tabella 21: Punti della giostra
 
 | Condizione                      | **Punti** |
 |:-------------------------------:|:---------:|
-| Tiro d'Attacco di 12 o più alto | 1         |
+| Tiro d'Attacco di 12 o più      | 1         |
 | Infliggere danni                | 2         |
 | Sconfiggere l'avversario        | 3         |
 
@@ -248,7 +248,7 @@ Notate che nella Sequenza Alternativa di Combattimento il lancio degli incantesi
 
 ### Lealtà
 
-L'Arbitro potrebbe voler fare delle "prove di lealtà" per i PNG messi in situazioni pericolose o per quelli a cui vengono offerte tangenti per cambiare parte durante un conflitto. Quando viene effettuato una prova di lealtà, tirate 3d6 e consultate la tabella della lealtà per il risultato. Ricordate che queste prove possono essere modificate dal punteggio di Carisma del giocatore.
+L'Arbitro potrebbe voler fare delle "prove di lealtà" per i PNG messi in situazioni pericolose o per quelli a cui vengono offerte tangenti per cambiare parte durante un conflitto. Quando viene effettuata una prova di lealtà, tirate 3d6 e consultate la tabella della lealtà per il risultato. Ricordate che queste prove possono essere modificate dal punteggio di Carisma del giocatore.
 
 #### Tabella 22: Lealtà
 

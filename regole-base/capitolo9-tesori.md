@@ -29,7 +29,7 @@ Una volta che i mostri sono stati uccisi e le ferite sono state fasciate, è il 
 
 ### Oggetti del Tesoro
 
-Oltre alle monete, i tesori possono contenere gemme, gioielli e oggetti magici. I tesori dovrebbero essere interessanti - una serie infinita di "un altro tesoro che vale 100 po in totale" è una ricetta sicura per annoiare i vostri giocatori.
+Oltre alle monete, i tesori possono contenere gemme, gioielli e oggetti magici. I tesori dovrebbero essere interessanti — una serie infinita di "un altro tesoro che vale 100 po in totale" è una ricetta sicura per annoiare i vostri giocatori.
 
 - Per ogni 5.000 po di valore, c'è il 10% di possibilità di scambiare 5.000 po con un oggetto sulla tabella delle gemme/gioielli maggiori o della magia maggiore.
 - Per ogni 1.000 po di valore, c'è il 10% di possibilità di scambiare 1.000 po con un oggetto sulla tabella delle gemme/gioielli medi o della magia media.
@@ -37,7 +37,7 @@ Oltre alle monete, i tesori possono contenere gemme, gioielli e oggetti magici. 
 
 Calcolate la percentuale totale del tesoro che può essere scambiato e tirate un d100 per vedere se potete tirare per un oggetto su una delle seguenti tabelle. Si suggerisce che l'Arbitro inizi con i valori da 5.000 po e scenda fino ai valori da 100 po. "Gioiello" si riferisce a un singolo oggetto di gioielleria.
 
-Ricordate sempre che queste tabelle sono solo linee guida - se desiderate collocare un particolare oggetto o tipo di tesoro, fatelo pure! Se non volete includere gemme, gioielli o oggetti magici, allora lasciate che il tesoro sia di sole monete. Queste tabelle sono qui solo per aiutare.
+Ricordate sempre che queste tabelle sono solo linee guida — se desiderate collocare un particolare oggetto o tipo di tesoro, fatelo pure! Se non volete includere gemme, gioielli o oggetti magici, allora lasciate che il tesoro sia di sole monete. Queste tabelle sono qui solo per aiutare.
 
 ### Cambio Tesori (Esempio \#1)
 
@@ -547,7 +547,7 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Stregoneria**: Il più potente dei bastoni. È un bastone del potere con abilità aggiuntive. Al costo di una carica, permette Invisibilità, Evocare un Elementale (chiamando 1d4 alla volta), Bloccare le Persone, Muro di Fuoco, Passapareti, un incantesimo Ragnatela o Volare.
 
-**Cariche del bastone** - La maggior parte dei bastoni porta 200 cariche
+**Cariche del bastone** — La maggior parte dei bastoni porta 200 cariche
 
 ## Oggetti Magici Vari Minori
 
@@ -644,13 +644,13 @@ Tirate 1d20 e aggiungi +0, +20 o +40, a seconda che il tesoro sia minore, medio 
 
 **Bottiglia dell'Efreeti**: L'Efreeti della bottiglia servirà il suo proprietario per un anno e un giorno, a meno che non venga accidentalmente liberato dalla servitù. Utilizzabile da: tutte le classi.
 
-**Bracciali della Difesa, CA 4 \[15\] o CA 2 \[17\] (50% di possibilità)**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualunque sia la parte dovuta all'armatura vera e propria) al livello indicato - non c'è effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
+**Bracciali della Difesa, CA 4 \[15\] o CA 2 \[17\] (50% di possibilità)**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualunque sia la parte dovuta all'armatura vera e propria) al livello indicato — non c'è effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
 
-**Bracciali della Difesa, CA 6 \[13\]**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualsiasi parte di essa sia dovuta all'armatura vera e propria) fino al livello indicato - non c'è alcun effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
+**Bracciali della Difesa, CA 6 \[13\]**: Questi bracciali migliorano la classe di armatura di chi li indossa (qualsiasi parte di essa sia dovuta all'armatura vera e propria) fino al livello indicato — non c'è alcun effetto se chi li indossa è già corazzato allo stesso livello o a un livello superiore. La CA garantita dai bracciali può essere aumentata da anelli magici o altre magie protettive. Utilizzabile da: tutte le classi.
 
 **Brocca dell'Alchimia**: Questa brocca produce qualsiasi liquido desiderato, in una grande quantità di uso comune (per esempio, 10 galloni di acqua, ma solo cinque galloni di vino). Può essere usata non più di 7 volte al giorno, e produrrà solo il liquido richiesto per primo in quel giorno. Non produce liquidi magici. Utilizzabile da: tutte le classi.
 
-**Buco, portatile**: Un pezzo di stoffa scura di circa un metro e mezzo di diametro. È in realtà la bocca di un buco interdimensionale profondo 10' - gli oggetti e le persone possono cadere attraverso di esso o arrampicarsi in esso una volta che è posto sul terreno. Il pezzo di stoffa può essere tirato dall'interno per chiudere completamente il buco, anche se non c'è nessuna fonte di aria fresca all'interno, e rimanere all'interno asfissierà chi ci cade in poco tempo. Il pezzo di stoffa può essere preso e portato via quando si vuole, da cui il nome "portatile". Utilizzabile da: tutte le classi.
+**Buco, portatile**: Un pezzo di stoffa scura di circa un metro e mezzo di diametro. È in realtà la bocca di un buco interdimensionale profondo 10' — gli oggetti e le persone possono cadere attraverso di esso o arrampicarsi in esso una volta che è posto sul terreno. Il pezzo di stoffa può essere tirato dall'interno per chiudere completamente il buco, anche se non c'è nessuna fonte di aria fresca all'interno, e rimanere all'interno asfissierà chi ci cade in poco tempo. Il pezzo di stoffa può essere preso e portato via quando si vuole, da cui il nome "portatile". Utilizzabile da: tutte le classi.
 
 **Campana dell'Apertura**: Suonando questa piccola campana si apre qualsiasi porta, anche se la porta è sbarrata o bloccata da un mago. Utilizzabile da: tutte le classi.
 

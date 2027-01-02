@@ -5,11 +5,11 @@ parent: Regole Base
 
 # Capitolo 1: Come iniziare
 
-*La Scatola Bianca* richiede due tipi di partecipanti: (1) L'Arbitro e (2) il Giocatore. Per i Giocatori, il primo passo per giocare è quello di creare un Personaggio Giocante (PG). Dovete semplicemente tirare alcuni dadi per determinare gli attributi del vostro personaggio, scegliendo una classe, una razza (se non umana) e acquistando l'equipaggiamento di gioco. Chi di voi è l'Arbitro, tuttavia, ha un po' più preparazione da fare - come trattato nel Capitolo 7.
+*La Scatola Bianca* richiede due tipi di partecipanti: (1) L'Arbitro e (2) il Giocatore. Per i Giocatori, il primo passo per giocare è quello di creare un Personaggio Giocante (PG). Dovete semplicemente tirare alcuni dadi per determinare gli attributi del vostro personaggio, scegliendo una classe, una razza (se non umana) e acquistando l'equipaggiamento di gioco. Chi di voi è l'Arbitro, tuttavia, ha un po' più preparazione da fare — come trattato nel Capitolo 7.
 
 ### Regola numero uno
 
-La regola più importante di *La Scatola Bianca* è che l'Arbitro ha sempre il diritto di modificare le regole. In effetti è incoraggiato a farlo! Questo è il vostro gioco, dopo tutto. Ci sono delle lacune nelle regole - buchi lasciati aperti di proposito - perché gran parte del divertimento dei giochi di ruolo è la possibilità di inventare regole a seconda delle necessità.
+La regola più importante di *La Scatola Bianca* è che l'Arbitro ha sempre il diritto di modificare le regole. In effetti è incoraggiato a farlo! Questo è il vostro gioco, dopo tutto. Ci sono delle lacune nelle regole — buchi lasciati aperti di proposito — perché gran parte del divertimento dei giochi di ruolo è la possibilità di inventare regole a seconda delle necessità.
 
 ### Dadi
 
